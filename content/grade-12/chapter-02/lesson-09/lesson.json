@@ -1,0 +1,18 @@
+{
+  "number": 9,
+  "grade": 12,
+  "title": "Bài 9. Định luật Boyle",
+  "summary": "pV không đổi với lượng khí cố định ở nhiệt độ không đổi.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Giữ nhiệt độ và lượng khí: giảm thể tích còn một nửa làm áp suất tăng gấp đôi."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đường p–V là hypebol; điểm thể tích V₁, áp suất p₁ và điểm thể tích V₁/2, áp suất 2p₁."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 37–40",
+  "printedPage": 37
+}

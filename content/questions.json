@@ -1,0 +1,1206 @@
+[
+  {
+    "id": "10-1-1",
+    "grade": 10,
+    "lesson": 1,
+    "question": "Làm quen với vật lí: Vật lí tìm lời giải cho những câu hỏi về đối tượng nào?",
+    "options": [
+      "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g.",
+      "Lực cản chống lại chuyển động tương đối với môi trường."
+    ],
+    "answer": 0,
+    "explanation": "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động."
+  },
+  {
+    "id": "10-1-2",
+    "grade": 10,
+    "lesson": 1,
+    "question": "Làm check 2 quen với vật lí: Vật lí tìm lời giải cho những câu hỏi về đối tượng nào?",
+    "options": [
+      "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g.",
+      "Lực cản chống lại chuyển động tương đối với môi trường."
+    ],
+    "answer": 0,
+    "explanation": "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động."
+  },
+  {
+    "id": "10-2-1",
+    "grade": 10,
+    "lesson": 2,
+    "question": "Các quy tắc an toàn trong phòng thực hành vật lí: Trước khi đổi cách mắc dây trong mạch điện thực hành, em cần làm gì?",
+    "options": [
+      "Ngắt nguồn điện trước khi thay đổi mạch.",
+      "a = Δv/Δt.",
+      "F = ma, với F là hợp lực.",
+      "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành."
+    ],
+    "answer": 0,
+    "explanation": "Ngắt nguồn điện trước khi thay đổi mạch."
+  },
+  {
+    "id": "10-3-1",
+    "grade": 10,
+    "lesson": 3,
+    "question": "Thực hành tính sai số trong phép đo. ghi kết quả đo: Muốn biết sai số chiếm bao nhiêu phần trăm kết quả đo, em tính thế nào?",
+    "options": [
+      "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%.",
+      "Với vật thả từ nghỉ, g = 2h/t².",
+      "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản.",
+      "Wđ = mv²/2; Wt = mgh gần mặt đất."
+    ],
+    "answer": 0,
+    "explanation": "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%."
+  },
+  {
+    "id": "10-4-1",
+    "grade": 10,
+    "lesson": 4,
+    "question": "Độ dịch chuyển và quãng đường đi được: Một bạn đi một vòng sân rồi trở về chỗ cũ. Quãng đường và độ dịch chuyển khác nhau ở điểm nào?",
+    "options": [
+      "Quãng đường lớn hơn 0, còn độ dịch chuyển bằng 0 vì điểm đầu và điểm cuối trùng nhau.",
+      "Hợp lực bằng 0 thì vận tốc không đổi.",
+      "M = Fd, d là cánh tay đòn.",
+      "p = mv (dạng vectơ)."
+    ],
+    "answer": 0,
+    "explanation": "Quãng đường đo chiều dài cả vòng sân. Độ dịch chuyển chỉ phụ thuộc vào vị trí đầu và vị trí cuối."
+  },
+  {
+    "id": "10-5-1",
+    "grade": 10,
+    "lesson": 5,
+    "question": "Tốc độ và vận tốc: Biết chiều dài cả hành trình và thời gian từ lúc xuất phát đến lúc đến nơi, em tính tốc độ trung bình thế nào?",
+    "options": [
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Trọng lượng P = mg.",
+      "P = A/t.",
+      "v = ωr; ω = 2π/T."
+    ],
+    "answer": 0,
+    "explanation": "Tốc độ trung bình = quãng đường / thời gian."
+  },
+  {
+    "id": "10-6-1",
+    "grade": 10,
+    "lesson": 6,
+    "question": "Thực hành: đo tốc độ của vật chuyển động: Để đo tốc độ của xe đồ chơi và giảm ảnh hưởng của sai số ngẫu nhiên, nhóm em nên làm gì?",
+    "options": [
+      "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên.",
+      "Chiếu phương trình hợp lực lên các trục tọa độ.",
+      "H = năng lượng có ích / năng lượng toàn phần × 100%.",
+      "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh."
+    ],
+    "answer": 0,
+    "explanation": "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên."
+  },
+  {
+    "id": "10-7-1",
+    "grade": 10,
+    "lesson": 7,
+    "question": "Đồ thị độ dịch chuyển – thời gian: Trên đồ thị độ dịch chuyển theo thời gian, độ dốc của đoạn thẳng cho biết điều gì?",
+    "options": [
+      "Độ dốc đồ thị độ dịch chuyển theo thời gian là vận tốc.",
+      "A = Fs cos α với lực không đổi.",
+      "So sánh tổng động lượng trước và sau va chạm.",
+      "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%."
+    ],
+    "answer": 0,
+    "explanation": "Độ dốc đồ thị độ dịch chuyển theo thời gian là vận tốc."
+  },
+  {
+    "id": "10-8-1",
+    "grade": 10,
+    "lesson": 8,
+    "question": "Chuyển động biến đổi. gia tốc: Vận tốc thay đổi một lượng Δv trong khoảng thời gian Δt. Gia tốc trung bình được tính thế nào?",
+    "options": [
+      "a = Δv/Δt.",
+      "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+      "Trong giới hạn đàn hồi, F = k|Δl|.",
+      "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên."
+    ],
+    "answer": 0,
+    "explanation": "a = Δv/Δt."
+  },
+  {
+    "id": "10-9-1",
+    "grade": 10,
+    "lesson": 9,
+    "question": "Chuyển động thẳng biến đổi đều: Một xe chạy thẳng với gia tốc không đổi. Biểu thức nào cho biết vận tốc và độ dịch chuyển sau thời gian t?",
+    "options": [
+      "v = v₀ + at; d = v₀t + at²/2.",
+      "Tổng động lượng hệ kín không đổi.",
+      "Ngắt nguồn điện trước khi thay đổi mạch.",
+      "Khi thả từ nghỉ, v = gt và d = gt²/2."
+    ],
+    "answer": 0,
+    "explanation": "v = v₀ + at; d = v₀t + at²/2."
+  },
+  {
+    "id": "10-10-1",
+    "grade": 10,
+    "lesson": 10,
+    "question": "Sự rơi tự do: Một viên bi được thả từ trạng thái nghỉ. Bỏ qua lực cản và chọn chiều dương hướng xuống, vận tốc và quãng đường rơi thay đổi theo thời gian thế nào?",
+    "options": [
+      "Khi thả từ nghỉ, v = gt và d = gt²/2.",
+      "a = v²/r; F = mv²/r.",
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Hợp lực là tổng vectơ các lực."
+    ],
+    "answer": 0,
+    "explanation": "Khi thả từ nghỉ, v = gt và d = gt²/2."
+  },
+  {
+    "id": "10-11-1",
+    "grade": 10,
+    "lesson": 11,
+    "question": "Thực hành: đo gia tốc rơi tự do: Em đo được độ cao h và thời gian rơi t của viên bi thả từ nghỉ. Bỏ qua lực cản, em tính gia tốc rơi tự do bằng cách nào?",
+    "options": [
+      "Với vật thả từ nghỉ, g = 2h/t².",
+      "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+      "a = Δv/Δt.",
+      "Hai lực tương tác tác dụng lên hai vật khác nhau."
+    ],
+    "answer": 0,
+    "explanation": "Với vật thả từ nghỉ, g = 2h/t²."
+  },
+  {
+    "id": "10-12-1",
+    "grade": 10,
+    "lesson": 12,
+    "question": "Chuyển động ném: Một quả bóng vừa rời tay theo phương ngang. Nếu bỏ qua lực cản, gia tốc của bóng có hướng và độ lớn thế nào?",
+    "options": [
+      "Hướng thẳng đứng xuống dưới, độ lớn bằng g.",
+      "Quãng đường là vô hướng; độ dịch chuyển là vectơ.",
+      "Với vật thả từ nghỉ, g = 2h/t².",
+      "Lực cản chống lại chuyển động tương đối với môi trường."
+    ],
+    "answer": 0,
+    "explanation": "Khi bỏ qua sức cản không khí, trọng lực là lực duy nhất tác dụng lên bóng nên gia tốc hướng thẳng đứng xuống dưới."
+  },
+  {
+    "id": "10-13-1",
+    "grade": 10,
+    "lesson": 13,
+    "question": "Tổng hợp và phân tích lực. cân bằng lực: Hai bạn kéo một chiếc hộp theo hai hướng khác nhau. Phải cộng hai lực như thế nào để tìm hợp lực?",
+    "options": [
+      "Hợp lực là tổng vectơ các lực.",
+      "Độ dốc đồ thị độ dịch chuyển theo thời gian là vận tốc.",
+      "F = ma, với F là hợp lực.",
+      "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành."
+    ],
+    "answer": 0,
+    "explanation": "Hợp lực là tổng vectơ các lực."
+  },
+  {
+    "id": "10-14-1",
+    "grade": 10,
+    "lesson": 14,
+    "question": "Định luật 1 newton: Một xe đang chuyển động trên đường thẳng. Theo định luật I Newton, vận tốc của xe sẽ ra sao nếu hợp lực bằng không?",
+    "options": [
+      "Hợp lực bằng 0 thì vận tốc không đổi.",
+      "Khi thả từ nghỉ, v = gt và d = gt²/2.",
+      "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản.",
+      "Wđ = mv²/2; Wt = mgh gần mặt đất."
+    ],
+    "answer": 0,
+    "explanation": "Hợp lực bằng 0 thì vận tốc không đổi."
+  },
+  {
+    "id": "10-15-1",
+    "grade": 10,
+    "lesson": 15,
+    "question": "Định luật 2 newton: Biết khối lượng và gia tốc của một vật, em dùng hệ thức nào để tìm hợp lực tác dụng lên nó?",
+    "options": [
+      "F = ma, với F là hợp lực.",
+      "Hợp lực là tổng vectơ các lực.",
+      "M = Fd, d là cánh tay đòn.",
+      "p = mv (dạng vectơ)."
+    ],
+    "answer": 0,
+    "explanation": "F = ma, với F là hợp lực."
+  },
+  {
+    "id": "10-16-1",
+    "grade": 10,
+    "lesson": 16,
+    "question": "Định luật 3 newton: Khi tay em đẩy vào tường, lực của tay và phản lực của tường tác dụng lên cùng một vật hay hai vật khác nhau?",
+    "options": [
+      "Hai lực tương tác tác dụng lên hai vật khác nhau.",
+      "Trọng lượng P = mg.",
+      "P = A/t.",
+      "v = ωr; ω = 2π/T."
+    ],
+    "answer": 0,
+    "explanation": "Hai lực tương tác tác dụng lên hai vật khác nhau."
+  },
+  {
+    "id": "10-17-1",
+    "grade": 10,
+    "lesson": 17,
+    "question": "Trọng lực và lực căng: Một vật có khối lượng m ở nơi có gia tốc trọng trường g. Trọng lượng của vật được tính thế nào?",
+    "options": [
+      "Trọng lượng P = mg.",
+      "Chiếu phương trình hợp lực lên các trục tọa độ.",
+      "H = năng lượng có ích / năng lượng toàn phần × 100%.",
+      "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh."
+    ],
+    "answer": 0,
+    "explanation": "Trọng lượng P = mg."
+  },
+  {
+    "id": "10-18-1",
+    "grade": 10,
+    "lesson": 18,
+    "question": "Lực ma sát: Một thùng gỗ đang trượt trên sàn. Biết hệ số ma sát trượt μ và độ lớn phản lực N, em tính lực ma sát thế nào?",
+    "options": [
+      "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản.",
+      "A = Fs cos α với lực không đổi.",
+      "So sánh tổng động lượng trước và sau va chạm.",
+      "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%."
+    ],
+    "answer": 0,
+    "explanation": "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản."
+  },
+  {
+    "id": "10-19-1",
+    "grade": 10,
+    "lesson": 19,
+    "question": "Lực cản và lực nâng: Một người bơi trong nước đứng yên. Lực cản của nước có hướng thế nào so với chuyển động của người bơi?",
+    "options": [
+      "Lực cản chống lại chuyển động tương đối với môi trường.",
+      "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+      "Trong giới hạn đàn hồi, F = k|Δl|.",
+      "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên."
+    ],
+    "answer": 0,
+    "explanation": "Lực cản chống lại chuyển động tương đối với môi trường."
+  },
+  {
+    "id": "10-20-1",
+    "grade": 10,
+    "lesson": 20,
+    "question": "Một số ví dụ về cách giải bài toán động lực học: Sau khi vẽ các lực lên một vật trên mặt phẳng nghiêng, em làm gì để viết phương trình chuyển động dọc mặt phẳng?",
+    "options": [
+      "Chiếu phương trình hợp lực lên các trục tọa độ.",
+      "Tổng động lượng hệ kín không đổi.",
+      "Ngắt nguồn điện trước khi thay đổi mạch.",
+      "v = v₀ + at; d = v₀t + at²/2."
+    ],
+    "answer": 0,
+    "explanation": "Chiếu phương trình hợp lực lên các trục tọa độ."
+  },
+  {
+    "id": "10-21-1",
+    "grade": 10,
+    "lesson": 21,
+    "question": "Moment lực. cân bằng của vật rắn: Khi dùng cờ lê, ta tính mômen của lực đối với trục quay bằng cách nào?",
+    "options": [
+      "M = Fd, d là cánh tay đòn.",
+      "a = v²/r; F = mv²/r.",
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g."
+    ],
+    "answer": 0,
+    "explanation": "M = Fd, d là cánh tay đòn."
+  },
+  {
+    "id": "10-22-1",
+    "grade": 10,
+    "lesson": 22,
+    "question": "Thực hành: tổng hợp lực: Trong thí nghiệm với hai lực đồng quy, em dựng vectơ hợp lực theo quy tắc nào?",
+    "options": [
+      "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành.",
+      "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+      "a = Δv/Δt.",
+      "F = ma, với F là hợp lực."
+    ],
+    "answer": 0,
+    "explanation": "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành."
+  },
+  {
+    "id": "10-23-1",
+    "grade": 10,
+    "lesson": 23,
+    "question": "Năng lượng. công cơ học: Một lực không đổi kéo chiếc vali theo hướng hợp với độ dịch chuyển một góc α. Công của lực được tính thế nào?",
+    "options": [
+      "A = Fs cos α với lực không đổi.",
+      "Quãng đường là vô hướng; độ dịch chuyển là vectơ.",
+      "Với vật thả từ nghỉ, g = 2h/t².",
+      "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản."
+    ],
+    "answer": 0,
+    "explanation": "A = Fs cos α với lực không đổi."
+  },
+  {
+    "id": "10-24-1",
+    "grade": 10,
+    "lesson": 24,
+    "question": "Công suất: Một động cơ thực hiện công A trong thời gian t. Công suất trung bình của động cơ là bao nhiêu?",
+    "options": [
+      "P = A/t.",
+      "Độ dốc đồ thị độ dịch chuyển theo thời gian là vận tốc.",
+      "Hợp lực bằng 0 thì vận tốc không đổi.",
+      "M = Fd, d là cánh tay đòn."
+    ],
+    "answer": 0,
+    "explanation": "P = A/t."
+  },
+  {
+    "id": "10-25-1",
+    "grade": 10,
+    "lesson": 25,
+    "question": "Động năng, thế năng: Chọn mặt đất làm mốc thế năng. Với quả bóng khối lượng m ở độ cao h, tốc độ v, biểu thức nào cho đúng cả động năng và thế năng?",
+    "options": [
+      "Wđ = mv²/2; Wt = mgh gần mặt đất.",
+      "Khi thả từ nghỉ, v = gt và d = gt²/2.",
+      "Trọng lượng P = mg.",
+      "P = A/t."
+    ],
+    "answer": 0,
+    "explanation": "Wđ = mv²/2; Wt = mgh gần mặt đất."
+  },
+  {
+    "id": "10-26-1",
+    "grade": 10,
+    "lesson": 26,
+    "question": "Cơ năng và định luật bảo toàn cơ năng: Khi nào có thể coi tổng động năng và thế năng của một vật không đổi trong quá trình chuyển động?",
+    "options": [
+      "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+      "Hợp lực là tổng vectơ các lực.",
+      "Chiếu phương trình hợp lực lên các trục tọa độ.",
+      "p = mv (dạng vectơ)."
+    ],
+    "answer": 0,
+    "explanation": "Cơ năng không đổi nếu chỉ có lực thế sinh công."
+  },
+  {
+    "id": "10-27-1",
+    "grade": 10,
+    "lesson": 27,
+    "question": "Hiệu suất: Để tính hiệu suất của một máy, em so sánh phần năng lượng có ích với đại lượng nào?",
+    "options": [
+      "H = năng lượng có ích / năng lượng toàn phần × 100%.",
+      "Hai lực tương tác tác dụng lên hai vật khác nhau.",
+      "A = Fs cos α với lực không đổi.",
+      "v = ωr; ω = 2π/T."
+    ],
+    "answer": 0,
+    "explanation": "H = năng lượng có ích / năng lượng toàn phần × 100%."
+  },
+  {
+    "id": "10-28-1",
+    "grade": 10,
+    "lesson": 28,
+    "question": "Động lượng: Một xe có khối lượng m đang chạy với vận tốc v. Vectơ động lượng liên hệ với vận tốc như thế nào?",
+    "options": [
+      "p = mv (dạng vectơ).",
+      "Lực cản chống lại chuyển động tương đối với môi trường.",
+      "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+      "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh."
+    ],
+    "answer": 0,
+    "explanation": "p = mv (dạng vectơ)."
+  },
+  {
+    "id": "10-29-1",
+    "grade": 10,
+    "lesson": 29,
+    "question": "Định luật bảo toàn động lượng: Hai xe va chạm trên máng ngang, xung lượng của ngoại lực không đáng kể. Đại lượng nào của hệ hai xe được bảo toàn?",
+    "options": [
+      "Tổng động lượng hệ kín không đổi.",
+      "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành.",
+      "So sánh tổng động lượng trước và sau va chạm.",
+      "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%."
+    ],
+    "answer": 0,
+    "explanation": "Tổng động lượng hệ kín không đổi."
+  },
+  {
+    "id": "10-30-1",
+    "grade": 10,
+    "lesson": 30,
+    "question": "Thực hành: Xác định động lượng trước và sau va chạm: Hai xe nhỏ va chạm trên máng ngang. Để kiểm tra xem động lượng của hệ hai xe có được bảo toàn không, em cần so sánh những gì?",
+    "options": [
+      "Tổng động lượng của hai xe trước va chạm với tổng động lượng của hai xe sau va chạm.",
+      "Động lượng của riêng xe thứ nhất trước và sau va chạm.",
+      "Tổng tốc độ của hai xe trước và sau va chạm.",
+      "Động năng của xe thứ nhất trước va chạm với động năng của xe thứ hai sau va chạm."
+    ],
+    "answer": 0,
+    "explanation": "Phải xét cả hai xe ở cả hai thời điểm. Chọn cùng một chiều dương rồi cộng các động lượng có dấu; nếu xung lượng ngoại lực không đáng kể, hai tổng sẽ bằng nhau trong giới hạn sai số đo."
+  },
+  {
+    "id": "10-31-1",
+    "grade": 10,
+    "lesson": 31,
+    "question": "Động học của chuyển động tròn đều: Một điểm trên vành bánh xe quay đều với chu kì T. Từ bán kính r và chu kì, em tính tốc độ dài của điểm đó thế nào?",
+    "options": [
+      "v = 2πr/T.",
+      "p = mv (dạng vectơ).",
+      "Ngắt nguồn điện trước khi thay đổi mạch.",
+      "v = v₀ + at; d = v₀t + at²/2."
+    ],
+    "answer": 0,
+    "explanation": "Một vòng dài 2πr và vật đi hết một vòng trong thời gian T, nên v = 2πr/T."
+  },
+  {
+    "id": "10-32-1",
+    "grade": 10,
+    "lesson": 32,
+    "question": "Lực hướng tâm và gia tốc hướng tâm: Một vật chạy đều trên đường tròn bán kính r với tốc độ v. Gia tốc hướng tâm và độ lớn hợp lực hướng tâm được tính thế nào?",
+    "options": [
+      "a = v²/r; F = mv²/r.",
+      "v = ωr; ω = 2π/T.",
+      "Tốc độ trung bình = quãng đường / thời gian.",
+      "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g."
+    ],
+    "answer": 0,
+    "explanation": "a = v²/r; F = mv²/r."
+  },
+  {
+    "id": "10-33-1",
+    "grade": 10,
+    "lesson": 33,
+    "question": "Biến dạng của vật rắn: Một lò xo tuân theo định luật Hooke. Khi biết độ cứng và độ dãn, em tính độ lớn lực đàn hồi như thế nào?",
+    "options": [
+      "Trong giới hạn đàn hồi, F = k|Δl|.",
+      "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+      "a = Δv/Δt.",
+      "F = ma, với F là hợp lực."
+    ],
+    "answer": 0,
+    "explanation": "Trong giới hạn đàn hồi, F = k|Δl|."
+  },
+  {
+    "id": "10-34-1",
+    "grade": 10,
+    "lesson": 34,
+    "question": "Khối lượng riêng. Áp suất chất lỏng: Biết khối lượng và thể tích của một mẫu nước, em dùng chúng thế nào để tính khối lượng riêng và độ tăng áp suất ở độ sâu h?",
+    "options": [
+      "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh.",
+      "Quãng đường là vô hướng; độ dịch chuyển là vectơ.",
+      "Với vật thả từ nghỉ, g = 2h/t².",
+      "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản."
+    ],
+    "answer": 0,
+    "explanation": "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh."
+  },
+  {
+    "id": "11-1-1",
+    "grade": 11,
+    "lesson": 1,
+    "question": "Dao động điều hòa: Một vật dao động điều hòa có biên độ A, tần số góc ω và pha ban đầu φ. Li độ của vật được mô tả bằng biểu thức nào?",
+    "options": [
+      "x = A cos(ωt + φ).",
+      "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+      "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng.",
+      "Công lực điện bằng độ giảm thế năng điện."
+    ],
+    "answer": 0,
+    "explanation": "x = A cos(ωt + φ)."
+  },
+  {
+    "id": "11-2-1",
+    "grade": 11,
+    "lesson": 2,
+    "question": "Mô tả dao động điều hòa: Biết tần số góc của một dao động điều hòa, em tính chu kì và tần số thế nào?",
+    "options": [
+      "T = 2π/ω; f = 1/T.",
+      "λ = v/f.",
+      "v = s/t khi đo thời gian truyền trên quãng đường s.",
+      "I = Δq/Δt."
+    ],
+    "answer": 0,
+    "explanation": "T = 2π/ω; f = 1/T."
+  },
+  {
+    "id": "11-3-1",
+    "grade": 11,
+    "lesson": 3,
+    "question": "Vận tốc và gia tốc: Trong dao động điều hòa, gia tốc phụ thuộc vào li độ ra sao và tốc độ lớn nhất bằng bao nhiêu?",
+    "options": [
+      "a = −ω²x; tốc độ cực đại ωA.",
+      "Sóng điện từ truyền được trong chân không.",
+      "E = U/d về độ lớn giữa hai bản song song lí tưởng.",
+      "P = UI; A = UIt."
+    ],
+    "answer": 0,
+    "explanation": "a = −ω²x; tốc độ cực đại ωA."
+  },
+  {
+    "id": "11-4-1",
+    "grade": 11,
+    "lesson": 4,
+    "question": "Bài tập dao động: Một vật dao động điều hòa vừa đến vị trí xa nhất bên phải. Vận tốc của vật ngay lúc đó thế nào?",
+    "options": [
+      "Tại biên vận tốc bằng 0.",
+      "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+      "C = Q/U; W = CU²/2.",
+      "T = 2π/ω; f = 1/T."
+    ],
+    "answer": 0,
+    "explanation": "Tại biên vận tốc bằng 0."
+  },
+  {
+    "id": "11-5-1",
+    "grade": 11,
+    "lesson": 5,
+    "question": "Năng lượng dao động: Một con lắc lò xo lí tưởng dao động với biên độ A. Biết độ cứng k, em tính cơ năng ra sao?",
+    "options": [
+      "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+      "E = F/q với điện tích thử dương.",
+      "Suất điện động ℰ = A/q; I = ℰ/(R+r) trong mạch kín đơn giản.",
+      "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng."
+    ],
+    "answer": 0,
+    "explanation": "Cơ năng con lắc lò xo lí tưởng W = kA²/2."
+  },
+  {
+    "id": "11-6-1",
+    "grade": 11,
+    "lesson": 6,
+    "question": "Dao động tắt dần và cộng hưởng: Khi đẩy xích đu đều đặn, em cần chọn tần số của lực đẩy thế nào để xảy ra cộng hưởng?",
+    "options": [
+      "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng.",
+      "V = W/q với cùng mốc thế năng.",
+      "x = A cos(ωt + φ).",
+      "Sóng ngang có phương dao động vuông góc phương truyền."
+    ],
+    "answer": 0,
+    "explanation": "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng."
+  },
+  {
+    "id": "11-7-1",
+    "grade": 11,
+    "lesson": 7,
+    "question": "Bài tập năng lượng dao động: Khi con lắc lò xo lí tưởng dao động, ở vị trí nào động năng đạt giá trị lớn nhất?",
+    "options": [
+      "Tại vị trí cân bằng động năng cực đại.",
+      "I = U/R đối với điện trở Ohm.",
+      "Tại biên vận tốc bằng 0.",
+      "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng."
+    ],
+    "answer": 0,
+    "explanation": "Tại vị trí cân bằng động năng cực đại."
+  },
+  {
+    "id": "11-8-1",
+    "grade": 11,
+    "lesson": 8,
+    "question": "Mô tả sóng: Biết tốc độ truyền sóng v và tần số f, em tìm khoảng cách giữa hai đỉnh sóng liên tiếp bằng cách nào?",
+    "options": [
+      "λ = v/f.",
+      "U = ℰ − Ir khi nguồn phát điện.",
+      "Tại vị trí cân bằng động năng cực đại.",
+      "v = s/t khi đo thời gian truyền trên quãng đường s."
+    ],
+    "answer": 0,
+    "explanation": "λ = v/f."
+  },
+  {
+    "id": "11-9-1",
+    "grade": 11,
+    "lesson": 9,
+    "question": "Sóng ngang và sóng dọc: Một sóng ngang truyền dọc theo sợi dây. Mỗi điểm trên dây dao động theo phương nào so với phương truyền sóng?",
+    "options": [
+      "Sóng ngang có phương dao động vuông góc phương truyền.",
+      "a = −ω²x; tốc độ cực đại ωA.",
+      "Sóng điện từ truyền được trong chân không.",
+      "E = U/d về độ lớn giữa hai bản song song lí tưởng."
+    ],
+    "answer": 0,
+    "explanation": "Sóng ngang có phương dao động vuông góc phương truyền."
+  },
+  {
+    "id": "11-10-1",
+    "grade": 11,
+    "lesson": 10,
+    "question": "Đo tần số sóng âm: Khi đo tần số âm, số chu kì đếm được trong một giây cho biết đại lượng nào?",
+    "options": [
+      "Tần số của âm, tính bằng hertz (Hz).",
+      "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng.",
+      "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+      "C = Q/U; W = CU²/2."
+    ],
+    "answer": 0,
+    "explanation": "Một hertz tương ứng với một chu kì trong một giây."
+  },
+  {
+    "id": "11-11-1",
+    "grade": 11,
+    "lesson": 11,
+    "question": "Sóng điện từ: Vì sao tín hiệu vô tuyến có thể đi từ vệ tinh đến Trái Đất dù phải truyền qua chân không?",
+    "options": [
+      "Sóng điện từ truyền được trong chân không.",
+      "Sóng ngang có phương dao động vuông góc phương truyền.",
+      "E = F/q với điện tích thử dương.",
+      "Suất điện động ℰ = A/q; I = ℰ/(R+r) trong mạch kín đơn giản."
+    ],
+    "answer": 0,
+    "explanation": "Sóng điện từ truyền được trong chân không."
+  },
+  {
+    "id": "11-12-1",
+    "grade": 11,
+    "lesson": 12,
+    "question": "Giao thoa sóng: Hai nguồn sóng kết hợp dao động cùng pha. Hiệu đường đi phải thỏa mãn điều kiện nào để hai sóng tăng cường nhau mạnh nhất?",
+    "options": [
+      "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng.",
+      "Hai nút liên tiếp cách nhau λ/2.",
+      "V = W/q với cùng mốc thế năng.",
+      "x = A cos(ωt + φ)."
+    ],
+    "answer": 0,
+    "explanation": "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng."
+  },
+  {
+    "id": "11-13-1",
+    "grade": 11,
+    "lesson": 13,
+    "question": "Sóng dừng: Trên dây có sóng dừng, khoảng cách giữa hai nút liên tiếp bằng bao nhiêu so với bước sóng?",
+    "options": [
+      "Hai nút liên tiếp cách nhau λ/2.",
+      "F = k|q₁q₂|/r² trong chân không.",
+      "I = U/R đối với điện trở Ohm.",
+      "Tại biên vận tốc bằng 0."
+    ],
+    "answer": 0,
+    "explanation": "Hai nút liên tiếp cách nhau λ/2."
+  },
+  {
+    "id": "11-14-1",
+    "grade": 11,
+    "lesson": 14,
+    "question": "Bài tập sóng: Trên mặt nước, em đo được bước sóng và tần số dao động. Từ hai số đo này, em tính tốc độ truyền sóng thế nào?",
+    "options": [
+      "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+      "Công lực điện bằng độ giảm thế năng điện.",
+      "U = ℰ − Ir khi nguồn phát điện.",
+      "Tại vị trí cân bằng động năng cực đại."
+    ],
+    "answer": 0,
+    "explanation": "Tốc độ truyền sóng bằng bước sóng nhân tần số."
+  },
+  {
+    "id": "11-15-1",
+    "grade": 11,
+    "lesson": 15,
+    "question": "Đo tốc độ truyền âm: Hai micro cách nhau s dọc theo hướng truyền âm và nhận cùng một xung âm cách nhau t giây. Từ đó em tính tốc độ âm thế nào?",
+    "options": [
+      "v = s/t khi đo thời gian truyền trên quãng đường s.",
+      "I = Δq/Δt.",
+      "a = −ω²x; tốc độ cực đại ωA.",
+      "Tần số là số chu kì trong một giây."
+    ],
+    "answer": 0,
+    "explanation": "v = s/t khi đo thời gian truyền trên quãng đường s."
+  },
+  {
+    "id": "11-16-1",
+    "grade": 11,
+    "lesson": 16,
+    "question": "Lực tương tác điện tích: Độ lớn lực tương tác giữa hai điện tích điểm trong chân không phụ thuộc thế nào vào điện tích và khoảng cách giữa chúng?",
+    "options": [
+      "F = k|q₁q₂|/r² trong chân không.",
+      "P = UI; A = UIt.",
+      "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng.",
+      "Hai nút liên tiếp cách nhau λ/2."
+    ],
+    "answer": 0,
+    "explanation": "F = k|q₁q₂|/r² trong chân không."
+  },
+  {
+    "id": "11-17-1",
+    "grade": 11,
+    "lesson": 17,
+    "question": "Điện trường: Đặt điện tích thử dương q tại một điểm và đo lực điện F. Từ đó em xác định cường độ điện trường bằng cách nào?",
+    "options": [
+      "E = F/q với điện tích thử dương.",
+      "T = 2π/ω; f = 1/T.",
+      "Sóng ngang có phương dao động vuông góc phương truyền.",
+      "F = k|q₁q₂|/r² trong chân không."
+    ],
+    "answer": 0,
+    "explanation": "E = F/q với điện tích thử dương."
+  },
+  {
+    "id": "11-18-1",
+    "grade": 11,
+    "lesson": 18,
+    "question": "Điện trường đều: Giữa hai bản kim loại phẳng song song cách nhau d có hiệu điện thế U. Bỏ qua hiệu ứng mép, độ lớn cường độ điện trường là bao nhiêu?",
+    "options": [
+      "E = U/d về độ lớn giữa hai bản song song lí tưởng.",
+      "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+      "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng.",
+      "V = W/q với cùng mốc thế năng."
+    ],
+    "answer": 0,
+    "explanation": "E = U/d về độ lớn giữa hai bản song song lí tưởng."
+  },
+  {
+    "id": "11-19-1",
+    "grade": 11,
+    "lesson": 19,
+    "question": "Thế năng điện: Khi lực điện sinh công dương lên một điện tích, thế năng điện của điện tích thay đổi thế nào?",
+    "options": [
+      "Thế năng điện giảm một lượng bằng công của lực điện.",
+      "λ = v/f.",
+      "v = s/t khi đo thời gian truyền trên quãng đường s.",
+      "I = U/R đối với điện trở Ohm."
+    ],
+    "answer": 0,
+    "explanation": "A = Wđầu − Wcuối, nên khi A > 0 thì Wcuối nhỏ hơn Wđầu."
+  },
+  {
+    "id": "11-20-1",
+    "grade": 11,
+    "lesson": 20,
+    "question": "Điện thế: Biết thế năng điện W của điện tích q tại một điểm, em xác định điện thế tại đó theo cùng mốc bằng cách nào?",
+    "options": [
+      "V = W/q với cùng mốc thế năng.",
+      "Sóng điện từ truyền được trong chân không.",
+      "E = U/d về độ lớn giữa hai bản song song lí tưởng.",
+      "U = ℰ − Ir khi nguồn phát điện."
+    ],
+    "answer": 0,
+    "explanation": "V = W/q với cùng mốc thế năng."
+  },
+  {
+    "id": "11-21-1",
+    "grade": 11,
+    "lesson": 21,
+    "question": "Tụ điện: Một tụ điện mang điện tích có độ lớn Q khi đặt dưới hiệu điện thế U. Cặp công thức nào cho đúng điện dung và năng lượng của tụ?",
+    "options": [
+      "C = Q/U; W = CU²/2.",
+      "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+      "I = Δq/Δt.",
+      "a = −ω²x; tốc độ cực đại ωA."
+    ],
+    "answer": 0,
+    "explanation": "C = Q/U; W = CU²/2."
+  },
+  {
+    "id": "11-22-1",
+    "grade": 11,
+    "lesson": 22,
+    "question": "Cường độ dòng điện: Trong thời gian Δt, điện lượng Δq đi qua tiết diện của dây. Em tính cường độ dòng điện trung bình bằng cách nào?",
+    "options": [
+      "I = Δq/Δt.",
+      "E = F/q với điện tích thử dương.",
+      "P = UI; A = UIt.",
+      "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng."
+    ],
+    "answer": 0,
+    "explanation": "I = Δq/Δt."
+  },
+  {
+    "id": "11-23-1",
+    "grade": 11,
+    "lesson": 23,
+    "question": "Điện trở và định luật ohm: Một điện trở tuân theo định luật Ohm. Khi đặt hiệu điện thế U vào hai đầu điện trở R, dòng điện qua nó bằng bao nhiêu?",
+    "options": [
+      "I = U/R đối với điện trở Ohm.",
+      "V = W/q với cùng mốc thế năng.",
+      "T = 2π/ω; f = 1/T.",
+      "Sóng ngang có phương dao động vuông góc phương truyền."
+    ],
+    "answer": 0,
+    "explanation": "I = U/R đối với điện trở Ohm."
+  },
+  {
+    "id": "11-24-1",
+    "grade": 11,
+    "lesson": 24,
+    "question": "Nguồn điện: Một nguồn có suất điện động ℰ, điện trở trong r, mắc với điện trở ngoài R. Hệ thức nào cho đúng cường độ dòng điện trong mạch kín này?",
+    "options": [
+      "I = ℰ/(R + r).",
+      "I = U/R đối với điện trở Ohm.",
+      "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+      "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng."
+    ],
+    "answer": 0,
+    "explanation": "Điện trở toàn mạch là tổng của điện trở ngoài và điện trở trong."
+  },
+  {
+    "id": "11-25-1",
+    "grade": 11,
+    "lesson": 25,
+    "question": "Năng lượng và công suất điện: Một thiết bị dùng dòng điện không đổi I dưới hiệu điện thế U trong thời gian t. Công suất và điện năng tiêu thụ được tính ra sao?",
+    "options": [
+      "P = UI; A = UIt.",
+      "x = A cos(ωt + φ).",
+      "λ = v/f.",
+      "v = s/t khi đo thời gian truyền trên quãng đường s."
+    ],
+    "answer": 0,
+    "explanation": "P = UI; A = UIt."
+  },
+  {
+    "id": "11-26-1",
+    "grade": 11,
+    "lesson": 26,
+    "question": "Đo suất điện động và điện trở trong: Khi đo một nguồn đang phát điện, vì sao hiệu điện thế giữa hai cực lại nhỏ hơn suất điện động nếu điện trở trong khác không?",
+    "options": [
+      "Dòng điện gây sụt áp Ir bên trong nguồn, nên U = ℰ − Ir.",
+      "Tại biên vận tốc bằng 0.",
+      "Sóng điện từ truyền được trong chân không.",
+      "E = U/d về độ lớn giữa hai bản song song lí tưởng."
+    ],
+    "answer": 0,
+    "explanation": "Khi nguồn phát điện và I, r đều dương, sụt áp Ir làm điện áp hai cực nhỏ hơn suất điện động."
+  },
+  {
+    "id": "12-1-1",
+    "grade": 12,
+    "lesson": 1,
+    "question": "Cấu trúc chất và chuyển thể: Nước trong cốc có thể vơi dần dù chưa sôi. Xét nơi xảy ra sự hóa hơi, bay hơi khác sôi như thế nào?",
+    "options": [
+      "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+      "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+      "Động năng tịnh tiến trung bình = 3kT/2.",
+      "Điện trường và từ trường biến thiên liên hệ với nhau."
+    ],
+    "answer": 0,
+    "explanation": "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng."
+  },
+  {
+    "id": "12-2-1",
+    "grade": 12,
+    "lesson": 2,
+    "question": "Nội năng và định luật i nhiệt động lực học: Nếu quy ước nhiệt và công mà hệ nhận đều mang dấu dương, ta viết định luật I nhiệt động lực học thế nào?",
+    "options": [
+      "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt.",
+      "Phân tử khí chuyển động hỗn loạn không ngừng.",
+      "F = BIl sin α với dây thẳng trong từ trường đều.",
+      "Năng lượng liên kết E = Δmc²."
+    ],
+    "answer": 0,
+    "explanation": "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt."
+  },
+  {
+    "id": "12-3-1",
+    "grade": 12,
+    "lesson": 3,
+    "question": "Nhiệt độ và nhiệt kế: Em đọc được nhiệt độ phòng theo độ Celsius. Muốn đổi kết quả sang kelvin, em làm thế nào?",
+    "options": [
+      "T(K) = t(°C) + 273,15.",
+      "pV = nRT.",
+      "Dòng điện Foucault có thể làm nóng vật dẫn.",
+      "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu."
+    ],
+    "answer": 0,
+    "explanation": "T(K) = t(°C) + 273,15."
+  },
+  {
+    "id": "12-4-1",
+    "grade": 12,
+    "lesson": 4,
+    "question": "Nhiệt dung riêng: Một khối nước nóng lên nhưng không sôi. Biết khối lượng, nhiệt dung riêng và độ tăng nhiệt độ, em tính nhiệt lượng nước nhận thế nào?",
+    "options": [
+      "Q = mcΔT khi không chuyển thể.",
+      "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm.",
+      "Số neutron N = A − Z.",
+      "T(K) = t(°C) + 273,15."
+    ],
+    "answer": 0,
+    "explanation": "Q = mcΔT khi không chuyển thể."
+  },
+  {
+    "id": "12-5-1",
+    "grade": 12,
+    "lesson": 5,
+    "question": "Nhiệt nóng chảy riêng: Một khối nước đá đã ở nhiệt độ nóng chảy. Cần cung cấp nhiệt lượng bao nhiêu để khối lượng m tan hết, nếu bỏ qua thất thoát nhiệt?",
+    "options": [
+      "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+      "Máy phát điện hoạt động dựa trên cảm ứng điện từ.",
+      "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+      "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công."
+    ],
+    "answer": 0,
+    "explanation": "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy."
+  },
+  {
+    "id": "12-6-1",
+    "grade": 12,
+    "lesson": 6,
+    "question": "Nhiệt hóa hơi riêng: Để một chất lỏng đang sôi hóa hơi hoàn toàn ở nhiệt độ không đổi, cần cung cấp bao nhiêu nhiệt lượng cho khối lượng m?",
+    "options": [
+      "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định.",
+      "Lực từ bằng 0 khi dòng điện song song từ trường.",
+      "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt.",
+      "V/T không đổi với lượng khí cố định ở áp suất không đổi."
+    ],
+    "answer": 0,
+    "explanation": "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định."
+  },
+  {
+    "id": "12-7-1",
+    "grade": 12,
+    "lesson": 7,
+    "question": "Bài tập vật lí nhiệt: Trộn nước nóng với nước lạnh trong bình cách nhiệt. Nếu bỏ qua nhiệt dung của bình, nhiệt lượng hai phần nước trao đổi liên hệ thế nào?",
+    "options": [
+      "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công.",
+      "N = N₀·2^(−t/T), T là chu kì bán rã.",
+      "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+      "pV/T không đổi với lượng khí lí tưởng cố định."
+    ],
+    "answer": 0,
+    "explanation": "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công."
+  },
+  {
+    "id": "12-8-1",
+    "grade": 12,
+    "lesson": 8,
+    "question": "Mô hình động học phân tử khí: Theo mô hình động học phân tử, các phân tử của một khối khí đứng yên chuyển động như thế nào?",
+    "options": [
+      "Phân tử khí chuyển động hỗn loạn không ngừng.",
+      "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+      "pV không đổi với lượng khí cố định ở nhiệt độ không đổi.",
+      "Φ = BS cos α; suất điện động cảm ứng e = −ΔΦ/Δt (một vòng)."
+    ],
+    "answer": 0,
+    "explanation": "Phân tử khí chuyển động hỗn loạn không ngừng."
+  },
+  {
+    "id": "12-9-1",
+    "grade": 12,
+    "lesson": 9,
+    "question": "Định luật boyle: Nén chậm một lượng khí lí tưởng trong xilanh và giữ nhiệt độ không đổi. Tích của áp suất và thể tích thay đổi ra sao?",
+    "options": [
+      "pV không đổi với lượng khí cố định ở nhiệt độ không đổi.",
+      "Q = mcΔT khi không chuyển thể.",
+      "Động năng tịnh tiến trung bình = 3kT/2.",
+      "Điện trường và từ trường biến thiên liên hệ với nhau."
+    ],
+    "answer": 0,
+    "explanation": "pV không đổi với lượng khí cố định ở nhiệt độ không đổi."
+  },
+  {
+    "id": "12-10-1",
+    "grade": 12,
+    "lesson": 10,
+    "question": "Định luật charles: Một lượng khí lí tưởng được làm nóng ở áp suất không đổi. Thể tích liên hệ thế nào với nhiệt độ tuyệt đối?",
+    "options": [
+      "V/T không đổi với lượng khí cố định ở áp suất không đổi.",
+      "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công.",
+      "F = BIl sin α với dây thẳng trong từ trường đều.",
+      "Năng lượng liên kết E = Δmc²."
+    ],
+    "answer": 0,
+    "explanation": "V/T không đổi với lượng khí cố định ở áp suất không đổi."
+  },
+  {
+    "id": "12-11-1",
+    "grade": 12,
+    "lesson": 11,
+    "question": "Phương trình trạng thái khí lí tưởng: Với n mol khí lí tưởng ở nhiệt độ tuyệt đối T, phương trình nào liên hệ áp suất p với thể tích V?",
+    "options": [
+      "pV = nRT.",
+      "V/T không đổi với lượng khí cố định ở áp suất không đổi.",
+      "Dòng điện Foucault có thể làm nóng vật dẫn.",
+      "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu."
+    ],
+    "answer": 0,
+    "explanation": "pV = nRT."
+  },
+  {
+    "id": "12-12-1",
+    "grade": 12,
+    "lesson": 12,
+    "question": "Áp suất và động năng phân tử: Động năng tịnh tiến trung bình của một phân tử khí lí tưởng phụ thuộc vào nhiệt độ tuyệt đối như thế nào?",
+    "options": [
+      "Động năng tịnh tiến trung bình = 3kT/2.",
+      "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm.",
+      "Số neutron N = A − Z.",
+      "T(K) = t(°C) + 273,15."
+    ],
+    "answer": 0,
+    "explanation": "Động năng tịnh tiến trung bình = 3kT/2."
+  },
+  {
+    "id": "12-13-1",
+    "grade": 12,
+    "lesson": 13,
+    "question": "Bài tập khí lí tưởng: Một lượng khí lí tưởng không thoát ra ngoài khi chuyển trạng thái. Biểu thức nào có cùng giá trị trước và sau quá trình?",
+    "options": [
+      "pV/T không đổi với lượng khí lí tưởng cố định.",
+      "Máy phát điện hoạt động dựa trên cảm ứng điện từ.",
+      "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+      "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định."
+    ],
+    "answer": 0,
+    "explanation": "pV/T không đổi với lượng khí lí tưởng cố định."
+  },
+  {
+    "id": "12-14-1",
+    "grade": 12,
+    "lesson": 14,
+    "question": "Từ trường: Có thể nhận biết từ trường qua tác dụng của nó lên kim nam châm hoặc dây dẫn mang dòng điện như thế nào?",
+    "options": [
+      "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm.",
+      "Lực từ bằng 0 khi dòng điện song song từ trường.",
+      "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt.",
+      "pV không đổi với lượng khí cố định ở nhiệt độ không đổi."
+    ],
+    "answer": 0,
+    "explanation": "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm."
+  },
+  {
+    "id": "12-15-1",
+    "grade": 12,
+    "lesson": 15,
+    "question": "Lực từ và cảm ứng từ: Một đoạn dây thẳng dài l mang dòng điện I, hợp với vectơ cảm ứng từ B một góc α. Độ lớn lực từ trong từ trường đều được tính thế nào?",
+    "options": [
+      "F = BIl sin α với dây thẳng trong từ trường đều.",
+      "N = N₀·2^(−t/T), T là chu kì bán rã.",
+      "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+      "Động năng tịnh tiến trung bình = 3kT/2."
+    ],
+    "answer": 0,
+    "explanation": "F = BIl sin α với dây thẳng trong từ trường đều."
+  },
+  {
+    "id": "12-16-1",
+    "grade": 12,
+    "lesson": 16,
+    "question": "Từ thông và cảm ứng điện từ: Xét một vòng dây phẳng trong từ trường đều. Nếu α là góc giữa pháp tuyến và vectơ cảm ứng từ, từ thông và suất điện động cảm ứng trung bình được tính thế nào?",
+    "options": [
+      "Φ = BS cos α; e trung bình = −ΔΦ/Δt.",
+      "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+      "Phân tử khí chuyển động hỗn loạn không ngừng.",
+      "F = BIl sin α với dây thẳng trong từ trường đều."
+    ],
+    "answer": 0,
+    "explanation": "Góc α được đo với pháp tuyến của vòng dây. Suất điện động cảm ứng trung bình phụ thuộc vào độ biến thiên từ thông trong khoảng Δt."
+  },
+  {
+    "id": "12-17-1",
+    "grade": 12,
+    "lesson": 17,
+    "question": "Máy phát điện xoay chiều: Vì sao khi cuộn dây quay trong từ trường của máy phát điện, hai đầu cuộn dây có thể xuất hiện điện áp?",
+    "options": [
+      "Khi cuộn dây quay, từ thông qua cuộn biến thiên và làm xuất hiện suất điện động cảm ứng.",
+      "Q = mcΔT khi không chuyển thể.",
+      "pV = nRT.",
+      "Điện trường và từ trường biến thiên liên hệ với nhau."
+    ],
+    "answer": 0,
+    "explanation": "Cuộn dây đổi hướng so với từ trường, nên từ thông thay đổi và tạo ra điện áp cảm ứng."
+  },
+  {
+    "id": "12-18-1",
+    "grade": 12,
+    "lesson": 18,
+    "question": "Ứng dụng cảm ứng điện từ: Đáy nồi kim loại trên bếp từ nóng lên dù không tiếp xúc với ngọn lửa. Dòng điện cảm ứng trong đáy nồi có tác dụng gì?",
+    "options": [
+      "Dòng điện Foucault có thể làm nóng vật dẫn.",
+      "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công.",
+      "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm.",
+      "Năng lượng liên kết E = Δmc²."
+    ],
+    "answer": 0,
+    "explanation": "Dòng điện Foucault có thể làm nóng vật dẫn."
+  },
+  {
+    "id": "12-19-1",
+    "grade": 12,
+    "lesson": 19,
+    "question": "Điện từ trường và sóng điện từ: Khi sóng điện từ truyền qua một điểm, điện trường và từ trường tại đó là hai trường độc lập hay có liên hệ với nhau?",
+    "options": [
+      "Điện trường và từ trường biến thiên liên hệ với nhau.",
+      "V/T không đổi với lượng khí cố định ở áp suất không đổi.",
+      "Máy phát điện hoạt động dựa trên cảm ứng điện từ.",
+      "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu."
+    ],
+    "answer": 0,
+    "explanation": "Điện trường và từ trường biến thiên liên hệ với nhau."
+  },
+  {
+    "id": "12-20-1",
+    "grade": 12,
+    "lesson": 20,
+    "question": "Bài tập từ trường: Một dây dẫn thẳng mang dòng điện nằm song song với vectơ cảm ứng từ. Lực từ tác dụng lên đoạn dây bằng bao nhiêu?",
+    "options": [
+      "Lực từ bằng 0 khi dòng điện song song từ trường.",
+      "pV/T không đổi với lượng khí lí tưởng cố định.",
+      "Số neutron N = A − Z.",
+      "T(K) = t(°C) + 273,15."
+    ],
+    "answer": 0,
+    "explanation": "Lực từ bằng 0 khi dòng điện song song từ trường."
+  },
+  {
+    "id": "12-21-1",
+    "grade": 12,
+    "lesson": 21,
+    "question": "Cấu trúc hạt nhân: Một hạt nhân có số khối A và số proton Z. Em tìm số neutron bằng cách nào?",
+    "options": [
+      "Số neutron N = A − Z.",
+      "Φ = BS cos α; suất điện động cảm ứng e = −ΔΦ/Δt (một vòng).",
+      "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+      "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định."
+    ],
+    "answer": 0,
+    "explanation": "Số neutron N = A − Z."
+  },
+  {
+    "id": "12-22-1",
+    "grade": 12,
+    "lesson": 22,
+    "question": "Phản ứng hạt nhân và năng lượng liên kết: Biết độ hụt khối Δm của một hạt nhân, em tính năng lượng liên kết bằng hệ thức nào?",
+    "options": [
+      "Năng lượng liên kết E = Δmc².",
+      "Điện trường và từ trường biến thiên liên hệ với nhau.",
+      "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt.",
+      "pV không đổi với lượng khí cố định ở nhiệt độ không đổi."
+    ],
+    "answer": 0,
+    "explanation": "Năng lượng liên kết E = Δmc²."
+  },
+  {
+    "id": "12-23-1",
+    "grade": 12,
+    "lesson": 23,
+    "question": "Phóng xạ: Một mẫu ban đầu có N₀ hạt nhân phóng xạ với chu kì bán rã T. Số hạt nhân chưa phân rã sau thời gian t được mô tả thế nào?",
+    "options": [
+      "N = N₀·2^(−t/T), T là chu kì bán rã.",
+      "Năng lượng liên kết E = Δmc².",
+      "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+      "Động năng tịnh tiến trung bình = 3kT/2."
+    ],
+    "answer": 0,
+    "explanation": "N = N₀·2^(−t/T), T là chu kì bán rã."
+  },
+  {
+    "id": "12-24-1",
+    "grade": 12,
+    "lesson": 24,
+    "question": "Công nghiệp hạt nhân: Trong nhà máy điện hạt nhân dùng lò phân hạch, phản ứng dây chuyền diễn ra như thế nào khi lò vận hành ổn định?",
+    "options": [
+      "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+      "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+      "Phân tử khí chuyển động hỗn loạn không ngừng.",
+      "F = BIl sin α với dây thẳng trong từ trường đều."
+    ],
+    "answer": 0,
+    "explanation": "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền."
+  },
+  {
+    "id": "12-25-1",
+    "grade": 12,
+    "lesson": 25,
+    "question": "Bài tập vật lí hạt nhân: Sau thời gian bằng hai chu kì bán rã, phần hạt nhân phóng xạ ban đầu chưa phân rã còn lại bao nhiêu?",
+    "options": [
+      "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu.",
+      "Q = mcΔT khi không chuyển thể.",
+      "pV = nRT.",
+      "Dòng điện Foucault có thể làm nóng vật dẫn."
+    ],
+    "answer": 0,
+    "explanation": "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu."
+  }
+]

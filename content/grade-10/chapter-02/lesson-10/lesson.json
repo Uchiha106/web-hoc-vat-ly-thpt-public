@@ -1,0 +1,18 @@
+{
+  "number": 10,
+  "grade": 10,
+  "title": "BÀI 10. SỰ RƠI TỰ DO",
+  "summary": "Khi thả từ nghỉ, v = gt và d = gt²/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ nghỉ, bỏ qua sức cản: các đoạn rơi trong ba giây đầu có tỉ lệ 1 : 3 : 5."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Bốn vị trí theo trục thẳng đứng tại 0, 1, 2 và 3 giây, khoảng cách liên tiếp theo tỉ lệ 1, 3, 5."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 44–46",
+  "printedPage": 44
+}

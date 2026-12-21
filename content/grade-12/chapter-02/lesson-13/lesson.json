@@ -1,0 +1,18 @@
+{
+  "number": 13,
+  "grade": 12,
+  "title": "Bài 13. Bài tập khí lí tưởng",
+  "summary": "pV/T không đổi với lượng khí lí tưởng cố định.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu p tăng gấp đôi và T tăng gấp rưỡi, V còn 3/4 giá trị ban đầu."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai cột cho trạng thái 1 và 2, nối bằng hệ thức V₂/V₁ = (T₂/T₁)(p₁/p₂) = 3/4."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 52–55",
+  "printedPage": 52
+}

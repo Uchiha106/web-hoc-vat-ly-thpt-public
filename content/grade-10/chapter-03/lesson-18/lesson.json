@@ -1,0 +1,18 @@
+{
+  "number": 18,
+  "grade": 10,
+  "title": "BÀI 18. LỰC MA SÁT",
+  "summary": "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khối đang trượt sang phải trên sàn đứng yên: ma sát hướng sang trái, Fₘₛ = μₜN."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Khối trên sàn; vận tốc sang phải, ma sát sang trái, phản lực lên trên và trọng lực xuống dưới."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 72–76",
+  "printedPage": 72
+}

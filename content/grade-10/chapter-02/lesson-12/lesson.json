@@ -1,0 +1,18 @@
+{
+  "number": 12,
+  "grade": 10,
+  "title": "BÀI 12. CHUYỂN ĐỘNG NÉM",
+  "summary": "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sau mỗi khoảng thời gian bằng nhau, Δx không đổi còn Δy tăng dần."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Bốn điểm trên quỹ đạo cong: chúng cách đều theo ngang và xa dần theo chiều rơi."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 49–55",
+  "printedPage": 49
+}

@@ -1,0 +1,18 @@
+{
+  "number": 11,
+  "grade": 11,
+  "title": "Bài 11. Sóng điện từ",
+  "summary": "Sóng điện từ truyền được trong chân không.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). E và B dao động theo hai phương vuông góc nhau và đều vuông góc phương truyền."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai đường dạng sin biểu diễn E và B cùng pha trong hai mặt phẳng vuông góc trên cùng trục truyền."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 44–47",
+  "printedPage": 44
+}

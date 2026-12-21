@@ -1,0 +1,18 @@
+{
+  "number": 26,
+  "grade": 11,
+  "title": "Bài 26. Đo suất điện động và điện trở trong",
+  "summary": "U = ℰ − Ir khi nguồn phát điện.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đo U ở nhiều giá trị I; giao điểm với trục U là ℰ, độ lớn của độ dốc là r."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đường thẳng U giảm khi I tăng; điểm I bằng 0 là suất điện động và dốc âm bằng trừ r."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 111–113",
+  "printedPage": 111
+}

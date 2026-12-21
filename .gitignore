@@ -1,0 +1,6 @@
+Docs/
+tests/
+scripts/
+firestore.rules
+firebase.json
+*.log

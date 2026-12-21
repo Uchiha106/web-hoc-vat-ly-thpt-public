@@ -1,0 +1,18 @@
+{
+  "number": 1,
+  "grade": 10,
+  "title": "BÀI 1. LÀM QUEN VỚI VẬT LÍ",
+  "summary": "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Một quy luật vật lí có thể kiểm tra bằng phép đo."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đo thời gian viên bi lăn trên máng, lập đồ thị và thử dự đoán lần đo tiếp."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 6–11",
+  "printedPage": 6
+}

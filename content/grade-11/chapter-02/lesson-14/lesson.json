@@ -1,0 +1,18 @@
+{
+  "number": 14,
+  "grade": 11,
+  "title": "Bài 14. Bài tập sóng",
+  "summary": "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sóng có λ = 0,8 m và f = 5 Hz thì v = 4 m/s."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Trong một giây, sóng truyền thêm năm bước sóng, mỗi bước 0,8 mét."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 55–57",
+  "printedPage": 55
+}

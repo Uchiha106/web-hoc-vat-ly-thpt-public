@@ -1,0 +1,18 @@
+{
+  "number": 6,
+  "grade": 10,
+  "title": "BÀI 6. THỰC HÀNH: ĐO TỐC ĐỘ CỦA VẬT CHUYỂN ĐỘNG",
+  "summary": "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tính tốc độ trung bình s/Δt; lặp phép đo cùng điều kiện."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Xe đi qua cổng A lúc t₁ rồi cổng B lúc t₂; khoảng cách giữa hai cổng là s."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 30–33",
+  "printedPage": 30
+}

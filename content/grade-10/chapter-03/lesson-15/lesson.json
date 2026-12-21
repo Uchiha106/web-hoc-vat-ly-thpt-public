@@ -1,0 +1,18 @@
+{
+  "number": 15,
+  "grade": 10,
+  "title": "BÀI 15. ĐỊNH LUẬT 2 NEWTON",
+  "summary": "F = ma, với F là hợp lực.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu cùng hợp lực F, vật có khối lượng gấp đôi có gia tốc bằng một nửa."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai xe m và 2m: mũi tên hợp lực dài bằng nhau; mũi tên gia tốc xe 2m ngắn một nửa."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 63–66",
+  "printedPage": 63
+}

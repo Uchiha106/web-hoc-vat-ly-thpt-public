@@ -1,0 +1,18 @@
+{
+  "number": 19,
+  "grade": 10,
+  "title": "BÀI 19. LỰC CẢN VÀ LỰC NÂNG",
+  "summary": "Lực cản chống lại chuyển động tương đối với môi trường.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực cản ngược chiều chuyển động tương đối; lực nâng vuông góc phương đó."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Mặt cắt cánh chuyển động sang phải so với không khí, lực cản sang trái và lực nâng lên trên."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 77–79",
+  "printedPage": 77
+}

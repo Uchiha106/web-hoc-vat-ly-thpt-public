@@ -1,0 +1,1722 @@
+[
+  {
+    "grade": 10,
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Mở đầu",
+        "lessons": [
+          {
+            "number": 1,
+            "grade": 10,
+            "title": "BÀI 1. LÀM QUEN VỚI VẬT LÍ",
+            "summary": "Vật lí nghiên cứu vật chất, năng lượng và quy luật vận động.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Một quy luật vật lí có thể kiểm tra bằng phép đo."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đo thời gian viên bi lăn trên máng, lập đồ thị và thử dự đoán lần đo tiếp."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 6–11",
+            "printedPage": 6,
+            "path": "content/grade-10/chapter-01/lesson-01/content.md"
+          },
+          {
+            "number": 2,
+            "grade": 10,
+            "title": "BÀI 2. CÁC QUY TẮC AN TOÀN TRONG PHÒNG THỰC HÀNH VẬT LÍ",
+            "summary": "Ngắt nguồn điện trước khi thay đổi mạch.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ngắt nguồn trước khi thay dây; kiểm tra mạch rồi mới cấp điện lại."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Sơ đồ ba bước: ngắt nguồn, thay dây và kiểm tra, sau đó cấp điện."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 12–16",
+            "printedPage": 12,
+            "path": "content/grade-10/chapter-01/lesson-02/content.md"
+          },
+          {
+            "number": 3,
+            "grade": 10,
+            "title": "BÀI 3. THỰC HÀNH TÍNH SAI SỐ TRONG PHÉP ĐO. GHI KẾT QUẢ ĐO",
+            "summary": "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu l̄ = 20,0 cm và Δl = 0,2 cm thì sai số tỉ đối là 1%."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Trục độ dài đánh dấu giá trị 20,0 cm và hai mốc 19,8; 20,2 cm của khoảng biểu diễn."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 17–20",
+            "printedPage": 17,
+            "path": "content/grade-10/chapter-01/lesson-03/content.md"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Động học",
+        "lessons": [
+          {
+            "number": 4,
+            "grade": 10,
+            "title": "BÀI 4. ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC",
+            "summary": "Quãng đường là vô hướng; độ dịch chuyển là vectơ.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đi 3 m sang phải rồi 4 m lên: quãng đường 7 m, độ lớn dịch chuyển 5 m."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường đi A–B–C gồm hai cạnh vuông góc 3 m và 4 m; vectơ từ A đến C dài 5 m."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 21–22",
+            "printedPage": 21,
+            "path": "content/grade-10/chapter-02/lesson-04/content.md"
+          },
+          {
+            "number": 5,
+            "grade": 10,
+            "title": "BÀI 5. TỐC ĐỘ VÀ VẬN TỐC",
+            "summary": "Tốc độ trung bình = quãng đường / thời gian.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đi 6 m rồi quay về trong 4 s: tốc độ trung bình 3 m/s, vận tốc trung bình bằng 0."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai mũi tên ngược chiều trên đoạn A–B, mỗi lượt 6 m; đầu và cuối cùng ở A."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 23–29",
+            "printedPage": 23,
+            "path": "content/grade-10/chapter-02/lesson-05/content.md"
+          },
+          {
+            "number": 6,
+            "grade": 10,
+            "title": "BÀI 6. THỰC HÀNH: ĐO TỐC ĐỘ CỦA VẬT CHUYỂN ĐỘNG",
+            "summary": "Đo quãng đường và thời gian, lặp lại để giảm sai số ngẫu nhiên.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tính tốc độ trung bình s/Δt; lặp phép đo cùng điều kiện."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Xe đi qua cổng A lúc t₁ rồi cổng B lúc t₂; khoảng cách giữa hai cổng là s."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 30–33",
+            "printedPage": 30,
+            "path": "content/grade-10/chapter-02/lesson-06/content.md"
+          },
+          {
+            "number": 7,
+            "grade": 10,
+            "title": "BÀI 7. ĐỒ THỊ ĐỘ DỊCH CHUYỂN – THỜI GIAN",
+            "summary": "Độ dốc đồ thị độ dịch chuyển theo thời gian là vận tốc.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Cùng độ dời 4 m, trong 2 s thì v = 2 m/s, trong 4 s thì v = 1 m/s."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị d–t: đường xanh đến 4 m sau 2 s dốc hơn đường lục đến 4 m sau 4 s."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 34–36",
+            "printedPage": 34,
+            "path": "content/grade-10/chapter-02/lesson-07/content.md"
+          },
+          {
+            "number": 8,
+            "grade": 10,
+            "title": "BÀI 8. CHUYỂN ĐỘNG BIẾN ĐỔI. GIA TỐC",
+            "summary": "a = Δv/Δt.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Vận tốc tăng từ 2 lên 8 m/s trong 3 s: a = +2 m/s²."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đoạn thẳng từ 2 đến 8 m/s; hai đoạn nét đứt đánh dấu độ tăng 6 m/s và 3 giây."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 37–39",
+            "printedPage": 37,
+            "path": "content/grade-10/chapter-02/lesson-08/content.md"
+          },
+          {
+            "number": 9,
+            "grade": 10,
+            "title": "BÀI 9. CHUYỂN ĐỘNG THẲNG BIẾN ĐỔI ĐỀU",
+            "summary": "v = v₀ + at; d = v₀t + at²/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Vận tốc tăng đều từ 2 đến 6 m/s trong 4 s: d = 8 + 8 = 16 m."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hình thang dưới đường v–t được chia thành hình chữ nhật 8 m và tam giác 8 m."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 40–43",
+            "printedPage": 40,
+            "path": "content/grade-10/chapter-02/lesson-09/content.md"
+          },
+          {
+            "number": 10,
+            "grade": 10,
+            "title": "BÀI 10. SỰ RƠI TỰ DO",
+            "summary": "Khi thả từ nghỉ, v = gt và d = gt²/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ nghỉ, bỏ qua sức cản: các đoạn rơi trong ba giây đầu có tỉ lệ 1 : 3 : 5."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Bốn vị trí theo trục thẳng đứng tại 0, 1, 2 và 3 giây, khoảng cách liên tiếp theo tỉ lệ 1, 3, 5."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 44–46",
+            "printedPage": 44,
+            "path": "content/grade-10/chapter-02/lesson-10/content.md"
+          },
+          {
+            "number": 11,
+            "grade": 10,
+            "title": "BÀI 11. THỰC HÀNH: ĐO GIA TỐC RƠI TỰ DO",
+            "summary": "Với vật thả từ nghỉ, g = 2h/t².",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thả vật từ nghỉ, đo h và t rồi tính g = 2h/t²; lặp và so sánh các kết quả."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Vật tại cơ cấu thả và cảm biến dưới thấp; hệ đo ghi thời gian rơi qua độ cao h."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 47–48",
+            "printedPage": 47,
+            "path": "content/grade-10/chapter-02/lesson-11/content.md"
+          },
+          {
+            "number": 12,
+            "grade": 10,
+            "title": "BÀI 12. CHUYỂN ĐỘNG NÉM",
+            "summary": "Bỏ qua cản không khí, gia tốc theo phương thẳng đứng là g.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sau mỗi khoảng thời gian bằng nhau, Δx không đổi còn Δy tăng dần."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Bốn điểm trên quỹ đạo cong: chúng cách đều theo ngang và xa dần theo chiều rơi."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 49–55",
+            "printedPage": 49,
+            "path": "content/grade-10/chapter-02/lesson-12/content.md"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Động lực học",
+        "lessons": [
+          {
+            "number": 13,
+            "grade": 10,
+            "title": "BÀI 13. TỔNG HỢP VÀ PHÂN TÍCH LỰC. CÂN BẰNG LỰC",
+            "summary": "Hợp lực là tổng vectơ các lực.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực cân bằng với hai lực có độ lớn bằng hợp lực và ngược chiều hợp lực."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai lực vuông góc và đường chéo hợp lực; vectơ đối của đường chéo là lực cân bằng."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 56–59",
+            "printedPage": 56,
+            "path": "content/grade-10/chapter-03/lesson-13/content.md"
+          },
+          {
+            "number": 14,
+            "grade": 10,
+            "title": "BÀI 14. ĐỊNH LUẬT 1 NEWTON",
+            "summary": "Hợp lực bằng 0 thì vận tốc không đổi.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu xe đang chạy và hợp lực bằng 0 thì xe tiếp tục chạy thẳng đều."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Bốn vị trí xe cách đều theo thời gian; vectơ vận tốc cùng hướng và cùng độ dài."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 60–62",
+            "printedPage": 60,
+            "path": "content/grade-10/chapter-03/lesson-14/content.md"
+          },
+          {
+            "number": 15,
+            "grade": 10,
+            "title": "BÀI 15. ĐỊNH LUẬT 2 NEWTON",
+            "summary": "F = ma, với F là hợp lực.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu cùng hợp lực F, vật có khối lượng gấp đôi có gia tốc bằng một nửa."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai xe m và 2m: mũi tên hợp lực dài bằng nhau; mũi tên gia tốc xe 2m ngắn một nửa."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 63–66",
+            "printedPage": 63,
+            "path": "content/grade-10/chapter-03/lesson-15/content.md"
+          },
+          {
+            "number": 16,
+            "grade": 10,
+            "title": "BÀI 16. ĐỊNH LUẬT 3 NEWTON",
+            "summary": "Hai lực tương tác tác dụng lên hai vật khác nhau.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai lực có cùng độ lớn, ngược chiều, nhưng không triệt tiêu trên cùng một vật."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai xe A và B tương tác; lực trên A chỉ trái, lực trên B chỉ phải."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 67–68",
+            "printedPage": 67,
+            "path": "content/grade-10/chapter-03/lesson-16/content.md"
+          },
+          {
+            "number": 17,
+            "grade": 10,
+            "title": "BÀI 17. TRỌNG LỰC VÀ LỰC CĂNG",
+            "summary": "Trọng lượng P = mg.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khi vật đứng yên, lực căng và trọng lực cân bằng: T = P = mg về độ lớn."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai vectơ cùng độ dài trên vật treo: lực căng hướng lên, trọng lực hướng xuống."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 69–71",
+            "printedPage": 69,
+            "path": "content/grade-10/chapter-03/lesson-17/content.md"
+          },
+          {
+            "number": 18,
+            "grade": 10,
+            "title": "BÀI 18. LỰC MA SÁT",
+            "summary": "Ma sát trượt có độ lớn F = μN trong mô hình đơn giản.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khối đang trượt sang phải trên sàn đứng yên: ma sát hướng sang trái, Fₘₛ = μₜN."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Khối trên sàn; vận tốc sang phải, ma sát sang trái, phản lực lên trên và trọng lực xuống dưới."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 72–76",
+            "printedPage": 72,
+            "path": "content/grade-10/chapter-03/lesson-18/content.md"
+          },
+          {
+            "number": 19,
+            "grade": 10,
+            "title": "BÀI 19. LỰC CẢN VÀ LỰC NÂNG",
+            "summary": "Lực cản chống lại chuyển động tương đối với môi trường.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực cản ngược chiều chuyển động tương đối; lực nâng vuông góc phương đó."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Mặt cắt cánh chuyển động sang phải so với không khí, lực cản sang trái và lực nâng lên trên."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 77–79",
+            "printedPage": 77,
+            "path": "content/grade-10/chapter-03/lesson-19/content.md"
+          },
+          {
+            "number": 20,
+            "grade": 10,
+            "title": "BÀI 20. MỘT SỐ VÍ DỤ VỀ CÁCH GIẢI BÀI TOÁN ĐỘNG LỰC HỌC",
+            "summary": "Chiếu phương trình hợp lực lên các trục tọa độ.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Mặt nhẵn: thành phần dọc dốc của trọng lực làm vật tăng tốc xuống dốc."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hộp trên dốc 30 độ; trọng lực thẳng đứng và các thành phần song song, vuông góc mặt dốc."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 80–82",
+            "printedPage": 80,
+            "path": "content/grade-10/chapter-03/lesson-20/content.md"
+          },
+          {
+            "number": 21,
+            "grade": 10,
+            "title": "BÀI 21. MOMENT LỰC. CÂN BẰNG CỦA VẬT RẮN",
+            "summary": "M = Fd, d là cánh tay đòn.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Moment có độ lớn M = Fd; d đo từ trục quay đến giá của lực."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Thanh ngang có trục O và lực hướng xuống; đoạn d nằm ngang và vuông góc giá lực."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 83–87",
+            "printedPage": 83,
+            "path": "content/grade-10/chapter-03/lesson-21/content.md"
+          },
+          {
+            "number": 22,
+            "grade": 10,
+            "title": "BÀI 22. THỰC HÀNH: TỔNG HỢP LỰC",
+            "summary": "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với 3 N và 4 N vuông góc, lực kế cân bằng chỉ 5 N trong mô hình lí tưởng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Tại vòng O có hai lực kế vuông góc 3 N và 4 N; lực kéo cân bằng ngược đường chéo 5 N."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 88–90",
+            "printedPage": 88,
+            "path": "content/grade-10/chapter-03/lesson-22/content.md"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Năng lượng, công, công suất",
+        "lessons": [
+          {
+            "number": 23,
+            "grade": 10,
+            "title": "BÀI 23. NĂNG LƯỢNG. CÔNG CƠ HỌC",
+            "summary": "A = Fs cos α với lực không đổi.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực không đổi tạo góc α với hướng dịch chuyển: A = Fs cos α."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Vectơ lực nghiêng lên; hình chiếu lên phương dịch chuyển mang nhãn F cos α."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 91–95",
+            "printedPage": 91,
+            "path": "content/grade-10/chapter-04/lesson-23/content.md"
+          },
+          {
+            "number": 24,
+            "grade": 10,
+            "title": "BÀI 24. CÔNG SUẤT",
+            "summary": "P = A/t.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Cùng thực hiện 120 J: trong 3 s đạt 40 W, trong 6 s đạt 20 W."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai thanh thời gian dài theo tỉ lệ 3 và 6 giây; công suất trên mỗi thanh lần lượt là 40 và 20 watt."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 96–98",
+            "printedPage": 96,
+            "path": "content/grade-10/chapter-04/lesson-24/content.md"
+          },
+          {
+            "number": 25,
+            "grade": 10,
+            "title": "BÀI 25. ĐỘNG NĂNG, THẾ NĂNG",
+            "summary": "Wđ = mv²/2; Wt = mgh gần mặt đất.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thế năng trọng trường phụ thuộc mốc độ cao; động năng phụ thuộc tốc độ."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Cùng một vật được biểu diễn ở vị trí cao h với v bằng 0 và tại mốc h bằng 0 với v khác 0."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 99–101",
+            "printedPage": 99,
+            "path": "content/grade-10/chapter-04/lesson-25/content.md"
+          },
+          {
+            "number": 26,
+            "grade": 10,
+            "title": "BÀI 26. CƠ NĂNG VÀ ĐỊNH LUẬT BẢO TOÀN CƠ NĂNG",
+            "summary": "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu chỉ trọng lực sinh công, tổng hai phần năng lượng không đổi."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Ba cột bằng chiều cao: ở cao chỉ có thế năng, giữa có hai phần bằng nhau, tại mốc chỉ còn động năng."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 102–105",
+            "printedPage": 102,
+            "path": "content/grade-10/chapter-04/lesson-26/content.md"
+          },
+          {
+            "number": 27,
+            "grade": 10,
+            "title": "BÀI 27. HIỆU SUẤT",
+            "summary": "H = năng lượng có ích / năng lượng toàn phần × 100%.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu 100 J đầu vào cho 75 J có ích và 25 J hao phí thì hiệu suất bằng 75%."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Một thanh 100 J được chia theo đúng tỉ lệ 75 J có ích và 25 J hao phí."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 106–109",
+            "printedPage": 106,
+            "path": "content/grade-10/chapter-04/lesson-27/content.md"
+          }
+        ]
+      },
+      {
+        "number": 5,
+        "title": "Động lượng",
+        "lessons": [
+          {
+            "number": 28,
+            "grade": 10,
+            "title": "BÀI 28. ĐỘNG LƯỢNG",
+            "summary": "p = mv (dạng vectơ).",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Cùng tốc độ, vật 2m có độ lớn động lượng gấp đôi vật m."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai xe m và 2m có vận tốc sang phải dài bằng nhau; vectơ động lượng xe 2m dài gấp đôi."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 110–112",
+            "printedPage": 110,
+            "path": "content/grade-10/chapter-05/lesson-28/content.md"
+          },
+          {
+            "number": 29,
+            "grade": 10,
+            "title": "BÀI 29. ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG",
+            "summary": "Tổng động lượng hệ kín không đổi.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hệ kín, hai xe cùng khối lượng m: xe đang chạy với u nhập vào xe đứng yên, cả hai cùng chạy u/2."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Trước va chạm một xe chạy u; sau va chạm khối 2m chạy u/2, tổng động lượng vẫn là mu."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 113–115",
+            "printedPage": 113,
+            "path": "content/grade-10/chapter-05/lesson-29/content.md"
+          },
+          {
+            "number": 30,
+            "grade": 10,
+            "title": "BÀI 30. THỰC HÀNH: XÁC ĐỊNH ĐỘNG LƯỢNG TRƯỚC VÀ SAU VA CHẠM",
+            "summary": "So sánh tổng động lượng trước và sau va chạm.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Chọn chiều dương và dùng vận tốc có dấu; so sánh chênh lệch với sai số phép đo."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Bảng kiểm gồm đo m và v có dấu, cộng động lượng của hai xe trước và sau, rồi so sánh hai tổng."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 116–119",
+            "printedPage": 116,
+            "path": "content/grade-10/chapter-05/lesson-30/content.md"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "Chuyển động tròn đều",
+        "lessons": [
+          {
+            "number": 31,
+            "grade": 10,
+            "title": "BÀI 31. ĐỘNG HỌC CỦA CHUYỂN ĐỘNG TRÒN ĐỀU",
+            "summary": "v = ωr; ω = 2π/T.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong thời gian t, bán kính quét góc ωt; tốc độ dài v = ωr."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường tròn có bán kính nối tâm với vật và vectơ vận tốc tiếp tuyến hướng lên."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 120–122",
+            "printedPage": 120,
+            "path": "content/grade-10/chapter-06/lesson-31/content.md"
+          },
+          {
+            "number": 32,
+            "grade": 10,
+            "title": "BÀI 32. LỰC HƯỚNG TÂM VÀ GIA TỐC HƯỚNG TÂM",
+            "summary": "a = v²/r; F = mv²/r.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Gia tốc và hợp lực hướng tâm chỉ vào tâm; vận tốc nằm theo tiếp tuyến."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Từ vật bên phải đường tròn, mũi tên gia tốc chỉ trái về tâm, vận tốc chỉ lên theo tiếp tuyến."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 123–127",
+            "printedPage": 123,
+            "path": "content/grade-10/chapter-06/lesson-32/content.md"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "Biến dạng vật rắn. Áp suất chất lỏng",
+        "lessons": [
+          {
+            "number": 33,
+            "grade": 10,
+            "title": "BÀI 33. BIẾN DẠNG CỦA VẬT RẮN",
+            "summary": "Trong giới hạn đàn hồi, F = k|Δl|.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở đoạn tuyến tính, lực kéo tăng tỉ lệ với độ dãn; độ dốc là k."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị lực theo độ dãn là đoạn thẳng đi qua gốc trong miền Hooke."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 128–130",
+            "printedPage": 128,
+            "path": "content/grade-10/chapter-07/lesson-33/content.md"
+          },
+          {
+            "number": 34,
+            "grade": 10,
+            "title": "BÀI 34. KHỐI LƯỢNG RIÊNG. ÁP SUẤT CHẤT LỎNG",
+            "summary": "ρ = m/V; độ tăng áp suất chất lỏng Δp = ρgh.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong cùng chất lỏng đứng yên, A và B cùng độ sâu có cùng áp suất; C sâu hơn thì áp suất lớn hơn."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Bể chứa có hai điểm A và B trên cùng đường ngang; C thấp hơn A một đoạn h."
+            },
+            "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 131–135",
+            "printedPage": 131,
+            "path": "content/grade-10/chapter-07/lesson-34/content.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 11,
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Dao động",
+        "lessons": [
+          {
+            "number": 1,
+            "grade": 11,
+            "title": "Bài 1. Dao động điều hòa",
+            "summary": "x = A cos(ωt + φ).",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Biên độ A là độ lệch lớn nhất so với vị trí cân bằng x = 0."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị cosin bắt đầu ở +A, đi qua vị trí cân bằng rồi đến biên −A."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 6–9",
+            "printedPage": 6,
+            "path": "content/grade-11/chapter-01/lesson-01/content.md"
+          },
+          {
+            "number": 2,
+            "grade": 11,
+            "title": "Bài 2. Mô tả dao động điều hòa",
+            "summary": "T = 2π/ω; f = 1/T.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thời gian giữa hai đỉnh liên tiếp là T; trong một giây có f = 1/T chu kì."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai đỉnh của đường cosin tại 0 và T; hai đường dóng đánh dấu khoảng thời gian T."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 10–13",
+            "printedPage": 10,
+            "path": "content/grade-11/chapter-01/lesson-02/content.md"
+          },
+          {
+            "number": 3,
+            "grade": 11,
+            "title": "Bài 3. Vận tốc và gia tốc",
+            "summary": "a = −ω²x; tốc độ cực đại ωA.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong dao động điều hòa, a = −ω²x: xa cân bằng thì độ lớn gia tốc tăng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Trên trục li độ, các mũi tên gia tốc ở −A và +A đều chỉ về giữa; tại 0 thì gia tốc bằng 0."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 14–16",
+            "printedPage": 14,
+            "path": "content/grade-11/chapter-01/lesson-03/content.md"
+          },
+          {
+            "number": 4,
+            "grade": 11,
+            "title": "Bài 4. Bài tập dao động",
+            "summary": "Tại biên vận tốc bằng 0.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ +A đến −A mất T/2; ở hai biên v = 0, tại cân bằng trên lượt này v = −ωA."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Trục x với mũi tên đi từ +A qua 0 tới −A; ba mốc thời gian 0, T/4 và T/2."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 17–19",
+            "printedPage": 17,
+            "path": "content/grade-11/chapter-01/lesson-04/content.md"
+          },
+          {
+            "number": 5,
+            "grade": 11,
+            "title": "Bài 5. Năng lượng dao động",
+            "summary": "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Không có ma sát, W = kA²/2; thế năng tỉ lệ với x²."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Ba cột cùng tổng năng lượng: ở x = 0 chỉ có động năng, ở A/2 có 1/4 thế năng, ở A chỉ có thế năng."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 20–23",
+            "printedPage": 20,
+            "path": "content/grade-11/chapter-01/lesson-05/content.md"
+          },
+          {
+            "number": 6,
+            "grade": 11,
+            "title": "Bài 6. Dao động tắt dần và cộng hưởng",
+            "summary": "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hệ tắt dần yếu có biên độ đáp ứng lớn khi tần số cưỡng bức gần tần số riêng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị biên độ theo tần số kích thích có đỉnh gần tần số riêng f₀; đỉnh thấp hơn khi cản lớn hơn."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 24–27",
+            "printedPage": 24,
+            "path": "content/grade-11/chapter-01/lesson-06/content.md"
+          },
+          {
+            "number": 7,
+            "grade": 11,
+            "title": "Bài 7. Bài tập năng lượng dao động",
+            "summary": "Tại vị trí cân bằng động năng cực đại.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ví dụ tại x = A/2: Wt/W = 1/4, nên Wđ/W = 3/4."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "So với tổng năng lượng, thế năng chiếm một phần tư và động năng chiếm ba phần tư tại A/2."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 28–31",
+            "printedPage": 28,
+            "path": "content/grade-11/chapter-01/lesson-07/content.md"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Sóng",
+        "lessons": [
+          {
+            "number": 8,
+            "grade": 11,
+            "title": "Bài 8. Mô tả sóng",
+            "summary": "λ = v/f.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ảnh chụp dạng sóng tại một thời điểm: khoảng cách hai đỉnh liên tiếp là λ = v/f."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị li độ theo vị trí; hai đỉnh liên tiếp được dóng xuống trục khoảng cách để đo lambda."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 32–36",
+            "printedPage": 32,
+            "path": "content/grade-11/chapter-02/lesson-08/content.md"
+          },
+          {
+            "number": 9,
+            "grade": 11,
+            "title": "Bài 9. Sóng ngang và sóng dọc",
+            "summary": "Sóng ngang có phương dao động vuông góc phương truyền.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sóng ngang: phương dao động vuông góc hướng truyền. Sóng dọc: hai phương song song."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai hàng minh họa: sóng ngang có mũi tên dao động lên–xuống, sóng dọc có vùng nén và mũi tên trái–phải."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 37–40",
+            "printedPage": 37,
+            "path": "content/grade-11/chapter-02/lesson-09/content.md"
+          },
+          {
+            "number": 10,
+            "grade": 11,
+            "title": "Bài 10. Đo tần số sóng âm",
+            "summary": "Tần số là số chu kì trong một giây.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu hai đỉnh liên tiếp cách 2 ms thì f = 1/0,002 s = 500 Hz."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị tín hiệu theo thời gian cho các đỉnh tại 0, 2 và 4 mili giây."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 41–43",
+            "printedPage": 41,
+            "path": "content/grade-11/chapter-02/lesson-10/content.md"
+          },
+          {
+            "number": 11,
+            "grade": 11,
+            "title": "Bài 11. Sóng điện từ",
+            "summary": "Sóng điện từ truyền được trong chân không.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). E và B dao động theo hai phương vuông góc nhau và đều vuông góc phương truyền."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai đường dạng sin biểu diễn E và B cùng pha trong hai mặt phẳng vuông góc trên cùng trục truyền."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 44–47",
+            "printedPage": 44,
+            "path": "content/grade-11/chapter-02/lesson-11/content.md"
+          },
+          {
+            "number": 12,
+            "grade": 11,
+            "title": "Bài 12. Giao thoa sóng",
+            "summary": "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai nguồn cùng pha: tại M, nếu |d₂ − d₁| = kλ thì biên độ đạt cực đại giao thoa."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai nguồn S₁ và S₂ nối tới M bằng hai đoạn có chiều dài d₁, d₂ khác nhau."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 48–51",
+            "printedPage": 48,
+            "path": "content/grade-11/chapter-02/lesson-12/content.md"
+          },
+          {
+            "number": 13,
+            "grade": 11,
+            "title": "Bài 13. Sóng dừng",
+            "summary": "Hai nút liên tiếp cách nhau λ/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai nút liền kề cách λ/2; một bụng ở chính giữa hai nút."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai đường bao đối nhau cắt tại bốn nút; ba bụng nằm giữa các cặp nút."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 52–54",
+            "printedPage": 52,
+            "path": "content/grade-11/chapter-02/lesson-13/content.md"
+          },
+          {
+            "number": 14,
+            "grade": 11,
+            "title": "Bài 14. Bài tập sóng",
+            "summary": "Tốc độ truyền sóng bằng bước sóng nhân tần số.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sóng có λ = 0,8 m và f = 5 Hz thì v = 4 m/s."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Trong một giây, sóng truyền thêm năm bước sóng, mỗi bước 0,8 mét."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 55–57",
+            "printedPage": 55,
+            "path": "content/grade-11/chapter-02/lesson-14/content.md"
+          },
+          {
+            "number": 15,
+            "grade": 11,
+            "title": "Bài 15. Đo tốc độ truyền âm",
+            "summary": "v = s/t khi đo thời gian truyền trên quãng đường s.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đặt hai micrô thẳng hàng với nguồn; v = s/(t₂ − t₁)."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Xung âm phát từ trái lần lượt tới hai micrô cách s, tại t₁ rồi t₂."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 58–60",
+            "printedPage": 58,
+            "path": "content/grade-11/chapter-02/lesson-15/content.md"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Điện trường",
+        "lessons": [
+          {
+            "number": 16,
+            "grade": 11,
+            "title": "Bài 16. Lực tương tác điện tích",
+            "summary": "F = k|q₁q₂|/r² trong chân không.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai điện tích cùng dấu đẩy nhau; giữ nguyên điện tích, tăng khoảng cách gấp đôi làm lực còn 1/4."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai điện tích dương có lực hướng ra ngoài; ở hàng dưới khoảng cách gấp đôi, vectơ lực ngắn một phần tư."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 61–64",
+            "printedPage": 61,
+            "path": "content/grade-11/chapter-03/lesson-16/content.md"
+          },
+          {
+            "number": 17,
+            "grade": 11,
+            "title": "Bài 17. Điện trường",
+            "summary": "E = F/q với điện tích thử dương.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đặt điện tích thử dương: lực điện trên nó cùng chiều với vectơ E tại vị trí thử."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Các mũi tên điện trường tỏa ra từ điện tích dương; điểm M bên phải có E hướng phải."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 65–70",
+            "printedPage": 65,
+            "path": "content/grade-11/chapter-03/lesson-17/content.md"
+          },
+          {
+            "number": 18,
+            "grade": 11,
+            "title": "Bài 18. Điện trường đều",
+            "summary": "E = U/d về độ lớn giữa hai bản song song lí tưởng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Bỏ qua hiệu ứng mép: E có hướng từ bản dương sang bản âm, độ lớn U/d."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai bản đứng song song có dấu cộng và trừ; mũi tên trường ngang đều nhau giữa hai bản."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 71–75",
+            "printedPage": 71,
+            "path": "content/grade-11/chapter-03/lesson-18/content.md"
+          },
+          {
+            "number": 19,
+            "grade": 11,
+            "title": "Bài 19. Thế năng điện",
+            "summary": "Công lực điện bằng độ giảm thế năng điện.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Điện tích dương đi cùng chiều E: lực điện sinh công dương, thế năng giảm."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Điện tích dương đi từ A sang B cùng hướng E; thế năng tại A cao hơn B."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 76–78",
+            "printedPage": 76,
+            "path": "content/grade-11/chapter-03/lesson-19/content.md"
+          },
+          {
+            "number": 20,
+            "grade": 11,
+            "title": "Bài 20. Điện thế",
+            "summary": "V = W/q với cùng mốc thế năng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tại cùng điểm và cùng mốc, W = qV; gấp đôi q thì thế năng gấp đôi."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Tại điểm M có điện thế 3 V, điện tích +1 microcoulomb có thế năng 3 microjoule, +2 có 6."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 79–82",
+            "printedPage": 79,
+            "path": "content/grade-11/chapter-03/lesson-20/content.md"
+          },
+          {
+            "number": 21,
+            "grade": 11,
+            "title": "Bài 21. Tụ điện",
+            "summary": "C = Q/U; W = CU²/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai bản mang +Q và −Q. Với tụ cố định, Q = CU và năng lượng lưu trữ W = CU²/2."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Kí hiệu hai bản tụ song song mang điện trái dấu; hiệu điện thế giữa hai bản là U."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 83–90",
+            "printedPage": 83,
+            "path": "content/grade-11/chapter-03/lesson-21/content.md"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Dòng điện. Mạch điện",
+        "lessons": [
+          {
+            "number": 22,
+            "grade": 11,
+            "title": "Bài 22. Cường độ dòng điện",
+            "summary": "I = Δq/Δt.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu 6 C qua tiết diện trong 3 s thì I trung bình là 2 A."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Ống dẫn có tiết diện S và mũi tên điện tích quy ước đi qua; 6 coulomb trong 3 giây."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 91–95",
+            "printedPage": 91,
+            "path": "content/grade-11/chapter-04/lesson-22/content.md"
+          },
+          {
+            "number": 23,
+            "grade": 11,
+            "title": "Bài 23. Điện trở và định luật Ohm",
+            "summary": "I = U/R đối với điện trở Ohm.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với điện trở 2 Ω, hiệu điện thế 4 V tạo dòng 2 A; độ dốc I theo U là 1/R."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị I–U là đường thẳng qua gốc và điểm U bằng 4 V, I bằng 2 A."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 96–101",
+            "printedPage": 96,
+            "path": "content/grade-11/chapter-04/lesson-23/content.md"
+          },
+          {
+            "number": 24,
+            "grade": 11,
+            "title": "Bài 24. Nguồn điện",
+            "summary": "Suất điện động ℰ = A/q; I = ℰ/(R+r) trong mạch kín đơn giản.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong mạch kín chỉ có tải R, dòng điện là ℰ/(R + r)."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Vòng mạch nối tiếp gồm điện trở ngoài R, nguồn suất điện động và điện trở trong r."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 102–105",
+            "printedPage": 102,
+            "path": "content/grade-11/chapter-04/lesson-24/content.md"
+          },
+          {
+            "number": 25,
+            "grade": 11,
+            "title": "Bài 25. Năng lượng và công suất điện",
+            "summary": "P = UI; A = UIt.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thiết bị 12 V, 2 A dùng trong 5 s: P = 24 W; điện năng tiêu thụ là 120 J."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hình chữ nhật dưới đồ thị công suất không đổi 24 W trong 5 giây có diện tích tương ứng 120 J."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 106–110",
+            "printedPage": 106,
+            "path": "content/grade-11/chapter-04/lesson-25/content.md"
+          },
+          {
+            "number": 26,
+            "grade": 11,
+            "title": "Bài 26. Đo suất điện động và điện trở trong",
+            "summary": "U = ℰ − Ir khi nguồn phát điện.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đo U ở nhiều giá trị I; giao điểm với trục U là ℰ, độ lớn của độ dốc là r."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường thẳng U giảm khi I tăng; điểm I bằng 0 là suất điện động và dốc âm bằng trừ r."
+            },
+            "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 111–113",
+            "printedPage": 111,
+            "path": "content/grade-11/chapter-04/lesson-26/content.md"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "grade": 12,
+    "chapters": [
+      {
+        "number": 1,
+        "title": "Vật lí nhiệt",
+        "lessons": [
+          {
+            "number": 1,
+            "grade": 12,
+            "title": "Bài 1. Cấu trúc chất và chuyển thể",
+            "summary": "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khi sôi, bọt hơi hình thành cả trong lòng chất lỏng và nổi lên mặt thoáng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai bình chất lỏng: bình bay hơi có mũi tên đi khỏi mặt thoáng, bình sôi có thêm các bọt hơi bên trong."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 6–9",
+            "printedPage": 6,
+            "path": "content/grade-12/chapter-01/lesson-01/content.md"
+          },
+          {
+            "number": 2,
+            "grade": 12,
+            "title": "Bài 2. Nội năng và định luật I nhiệt động lực học",
+            "summary": "ΔU = A + Q; A và Q dương khi hệ nhận công và nhiệt.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khí nhận công 30 J, tỏa 10 J: ΔU = (+30) + (−10) = +20 J."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hộp hệ khí, mũi tên công 30 J đi vào, mũi tên nhiệt 10 J đi ra."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 10–14",
+            "printedPage": 10,
+            "path": "content/grade-12/chapter-01/lesson-02/content.md"
+          },
+          {
+            "number": 3,
+            "grade": 12,
+            "title": "Bài 3. Nhiệt độ và nhiệt kế",
+            "summary": "T(K) = t(°C) + 273,15.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Một khoảng tăng 1 °C cũng là 1 K; hai thang có điểm 0 khác nhau."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai trục cùng tỉ lệ: 0 °C thẳng hàng 273,15 K và 100 °C thẳng hàng 373,15 K."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 15–19",
+            "printedPage": 15,
+            "path": "content/grade-12/chapter-01/lesson-03/content.md"
+          },
+          {
+            "number": 4,
+            "grade": 12,
+            "title": "Bài 4. Nhiệt dung riêng",
+            "summary": "Q = mcΔT khi không chuyển thể.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Không chuyển thể: cùng ΔT, gấp đôi m thì nhiệt lượng cần cung cấp gấp đôi."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai thanh nhiệt lượng có chiều dài Q và 2Q tương ứng với mẫu m và mẫu 2m."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 20–23",
+            "printedPage": 20,
+            "path": "content/grade-12/chapter-01/lesson-04/content.md"
+          },
+          {
+            "number": 5,
+            "grade": 12,
+            "title": "Bài 5. Nhiệt nóng chảy riêng",
+            "summary": "Q = mλ khi nóng chảy hoàn toàn ở nhiệt độ nóng chảy.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đoạn nằm ngang biểu diễn nhiệt cung cấp để chuyển hết khối lượng m từ rắn sang lỏng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị nhiệt độ theo nhiệt cung cấp: đoạn bằng đánh dấu bắt đầu và kết thúc nóng chảy."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 24–26",
+            "printedPage": 24,
+            "path": "content/grade-12/chapter-01/lesson-05/content.md"
+          },
+          {
+            "number": 6,
+            "grade": 12,
+            "title": "Bài 6. Nhiệt hóa hơi riêng",
+            "summary": "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở áp suất không đổi, hóa hơi hoàn toàn khối lượng m ở nhiệt độ sôi cần Q = mL."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị nhiệt độ theo nhiệt cung cấp: giai đoạn sôi là đoạn nằm ngang từ sôi đến hóa hơi hết."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 27–29",
+            "printedPage": 27,
+            "path": "content/grade-12/chapter-01/lesson-06/content.md"
+          },
+          {
+            "number": 7,
+            "grade": 12,
+            "title": "Bài 7. Bài tập vật lí nhiệt",
+            "summary": "Trong hệ cách nhiệt, nhiệt lượng tỏa ra bằng nhiệt lượng thu vào nếu không có công.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong hệ cách nhiệt, không có công và bỏ qua nhiệt dung bình: Q tỏa = Q thu về độ lớn."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai vật nóng và lạnh nằm trong hộp cách nhiệt; mũi tên nhiệt đi từ nóng sang lạnh."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 30–33",
+            "printedPage": 30,
+            "path": "content/grade-12/chapter-01/lesson-07/content.md"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "Khí lí tưởng",
+        "lessons": [
+          {
+            "number": 8,
+            "grade": 12,
+            "title": "Bài 8. Mô hình động học phân tử khí",
+            "summary": "Phân tử khí chuyển động hỗn loạn không ngừng.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Các phân tử khí ở xa nhau và chuyển động nhiệt không ngừng theo nhiều hướng."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Chín phân tử rải trong bình; các mũi tên vận tốc chỉ nhiều hướng khác nhau."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 34–36",
+            "printedPage": 34,
+            "path": "content/grade-12/chapter-02/lesson-08/content.md"
+          },
+          {
+            "number": 9,
+            "grade": 12,
+            "title": "Bài 9. Định luật Boyle",
+            "summary": "pV không đổi với lượng khí cố định ở nhiệt độ không đổi.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Giữ nhiệt độ và lượng khí: giảm thể tích còn một nửa làm áp suất tăng gấp đôi."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường p–V là hypebol; điểm thể tích V₁, áp suất p₁ và điểm thể tích V₁/2, áp suất 2p₁."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 37–40",
+            "printedPage": 37,
+            "path": "content/grade-12/chapter-02/lesson-09/content.md"
+          },
+          {
+            "number": 10,
+            "grade": 12,
+            "title": "Bài 10. Định luật Charles",
+            "summary": "V/T không đổi với lượng khí cố định ở áp suất không đổi.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với lượng khí cố định ở áp suất không đổi, V/T không đổi; T phải tính bằng kelvin."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường V–T thẳng: khi T tăng từ T₁ lên 2T₁ thì V tăng từ V₁ lên 2V₁."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 41–44",
+            "printedPage": 41,
+            "path": "content/grade-12/chapter-02/lesson-10/content.md"
+          },
+          {
+            "number": 11,
+            "grade": 12,
+            "title": "Bài 11. Phương trình trạng thái khí lí tưởng",
+            "summary": "pV = nRT.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ví dụ khí lí tưởng: n = 1 mol, T = 300 K, V = 0,025 m³ thì p ≈ 100 kPa."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Sơ đồ nối dữ kiện lượng khí, nhiệt độ, thể tích vào công thức p = nRT/V rồi đổi sang kilopascal."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 45–47",
+            "printedPage": 45,
+            "path": "content/grade-12/chapter-02/lesson-11/content.md"
+          },
+          {
+            "number": 12,
+            "grade": 12,
+            "title": "Bài 12. Áp suất và động năng phân tử",
+            "summary": "Động năng tịnh tiến trung bình = 3kT/2.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). K tăng theo T: khi nhiệt độ tuyệt đối gấp đôi, động năng tịnh tiến trung bình gấp đôi."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường thẳng động năng trung bình theo nhiệt độ tuyệt đối qua gốc, độ dốc 3k/2."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 48–51",
+            "printedPage": 48,
+            "path": "content/grade-12/chapter-02/lesson-12/content.md"
+          },
+          {
+            "number": 13,
+            "grade": 12,
+            "title": "Bài 13. Bài tập khí lí tưởng",
+            "summary": "pV/T không đổi với lượng khí lí tưởng cố định.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu p tăng gấp đôi và T tăng gấp rưỡi, V còn 3/4 giá trị ban đầu."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai cột cho trạng thái 1 và 2, nối bằng hệ thức V₂/V₁ = (T₂/T₁)(p₁/p₂) = 3/4."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 52–55",
+            "printedPage": 52,
+            "path": "content/grade-12/chapter-02/lesson-13/content.md"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "Từ trường",
+        "lessons": [
+          {
+            "number": 14,
+            "grade": 12,
+            "title": "Bài 14. Từ trường",
+            "summary": "Từ trường tác dụng lực từ lên dòng điện hoặc nam châm.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Bên ngoài nam châm, hướng đường sức từ đi từ cực Bắc N đến cực Nam S."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Nam châm nằm ngang với hai nhóm đường sức cong có mũi tên đi từ N bên trái sang S bên phải."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 56–60",
+            "printedPage": 56,
+            "path": "content/grade-12/chapter-03/lesson-14/content.md"
+          },
+          {
+            "number": 15,
+            "grade": 12,
+            "title": "Bài 15. Lực từ và cảm ứng từ",
+            "summary": "F = BIl sin α với dây thẳng trong từ trường đều.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu I sang phải và B đi vào mặt hình, lực từ F hướng lên; I vuông góc B nên F = BIl."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Dây nằm ngang, dòng điện sang phải; các dấu chéo biểu thị B đi vào hình, lực từ hướng lên."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 61–65",
+            "printedPage": 61,
+            "path": "content/grade-12/chapter-03/lesson-15/content.md"
+          },
+          {
+            "number": 16,
+            "grade": 12,
+            "title": "Bài 16. Từ thông và cảm ứng điện từ",
+            "summary": "Φ = BS cos α; suất điện động cảm ứng e = −ΔΦ/Δt (một vòng).",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ thông qua một vòng là BS cos α; biến thiên từ thông làm xuất hiện suất điện động."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Mặt vòng dưới dạng elip, pháp tuyến n hướng lên, B nghiêng sang phải; góc α nằm giữa n và B."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 66–71",
+            "printedPage": 66,
+            "path": "content/grade-12/chapter-03/lesson-16/content.md"
+          },
+          {
+            "number": 17,
+            "grade": 12,
+            "title": "Bài 17. Máy phát điện xoay chiều",
+            "summary": "Máy phát điện hoạt động dựa trên cảm ứng điện từ.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở mô hình lí tưởng, cuộn dây quay đều trong từ trường đều tạo suất điện động hình sin."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị e–t: ở 0 và T/2 suất điện động bằng 0, cực đại ở T/4 và cực tiểu ở 3T/4."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 72–77",
+            "printedPage": 72,
+            "path": "content/grade-12/chapter-03/lesson-17/content.md"
+          },
+          {
+            "number": 18,
+            "grade": 12,
+            "title": "Bài 18. Ứng dụng cảm ứng điện từ",
+            "summary": "Dòng điện Foucault có thể làm nóng vật dẫn.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ trường biến thiên tạo dòng xoáy trong đáy dẫn điện; đáy nóng do hiệu ứng Joule."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Các vòng dòng xoáy nằm trong đáy nồi; bên dưới là cuộn dây tạo từ trường biến thiên."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 78–81",
+            "printedPage": 78,
+            "path": "content/grade-12/chapter-03/lesson-18/content.md"
+          },
+          {
+            "number": 19,
+            "grade": 12,
+            "title": "Bài 19. Điện từ trường và sóng điện từ",
+            "summary": "Điện trường và từ trường biến thiên liên hệ với nhau.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tại một điểm trên đường truyền của sóng phẳng, E và B dao động cùng tần số và cùng pha."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai đồ thị theo thời gian tại một điểm: E và B có đỉnh và điểm qua không ở cùng thời điểm."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 82–85",
+            "printedPage": 82,
+            "path": "content/grade-12/chapter-03/lesson-19/content.md"
+          },
+          {
+            "number": 20,
+            "grade": 12,
+            "title": "Bài 20. Bài tập từ trường",
+            "summary": "Lực từ bằng 0 khi dòng điện song song từ trường.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Cùng B, I, l: khi I song song B thì F = 0, khi vuông góc thì F = BIl."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đồ thị F theo góc α từ 0 đến 180 độ, bằng 0 ở hai đầu và cao nhất ở 90 độ."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 86–90",
+            "printedPage": 86,
+            "path": "content/grade-12/chapter-03/lesson-20/content.md"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "Vật lí hạt nhân",
+        "lessons": [
+          {
+            "number": 21,
+            "grade": 12,
+            "title": "Bài 21. Cấu trúc hạt nhân",
+            "summary": "Số neutron N = A − Z.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hạt nhân carbon-14 có 6 proton và 14 − 6 = 8 neutron."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Kí hiệu carbon-14 có 14 ở chỉ số trên và 6 ở chỉ số dưới; hai nhãn giải thích số khối A và số proton Z."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 91–95",
+            "printedPage": 91,
+            "path": "content/grade-12/chapter-04/lesson-21/content.md"
+          },
+          {
+            "number": 22,
+            "grade": 12,
+            "title": "Bài 22. Phản ứng hạt nhân và năng lượng liên kết",
+            "summary": "Năng lượng liên kết E = Δmc².",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Độ hụt khối so với các nuclôn rời là Δm; cần ít nhất Δmc² để tách hạt nhân thành các nuclôn tự do ở trạng thái nghỉ."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Hai mức năng lượng: các nuclôn rời cao hơn hạt nhân liên kết một lượng Δmc²."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 96–103",
+            "printedPage": 96,
+            "path": "content/grade-12/chapter-04/lesson-22/content.md"
+          },
+          {
+            "number": 23,
+            "grade": 12,
+            "title": "Bài 23. Phóng xạ",
+            "summary": "N = N₀·2^(−t/T), T là chu kì bán rã.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đường cong biểu diễn số hạt còn lại theo mô hình bán rã; không dự đoán lúc phân rã từng hạt."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Đường cong đi qua N₀, N₀/2, N₀/4 và N₀/8 tại 0, T, 2T và 3T."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 104–113",
+            "printedPage": 104,
+            "path": "content/grade-12/chapter-04/lesson-23/content.md"
+          },
+          {
+            "number": 24,
+            "grade": 12,
+            "title": "Bài 24. Công nghiệp hạt nhân",
+            "summary": "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sơ đồ chức năng: phân hạch được kiểm soát là nguồn nhiệt; tuabin kéo máy phát, không phát điện trực tiếp từ bức xạ."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Các khối nối theo đường chuyển năng lượng: nhiệt từ lò, hơi làm quay tuabin, máy phát tạo điện."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 114–118",
+            "printedPage": 114,
+            "path": "content/grade-12/chapter-04/lesson-24/content.md"
+          },
+          {
+            "number": 25,
+            "grade": 12,
+            "title": "Bài 25. Bài tập vật lí hạt nhân",
+            "summary": "Sau hai chu kì bán rã còn một phần tư số hạt ban đầu.",
+            "status": "draft",
+            "images": [
+              "images/so-do-vat-li.svg"
+            ],
+            "imageCaptions": {
+              "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Mẫu ban đầu có 16 đơn vị biểu diễn: sau một T còn 8, sau hai T còn 4."
+            },
+            "imageAlts": {
+              "images/so-do-vat-li.svg": "Ba nhóm chấm lần lượt có 16, 8 và 4 chấm, minh họa số hạt còn lại tại 0, T và 2T."
+            },
+            "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 119–122",
+            "printedPage": 119,
+            "path": "content/grade-12/chapter-04/lesson-25/content.md"
+          }
+        ]
+      }
+    ]
+  }
+]

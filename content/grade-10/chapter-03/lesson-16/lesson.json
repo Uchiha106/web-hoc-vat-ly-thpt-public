@@ -1,0 +1,18 @@
+{
+  "number": 16,
+  "grade": 10,
+  "title": "BÀI 16. ĐỊNH LUẬT 3 NEWTON",
+  "summary": "Hai lực tương tác tác dụng lên hai vật khác nhau.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai lực có cùng độ lớn, ngược chiều, nhưng không triệt tiêu trên cùng một vật."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai xe A và B tương tác; lực trên A chỉ trái, lực trên B chỉ phải."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 67–68",
+  "printedPage": 67
+}

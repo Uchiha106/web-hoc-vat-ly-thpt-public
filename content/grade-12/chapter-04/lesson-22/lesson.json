@@ -1,0 +1,18 @@
+{
+  "number": 22,
+  "grade": 12,
+  "title": "Bài 22. Phản ứng hạt nhân và năng lượng liên kết",
+  "summary": "Năng lượng liên kết E = Δmc².",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Độ hụt khối so với các nuclôn rời là Δm; cần ít nhất Δmc² để tách hạt nhân thành các nuclôn tự do ở trạng thái nghỉ."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai mức năng lượng: các nuclôn rời cao hơn hạt nhân liên kết một lượng Δmc²."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 96–103",
+  "printedPage": 96
+}

@@ -1,0 +1,18 @@
+{
+  "number": 13,
+  "grade": 11,
+  "title": "Bài 13. Sóng dừng",
+  "summary": "Hai nút liên tiếp cách nhau λ/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai nút liền kề cách λ/2; một bụng ở chính giữa hai nút."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai đường bao đối nhau cắt tại bốn nút; ba bụng nằm giữa các cặp nút."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 52–54",
+  "printedPage": 52
+}

@@ -1,0 +1,941 @@
+{
+  "schema_version": "2.0",
+  "title": "Công thức trọng tâm Vật lí 10–12",
+  "status": "curated-draft-needs-teacher-review",
+  "coverage": {
+    "grades": [
+      10,
+      11,
+      12
+    ],
+    "scope": "partial",
+    "formula_count": 31,
+    "formulas_by_grade": {
+      "10": 12,
+      "11": 10,
+      "12": 9
+    }
+  },
+  "entries": [
+    {
+      "id": "g10-f01",
+      "grade": 10,
+      "chapter_lesson_reference": "Sai số phép đo",
+      "name": "Cách ghi kết quả đo",
+      "formula": "A = Ā ± ΔA",
+      "meaning": "Ā là giá trị trung bình; ΔA là sai số tuyệt đối của phép đo.",
+      "quantities": [
+        {
+          "symbol": "A",
+          "meaning": "Biên độ hoặc đại lượng đo được",
+          "unit": "m hoặc đơn vị của đại lượng"
+        },
+        {
+          "symbol": "Ā",
+          "meaning": "Giá trị trung bình",
+          "unit": "đơn vị của A"
+        },
+        {
+          "symbol": "ΔA",
+          "meaning": "Sai số tuyệt đối",
+          "unit": "đơn vị của A"
+        }
+      ]
+    },
+    {
+      "id": "g10-f02",
+      "grade": 10,
+      "chapter_lesson_reference": "Tốc độ và vận tốc",
+      "name": "Cộng vận tốc",
+      "formula": "v⃗₁₃ = v⃗₁₂ + v⃗₂₃",
+      "meaning": "Vận tốc của vật 1 so với hệ 3 bằng tổng vectơ vận tốc của vật 1 so với hệ 2 và của hệ 2 so với hệ 3.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v⃗₁₃",
+          "meaning": "Vận tốc của vật 1 so với hệ 3",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v⃗₁₂",
+          "meaning": "Vận tốc của vật 1 so với hệ 2",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "v⃗₂₃",
+          "meaning": "Vận tốc của hệ 2 so với hệ 3",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f03",
+      "grade": 10,
+      "chapter_lesson_reference": "Đồ thị độ dịch chuyển – thời gian",
+      "name": "Độ dịch chuyển trong chuyển động thẳng đều",
+      "formula": "d = vt",
+      "meaning": "Với vận tốc v không đổi, độ dịch chuyển d trong khoảng thời gian t có dấu của v.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "d",
+          "meaning": "Độ dịch chuyển",
+          "unit": "m"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f04",
+      "grade": 10,
+      "chapter_lesson_reference": "Chuyển động biến đổi",
+      "name": "Gia tốc trung bình",
+      "formula": "a⃗ = Δv⃗/Δt",
+      "meaning": "Gia tốc trung bình cho biết vận tốc thay đổi bao nhiêu trong mỗi đơn vị thời gian.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "a⃗",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "Δv⃗",
+          "meaning": "Độ biến thiên vận tốc",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "Δt",
+          "meaning": "Khoảng thời gian",
+          "unit": "s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f05",
+      "grade": 10,
+      "chapter_lesson_reference": "Chuyển động thẳng biến đổi đều",
+      "name": "Vận tốc theo thời gian",
+      "formula": "v = v₀ + at",
+      "meaning": "Sau thời gian t, vận tốc thay đổi một lượng at so với vận tốc ban đầu v₀ khi gia tốc a không đổi.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v₀",
+          "meaning": "Vận tốc ban đầu",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f06",
+      "grade": 10,
+      "chapter_lesson_reference": "Chuyển động thẳng biến đổi đều",
+      "name": "Liên hệ vận tốc và độ dịch chuyển",
+      "formula": "v² − v₀² = 2ad",
+      "meaning": "Liên hệ vận tốc đầu, vận tốc cuối và độ dịch chuyển d khi gia tốc a không đổi, không cần biết thời gian.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "d",
+          "meaning": "Độ dịch chuyển",
+          "unit": "m"
+        },
+        {
+          "symbol": "a",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "v₀",
+          "meaning": "Vận tốc ban đầu",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f07",
+      "grade": 10,
+      "chapter_lesson_reference": "Sự rơi tự do",
+      "name": "Vận tốc rơi",
+      "formula": "v = gt",
+      "meaning": "Vật thả từ nghỉ, bỏ qua sức cản và chọn chiều dương hướng xuống; g là độ lớn gia tốc rơi tự do.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gia tốc rơi tự do",
+          "unit": "m/s²"
+        }
+      ]
+    },
+    {
+      "id": "g10-f08",
+      "grade": 10,
+      "chapter_lesson_reference": "Chuyển động ném",
+      "name": "Độ dịch chuyển ngang khi ném ngang",
+      "formula": "dₓ = v₀t",
+      "meaning": "Bỏ qua sức cản, vận tốc theo phương ngang giữ nguyên giá trị ban đầu v₀.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "d",
+          "meaning": "Độ dịch chuyển",
+          "unit": "m"
+        },
+        {
+          "symbol": "dₓ",
+          "meaning": "Độ dịch chuyển ngang",
+          "unit": "m"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "v₀",
+          "meaning": "Vận tốc ban đầu",
+          "unit": "m/s"
+        }
+      ]
+    },
+    {
+      "id": "g10-f09",
+      "grade": 10,
+      "chapter_lesson_reference": "Tổng hợp lực và cân bằng lực",
+      "name": "Hợp lực",
+      "formula": "F⃗ = F⃗₁ + F⃗₂ + …",
+      "meaning": "Cộng các lực cùng tác dụng lên vật theo quy tắc vectơ; khi các lực cân bằng, hợp lực bằng không.",
+      "quantities": [
+        {
+          "symbol": "F⃗",
+          "meaning": "Hợp lực",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "id": "g10-f10",
+      "grade": 10,
+      "chapter_lesson_reference": "Định luật 2 Newton",
+      "name": "Liên hệ giữa hợp lực và gia tốc",
+      "formula": "F⃗ = ma⃗",
+      "meaning": "Trong hệ quy chiếu quán tính, hợp lực tác dụng lên vật có khối lượng m hướng cùng chiều với gia tốc.",
+      "quantities": [
+        {
+          "symbol": "a",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "a⃗",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "F⃗",
+          "meaning": "Hợp lực",
+          "unit": "N"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        }
+      ]
+    },
+    {
+      "id": "g10-f11",
+      "grade": 10,
+      "chapter_lesson_reference": "Định luật 3 Newton",
+      "name": "Lực và phản lực",
+      "formula": "F⃗_AB = −F⃗_BA",
+      "meaning": "Lực A tác dụng lên B và lực B tác dụng lên A bằng nhau về độ lớn, ngược chiều và đặt lên hai vật khác nhau.",
+      "quantities": [
+        {
+          "symbol": "A",
+          "meaning": "Biên độ hoặc đại lượng đo được",
+          "unit": "m hoặc đơn vị của đại lượng"
+        },
+        {
+          "symbol": "F⃗",
+          "meaning": "Hợp lực",
+          "unit": "N"
+        },
+        {
+          "symbol": "F⃗_AB",
+          "meaning": "Lực A tác dụng lên B",
+          "unit": "N"
+        },
+        {
+          "symbol": "F⃗_BA",
+          "meaning": "Lực B tác dụng lên A",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "id": "g10-f12",
+      "grade": 10,
+      "chapter_lesson_reference": "Trọng lực",
+      "name": "Trọng lượng",
+      "formula": "P = mg",
+      "meaning": "Trọng lượng P là độ lớn của trọng lực tác dụng lên vật có khối lượng m tại nơi có gia tốc rơi tự do g.",
+      "quantities": [
+        {
+          "symbol": "g",
+          "meaning": "Gia tốc rơi tự do",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        },
+        {
+          "symbol": "P",
+          "meaning": "Trọng lượng",
+          "unit": "N"
+        }
+      ]
+    },
+    {
+      "id": "g11-f01",
+      "grade": 11,
+      "chapter_lesson_reference": "Dao động điều hoà",
+      "name": "Phương trình li độ",
+      "formula": "x = A cos(ωt + φ)",
+      "meaning": "Li độ x tính từ vị trí cân bằng; A là biên độ, ω là tần số góc và φ là pha ban đầu.",
+      "quantities": [
+        {
+          "symbol": "A",
+          "meaning": "Biên độ hoặc đại lượng đo được",
+          "unit": "m hoặc đơn vị của đại lượng"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Li độ",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Tần số góc",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "Pha ban đầu",
+          "unit": "rad"
+        },
+        {
+          "symbol": "c",
+          "meaning": "Nhiệt dung riêng",
+          "unit": "J/(kg·K)"
+        }
+      ]
+    },
+    {
+      "id": "g11-f02",
+      "grade": 11,
+      "chapter_lesson_reference": "Các đại lượng đặc trưng của dao động điều hoà",
+      "name": "Tần số góc",
+      "formula": "ω = 2πf",
+      "meaning": "Mỗi chu kì ứng với một góc pha 2π rad; f là số chu kì trong một giây.",
+      "quantities": [
+        {
+          "symbol": "ω",
+          "meaning": "Tần số góc",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "Tần số",
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "id": "g11-f03",
+      "grade": 11,
+      "chapter_lesson_reference": "Vận tốc và gia tốc trong dao động điều hoà",
+      "name": "Vận tốc tức thời",
+      "formula": "v = −ωA sin(ωt + φ)",
+      "meaning": "Nếu li độ được viết theo hàm cos, vận tốc được xác định bằng đạo hàm của li độ theo thời gian.",
+      "quantities": [
+        {
+          "symbol": "A",
+          "meaning": "Biên độ hoặc đại lượng đo được",
+          "unit": "m hoặc đơn vị của đại lượng"
+        },
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Tần số góc",
+          "unit": "rad/s"
+        },
+        {
+          "symbol": "φ",
+          "meaning": "Pha ban đầu",
+          "unit": "rad"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Lượng chất",
+          "unit": "mol"
+        }
+      ]
+    },
+    {
+      "id": "g11-f04",
+      "grade": 11,
+      "chapter_lesson_reference": "Vận tốc và gia tốc trong dao động điều hoà",
+      "name": "Gia tốc theo li độ",
+      "formula": "a = −ω²x",
+      "meaning": "Gia tốc tỉ lệ với li độ và luôn hướng về vị trí cân bằng khi x khác không.",
+      "quantities": [
+        {
+          "symbol": "a",
+          "meaning": "Gia tốc",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "x",
+          "meaning": "Li độ",
+          "unit": "m"
+        },
+        {
+          "symbol": "ω",
+          "meaning": "Tần số góc",
+          "unit": "rad/s"
+        }
+      ]
+    },
+    {
+      "id": "g11-f05",
+      "grade": 11,
+      "chapter_lesson_reference": "Năng lượng trong dao động điều hoà",
+      "name": "Bảo toàn cơ năng",
+      "formula": "W = Wđ + Wt = hằng số",
+      "meaning": "Khi bỏ qua hao phí, động năng và thế năng chuyển hoá lẫn nhau nhưng tổng của chúng không đổi.",
+      "quantities": [
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gia tốc rơi tự do",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "W",
+          "meaning": "Cơ năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "Wđ",
+          "meaning": "Động năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "Wt",
+          "meaning": "Thế năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Lượng chất",
+          "unit": "mol"
+        }
+      ]
+    },
+    {
+      "id": "g11-f06",
+      "grade": 11,
+      "chapter_lesson_reference": "Năng lượng trong dao động điều hoà",
+      "name": "Thế năng của con lắc đơn",
+      "formula": "Wt = mgℓ(1 − cos α)",
+      "meaning": "Chọn mốc thế năng tại vị trí thấp nhất; ℓ là chiều dài dây và α là góc lệch so với phương thẳng đứng.",
+      "quantities": [
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "g",
+          "meaning": "Gia tốc rơi tự do",
+          "unit": "m/s²"
+        },
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        },
+        {
+          "symbol": "W",
+          "meaning": "Cơ năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "Wt",
+          "meaning": "Thế năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "ℓ",
+          "meaning": "Chiều dài dây",
+          "unit": "m"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Hệ số nở thể tích đẳng áp",
+          "unit": "K⁻¹"
+        },
+        {
+          "symbol": "c",
+          "meaning": "Nhiệt dung riêng",
+          "unit": "J/(kg·K)"
+        }
+      ]
+    },
+    {
+      "id": "g11-f07",
+      "grade": 11,
+      "chapter_lesson_reference": "Dao động cưỡng bức và cộng hưởng",
+      "name": "Điều kiện cộng hưởng",
+      "formula": "f = f₀",
+      "meaning": "Cộng hưởng xảy ra khi tần số của ngoại lực tuần hoàn bằng tần số riêng của hệ.",
+      "quantities": [
+        {
+          "symbol": "f",
+          "meaning": "Tần số",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "f₀",
+          "meaning": "Tần số riêng",
+          "unit": "Hz"
+        }
+      ]
+    },
+    {
+      "id": "g11-f08",
+      "grade": 11,
+      "chapter_lesson_reference": "Các đại lượng đặc trưng của sóng",
+      "name": "Bước sóng",
+      "formula": "λ = vT = v/f",
+      "meaning": "Bước sóng là quãng đường sóng truyền với tốc độ v trong một chu kì T; f là tần số sóng.",
+      "quantities": [
+        {
+          "symbol": "v",
+          "meaning": "Vận tốc hoặc tốc độ",
+          "unit": "m/s"
+        },
+        {
+          "symbol": "f",
+          "meaning": "Tần số",
+          "unit": "Hz"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "Nhiệt nóng chảy riêng",
+          "unit": "J/kg"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Chu kì hoặc nhiệt độ tuyệt đối",
+          "unit": "s hoặc K"
+        }
+      ]
+    },
+    {
+      "id": "g11-f09",
+      "grade": 11,
+      "chapter_lesson_reference": "Giao thoa sóng",
+      "name": "Điều kiện vân sáng",
+      "formula": "d₂ − d₁ = kλ, k ∈ ℤ",
+      "meaning": "Trong thí nghiệm Young với hai nguồn cùng pha, vân sáng xuất hiện ở nơi hiệu đường đi bằng một số nguyên lần bước sóng.",
+      "quantities": [
+        {
+          "symbol": "d",
+          "meaning": "Độ dịch chuyển",
+          "unit": "m"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "Nhiệt nóng chảy riêng",
+          "unit": "J/kg"
+        },
+        {
+          "symbol": "d₂ − d₁",
+          "meaning": "Hiệu đường đi",
+          "unit": "m"
+        },
+        {
+          "symbol": "k",
+          "meaning": "Bậc giao thoa",
+          "unit": "không thứ nguyên"
+        }
+      ]
+    },
+    {
+      "id": "g11-f10",
+      "grade": 11,
+      "chapter_lesson_reference": "Sóng dừng",
+      "name": "Bước sóng cơ bản trên dây",
+      "formula": "λ₁ = 2L",
+      "meaning": "Khi dây dài L có hai đầu cố định dao động ở tần số cơ bản, trên dây có đúng một nửa bước sóng.",
+      "quantities": [
+        {
+          "symbol": "λ",
+          "meaning": "Nhiệt nóng chảy riêng",
+          "unit": "J/kg"
+        },
+        {
+          "symbol": "λ₁",
+          "meaning": "Bước sóng cơ bản",
+          "unit": "m"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Nhiệt hoá hơi riêng",
+          "unit": "J/kg"
+        }
+      ]
+    },
+    {
+      "id": "g12-f01",
+      "grade": 12,
+      "chapter_lesson_reference": "Nội năng và định luật I của nhiệt động lực học",
+      "name": "Độ biến thiên nội năng",
+      "formula": "ΔU = A + Q",
+      "meaning": "A là công hệ nhận và Q là nhiệt lượng hệ nhận; đại lượng tương ứng âm khi hệ sinh công hoặc toả nhiệt.",
+      "quantities": [
+        {
+          "symbol": "A",
+          "meaning": "Biên độ hoặc đại lượng đo được",
+          "unit": "m hoặc đơn vị của đại lượng"
+        },
+        {
+          "symbol": "ΔU",
+          "meaning": "Độ biến thiên nội năng",
+          "unit": "J"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Nhiệt lượng",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "g12-f02",
+      "grade": 12,
+      "chapter_lesson_reference": "Thang nhiệt độ",
+      "name": "Đổi độ Celsius sang kelvin",
+      "formula": "T (K) = t (°C) + 273,15",
+      "meaning": "Cùng một nhiệt độ có số đo trên thang Kelvin lớn hơn số đo trên thang Celsius là 273,15.",
+      "quantities": [
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Chu kì hoặc nhiệt độ tuyệt đối",
+          "unit": "s hoặc K"
+        }
+      ]
+    },
+    {
+      "id": "g12-f03",
+      "grade": 12,
+      "chapter_lesson_reference": "Nhiệt dung riêng",
+      "name": "Nhiệt lượng làm thay đổi nhiệt độ",
+      "formula": "Q = mcΔT",
+      "meaning": "Với khối lượng m và nhiệt dung riêng c không đổi, Q là nhiệt lượng trao đổi khi nhiệt độ thay đổi ΔT mà chất không chuyển thể.",
+      "quantities": [
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        },
+        {
+          "symbol": "T",
+          "meaning": "Chu kì hoặc nhiệt độ tuyệt đối",
+          "unit": "s hoặc K"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Nhiệt lượng",
+          "unit": "J"
+        },
+        {
+          "symbol": "c",
+          "meaning": "Nhiệt dung riêng",
+          "unit": "J/(kg·K)"
+        },
+        {
+          "symbol": "ΔT",
+          "meaning": "Độ biến thiên nhiệt độ",
+          "unit": "K hoặc °C"
+        }
+      ]
+    },
+    {
+      "id": "g12-f04",
+      "grade": 12,
+      "chapter_lesson_reference": "Nhiệt nóng chảy riêng",
+      "name": "Nhiệt lượng nóng chảy",
+      "formula": "Q = λm",
+      "meaning": "Khối lượng m chất rắn ở nhiệt độ nóng chảy cần nhận nhiệt lượng Q để nóng chảy hoàn toàn; λ là nhiệt nóng chảy riêng.",
+      "quantities": [
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        },
+        {
+          "symbol": "λ",
+          "meaning": "Nhiệt nóng chảy riêng",
+          "unit": "J/kg"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Nhiệt lượng",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "g12-f05",
+      "grade": 12,
+      "chapter_lesson_reference": "Nhiệt hoá hơi riêng",
+      "name": "Nhiệt lượng hoá hơi",
+      "formula": "Q = Lm",
+      "meaning": "Để hoá hơi hoàn toàn khối lượng m chất lỏng ở nhiệt độ không đổi, cần cung cấp nhiệt lượng Q; L là nhiệt hoá hơi riêng.",
+      "quantities": [
+        {
+          "symbol": "m",
+          "meaning": "Khối lượng",
+          "unit": "kg"
+        },
+        {
+          "symbol": "L",
+          "meaning": "Nhiệt hoá hơi riêng",
+          "unit": "J/kg"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Nhiệt lượng",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "g12-f06",
+      "grade": 12,
+      "chapter_lesson_reference": "Bài tập về vật lí nhiệt",
+      "name": "Cân bằng nhiệt",
+      "formula": "Q_toả = Q_thu",
+      "meaning": "Nếu hệ chỉ trao đổi nhiệt giữa các vật bên trong thì tổng nhiệt lượng toả ra bằng tổng nhiệt lượng thu vào, tính theo độ lớn.",
+      "quantities": [
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "Q",
+          "meaning": "Nhiệt lượng",
+          "unit": "J"
+        },
+        {
+          "symbol": "Q_toả",
+          "meaning": "Nhiệt lượng toả ra",
+          "unit": "J"
+        },
+        {
+          "symbol": "Q_thu",
+          "meaning": "Nhiệt lượng thu vào",
+          "unit": "J"
+        }
+      ]
+    },
+    {
+      "id": "g12-f07",
+      "grade": 12,
+      "chapter_lesson_reference": "Định luật Boyle",
+      "name": "Quá trình đẳng nhiệt",
+      "formula": "p₁V₁ = p₂V₂",
+      "meaning": "Với một lượng khí lí tưởng xác định ở nhiệt độ không đổi, áp suất tỉ lệ nghịch với thể tích.",
+      "quantities": [
+        {
+          "symbol": "V",
+          "meaning": "Thể tích",
+          "unit": "m³"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Áp suất",
+          "unit": "Pa"
+        }
+      ]
+    },
+    {
+      "id": "g12-f08",
+      "grade": 12,
+      "chapter_lesson_reference": "Quá trình đẳng áp",
+      "name": "Thể tích theo nhiệt độ Celsius",
+      "formula": "V = V₀(1 + αt)",
+      "meaning": "Với một lượng khí ở áp suất không đổi, V₀ là thể tích tại 0 °C, t là nhiệt độ tính bằng °C và α là hệ số nở thể tích đẳng áp.",
+      "quantities": [
+        {
+          "symbol": "t",
+          "meaning": "Thời gian",
+          "unit": "s"
+        },
+        {
+          "symbol": "α",
+          "meaning": "Hệ số nở thể tích đẳng áp",
+          "unit": "K⁻¹"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Thể tích",
+          "unit": "m³"
+        },
+        {
+          "symbol": "V₀",
+          "meaning": "Thể tích tại 0 °C",
+          "unit": "m³"
+        }
+      ]
+    },
+    {
+      "id": "g12-f09",
+      "grade": 12,
+      "chapter_lesson_reference": "Phương trình trạng thái của khí lí tưởng",
+      "name": "Liên hệ áp suất, thể tích và nhiệt độ",
+      "formula": "pV = nRT",
+      "meaning": "Với n mol khí lí tưởng, tích áp suất và thể tích bằng nRT; T là nhiệt độ tuyệt đối và R là hằng số khí.",
+      "quantities": [
+        {
+          "symbol": "T",
+          "meaning": "Chu kì hoặc nhiệt độ tuyệt đối",
+          "unit": "s hoặc K"
+        },
+        {
+          "symbol": "V",
+          "meaning": "Thể tích",
+          "unit": "m³"
+        },
+        {
+          "symbol": "n",
+          "meaning": "Lượng chất",
+          "unit": "mol"
+        },
+        {
+          "symbol": "R",
+          "meaning": "Hằng số khí",
+          "unit": "J/(mol·K)"
+        },
+        {
+          "symbol": "p",
+          "meaning": "Áp suất",
+          "unit": "Pa"
+        }
+      ]
+    }
+  ],
+  "gaps": [
+    {
+      "grade": 10,
+      "gap": "Chưa đủ kí hiệu để giữ các biểu thức tốc độ trung bình, độ dịch chuyển bậc hai và tầm xa của vật ném."
+    },
+    {
+      "grade": 11,
+      "gap": "Chưa đủ kí hiệu để giữ chu kì con lắc, điều kiện vân tối và công thức tổng quát về sóng dừng."
+    },
+    {
+      "grade": 12,
+      "gap": "Chưa đủ kí hiệu để giữ các hệ thức áp suất, động năng phân tử và lực từ."
+    }
+  ],
+  "publication_rule": "Giáo viên cần kiểm tra kí hiệu đã chuẩn hoá và đối chiếu tên bài trước khi công bố. Danh mục chỉ gồm những công thức nhận diện được, không đại diện cho toàn bộ chương trình."
+}

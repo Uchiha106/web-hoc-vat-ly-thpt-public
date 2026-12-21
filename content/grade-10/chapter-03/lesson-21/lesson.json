@@ -1,0 +1,18 @@
+{
+  "number": 21,
+  "grade": 10,
+  "title": "BÀI 21. MOMENT LỰC. CÂN BẰNG CỦA VẬT RẮN",
+  "summary": "M = Fd, d là cánh tay đòn.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Moment có độ lớn M = Fd; d đo từ trục quay đến giá của lực."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Thanh ngang có trục O và lực hướng xuống; đoạn d nằm ngang và vuông góc giá lực."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 83–87",
+  "printedPage": 83
+}

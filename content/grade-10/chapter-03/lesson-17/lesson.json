@@ -1,0 +1,18 @@
+{
+  "number": 17,
+  "grade": 10,
+  "title": "BÀI 17. TRỌNG LỰC VÀ LỰC CĂNG",
+  "summary": "Trọng lượng P = mg.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khi vật đứng yên, lực căng và trọng lực cân bằng: T = P = mg về độ lớn."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai vectơ cùng độ dài trên vật treo: lực căng hướng lên, trọng lực hướng xuống."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 69–71",
+  "printedPage": 69
+}

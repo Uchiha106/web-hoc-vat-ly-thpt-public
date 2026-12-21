@@ -1,0 +1,18 @@
+{
+  "number": 7,
+  "grade": 11,
+  "title": "Bài 7. Bài tập năng lượng dao động",
+  "summary": "Tại vị trí cân bằng động năng cực đại.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ví dụ tại x = A/2: Wt/W = 1/4, nên Wđ/W = 3/4."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "So với tổng năng lượng, thế năng chiếm một phần tư và động năng chiếm ba phần tư tại A/2."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 28–31",
+  "printedPage": 28
+}

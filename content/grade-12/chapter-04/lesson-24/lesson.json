@@ -1,0 +1,18 @@
+{
+  "number": 24,
+  "grade": 12,
+  "title": "Bài 24. Công nghiệp hạt nhân",
+  "summary": "Lò phản ứng phân hạch kiểm soát phản ứng dây chuyền.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sơ đồ chức năng: phân hạch được kiểm soát là nguồn nhiệt; tuabin kéo máy phát, không phát điện trực tiếp từ bức xạ."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Các khối nối theo đường chuyển năng lượng: nhiệt từ lò, hơi làm quay tuabin, máy phát tạo điện."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 114–118",
+  "printedPage": 114
+}

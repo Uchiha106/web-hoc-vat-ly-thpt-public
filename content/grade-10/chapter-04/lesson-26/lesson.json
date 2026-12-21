@@ -1,0 +1,18 @@
+{
+  "number": 26,
+  "grade": 10,
+  "title": "BÀI 26. CƠ NĂNG VÀ ĐỊNH LUẬT BẢO TOÀN CƠ NĂNG",
+  "summary": "Cơ năng không đổi nếu chỉ có lực thế sinh công.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu chỉ trọng lực sinh công, tổng hai phần năng lượng không đổi."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Ba cột bằng chiều cao: ở cao chỉ có thế năng, giữa có hai phần bằng nhau, tại mốc chỉ còn động năng."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 102–105",
+  "printedPage": 102
+}

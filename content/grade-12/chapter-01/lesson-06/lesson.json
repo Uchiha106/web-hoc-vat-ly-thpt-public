@@ -1,0 +1,18 @@
+{
+  "number": 6,
+  "grade": 12,
+  "title": "Bài 6. Nhiệt hóa hơi riêng",
+  "summary": "Q = mL khi hóa hơi hoàn toàn ở nhiệt độ xác định.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở áp suất không đổi, hóa hơi hoàn toàn khối lượng m ở nhiệt độ sôi cần Q = mL."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị nhiệt độ theo nhiệt cung cấp: giai đoạn sôi là đoạn nằm ngang từ sôi đến hóa hơi hết."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 27–29",
+  "printedPage": 27
+}

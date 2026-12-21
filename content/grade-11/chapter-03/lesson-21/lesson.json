@@ -1,0 +1,18 @@
+{
+  "number": 21,
+  "grade": 11,
+  "title": "Bài 21. Tụ điện",
+  "summary": "C = Q/U; W = CU²/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai bản mang +Q và −Q. Với tụ cố định, Q = CU và năng lượng lưu trữ W = CU²/2."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Kí hiệu hai bản tụ song song mang điện trái dấu; hiệu điện thế giữa hai bản là U."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 83–90",
+  "printedPage": 83
+}

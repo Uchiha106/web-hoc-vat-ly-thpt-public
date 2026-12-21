@@ -1,0 +1,18 @@
+{
+  "number": 11,
+  "grade": 10,
+  "title": "BÀI 11. THỰC HÀNH: ĐO GIA TỐC RƠI TỰ DO",
+  "summary": "Với vật thả từ nghỉ, g = 2h/t².",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thả vật từ nghỉ, đo h và t rồi tính g = 2h/t²; lặp và so sánh các kết quả."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Vật tại cơ cấu thả và cảm biến dưới thấp; hệ đo ghi thời gian rơi qua độ cao h."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 47–48",
+  "printedPage": 47
+}

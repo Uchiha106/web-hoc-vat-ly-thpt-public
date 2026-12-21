@@ -1,0 +1,18 @@
+{
+  "number": 10,
+  "grade": 11,
+  "title": "Bài 10. Đo tần số sóng âm",
+  "summary": "Tần số là số chu kì trong một giây.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu hai đỉnh liên tiếp cách 2 ms thì f = 1/0,002 s = 500 Hz."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị tín hiệu theo thời gian cho các đỉnh tại 0, 2 và 4 mili giây."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 41–43",
+  "printedPage": 41
+}

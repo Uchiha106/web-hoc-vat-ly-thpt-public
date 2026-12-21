@@ -1,0 +1,18 @@
+{
+  "number": 12,
+  "grade": 12,
+  "title": "Bài 12. Áp suất và động năng phân tử",
+  "summary": "Động năng tịnh tiến trung bình = 3kT/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). K tăng theo T: khi nhiệt độ tuyệt đối gấp đôi, động năng tịnh tiến trung bình gấp đôi."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đường thẳng động năng trung bình theo nhiệt độ tuyệt đối qua gốc, độ dốc 3k/2."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 48–51",
+  "printedPage": 48
+}

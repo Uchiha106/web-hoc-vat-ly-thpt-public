@@ -1,0 +1,16 @@
+{
+  "type": "teacher-exam",
+  "version": 1,
+  "title": "Mẫu đề giáo viên",
+  "questions": [
+    {
+      "id": "bank:10-1-1",
+      "grade": 10,
+      "chapter": 1,
+      "lesson": 1,
+      "question": "Mẫu câu hỏi xem trong ngân hàng để kiểm thử.",
+      "options": ["A", "B", "C", "D"],
+      "answer": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "number": 4,
+  "grade": 12,
+  "title": "Bài 4. Nhiệt dung riêng",
+  "summary": "Q = mcΔT khi không chuyển thể.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Không chuyển thể: cùng ΔT, gấp đôi m thì nhiệt lượng cần cung cấp gấp đôi."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai thanh nhiệt lượng có chiều dài Q và 2Q tương ứng với mẫu m và mẫu 2m."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 20–23",
+  "printedPage": 20
+}

@@ -1,0 +1,18 @@
+{
+  "number": 8,
+  "grade": 10,
+  "title": "BÀI 8. CHUYỂN ĐỘNG BIẾN ĐỔI. GIA TỐC",
+  "summary": "a = Δv/Δt.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Vận tốc tăng từ 2 lên 8 m/s trong 3 s: a = +2 m/s²."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đoạn thẳng từ 2 đến 8 m/s; hai đoạn nét đứt đánh dấu độ tăng 6 m/s và 3 giây."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 37–39",
+  "printedPage": 37
+}

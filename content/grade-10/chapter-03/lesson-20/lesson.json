@@ -1,0 +1,18 @@
+{
+  "number": 20,
+  "grade": 10,
+  "title": "BÀI 20. MỘT SỐ VÍ DỤ VỀ CÁCH GIẢI BÀI TOÁN ĐỘNG LỰC HỌC",
+  "summary": "Chiếu phương trình hợp lực lên các trục tọa độ.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Mặt nhẵn: thành phần dọc dốc của trọng lực làm vật tăng tốc xuống dốc."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hộp trên dốc 30 độ; trọng lực thẳng đứng và các thành phần song song, vuông góc mặt dốc."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 80–82",
+  "printedPage": 80
+}

@@ -1,0 +1,18 @@
+{
+  "number": 10,
+  "grade": 12,
+  "title": "Bài 10. Định luật Charles",
+  "summary": "V/T không đổi với lượng khí cố định ở áp suất không đổi.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với lượng khí cố định ở áp suất không đổi, V/T không đổi; T phải tính bằng kelvin."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đường V–T thẳng: khi T tăng từ T₁ lên 2T₁ thì V tăng từ V₁ lên 2V₁."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 41–44",
+  "printedPage": 41
+}

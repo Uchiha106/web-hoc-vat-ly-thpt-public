@@ -1,0 +1,18 @@
+{
+  "number": 12,
+  "grade": 11,
+  "title": "Bài 12. Giao thoa sóng",
+  "summary": "Hai nguồn cùng pha cho cực đại khi hiệu đường đi bằng số nguyên lần bước sóng.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai nguồn cùng pha: tại M, nếu |d₂ − d₁| = kλ thì biên độ đạt cực đại giao thoa."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai nguồn S₁ và S₂ nối tới M bằng hai đoạn có chiều dài d₁, d₂ khác nhau."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 48–51",
+  "printedPage": 48
+}

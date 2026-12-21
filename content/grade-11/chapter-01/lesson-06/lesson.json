@@ -1,0 +1,18 @@
+{
+  "number": 6,
+  "grade": 11,
+  "title": "Bài 6. Dao động tắt dần và cộng hưởng",
+  "summary": "Cộng hưởng xảy ra khi tần số cưỡng bức gần tần số riêng.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hệ tắt dần yếu có biên độ đáp ứng lớn khi tần số cưỡng bức gần tần số riêng."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị biên độ theo tần số kích thích có đỉnh gần tần số riêng f₀; đỉnh thấp hơn khi cản lớn hơn."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 24–27",
+  "printedPage": 24
+}

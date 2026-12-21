@@ -1,0 +1,22 @@
+#teacherTools:not(:empty) { margin-block: 1rem; }
+#teacherTools [hidden] { display: none !important; }
+#teacherTools fieldset {
+  display: grid;
+  gap: .65rem;
+  min-inline-size: 0;
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: .6rem;
+  overflow-wrap: anywhere;
+}
+#teacherTools label { display: block; }
+#teacherTools button { justify-self: start; max-inline-size: 100%; }
+#teacherTools input, #teacherTools select, #teacherTools textarea {
+  max-inline-size: min(32rem, 100%);
+  padding: .4rem;
+}
+#teacherTools ul, #teacherTools ol { padding-inline-start: 2rem; }
+#teacherTools ul { max-block-size: 24rem; overflow: auto; }
+#teacherTools li { margin-block: .4rem; }
+#teacherTools details { padding: .4rem; border: 1px solid #cbd5e1; border-radius: .4rem; }
+#teacherTools [role=status] { min-block-size: 1.3em; }

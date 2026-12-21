@@ -1,0 +1,18 @@
+{
+  "number": 25,
+  "grade": 10,
+  "title": "BÀI 25. ĐỘNG NĂNG, THẾ NĂNG",
+  "summary": "Wđ = mv²/2; Wt = mgh gần mặt đất.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thế năng trọng trường phụ thuộc mốc độ cao; động năng phụ thuộc tốc độ."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Cùng một vật được biểu diễn ở vị trí cao h với v bằng 0 và tại mốc h bằng 0 với v khác 0."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 99–101",
+  "printedPage": 99
+}

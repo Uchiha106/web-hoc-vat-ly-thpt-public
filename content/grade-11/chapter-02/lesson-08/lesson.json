@@ -1,0 +1,18 @@
+{
+  "number": 8,
+  "grade": 11,
+  "title": "Bài 8. Mô tả sóng",
+  "summary": "λ = v/f.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ảnh chụp dạng sóng tại một thời điểm: khoảng cách hai đỉnh liên tiếp là λ = v/f."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị li độ theo vị trí; hai đỉnh liên tiếp được dóng xuống trục khoảng cách để đo lambda."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 32–36",
+  "printedPage": 32
+}

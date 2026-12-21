@@ -1,0 +1,18 @@
+{
+  "number": 29,
+  "grade": 10,
+  "title": "BÀI 29. ĐỊNH LUẬT BẢO TOÀN ĐỘNG LƯỢNG",
+  "summary": "Tổng động lượng hệ kín không đổi.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hệ kín, hai xe cùng khối lượng m: xe đang chạy với u nhập vào xe đứng yên, cả hai cùng chạy u/2."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Trước va chạm một xe chạy u; sau va chạm khối 2m chạy u/2, tổng động lượng vẫn là mu."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 113–115",
+  "printedPage": 113
+}

@@ -1,0 +1,18 @@
+{
+  "number": 22,
+  "grade": 10,
+  "title": "BÀI 22. THỰC HÀNH: TỔNG HỢP LỰC",
+  "summary": "Hai lực đồng quy được tổng hợp theo quy tắc hình bình hành.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với 3 N và 4 N vuông góc, lực kế cân bằng chỉ 5 N trong mô hình lí tưởng."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Tại vòng O có hai lực kế vuông góc 3 N và 4 N; lực kéo cân bằng ngược đường chéo 5 N."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 88–90",
+  "printedPage": 88
+}

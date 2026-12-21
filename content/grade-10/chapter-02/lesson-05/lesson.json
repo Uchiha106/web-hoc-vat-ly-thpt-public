@@ -1,0 +1,18 @@
+{
+  "number": 5,
+  "grade": 10,
+  "title": "BÀI 5. TỐC ĐỘ VÀ VẬN TỐC",
+  "summary": "Tốc độ trung bình = quãng đường / thời gian.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đi 6 m rồi quay về trong 4 s: tốc độ trung bình 3 m/s, vận tốc trung bình bằng 0."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai mũi tên ngược chiều trên đoạn A–B, mỗi lượt 6 m; đầu và cuối cùng ở A."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 23–29",
+  "printedPage": 23
+}

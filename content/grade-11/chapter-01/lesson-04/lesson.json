@@ -1,0 +1,18 @@
+{
+  "number": 4,
+  "grade": 11,
+  "title": "Bài 4. Bài tập dao động",
+  "summary": "Tại biên vận tốc bằng 0.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ +A đến −A mất T/2; ở hai biên v = 0, tại cân bằng trên lượt này v = −ωA."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Trục x với mũi tên đi từ +A qua 0 tới −A; ba mốc thời gian 0, T/4 và T/2."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 17–19",
+  "printedPage": 17
+}

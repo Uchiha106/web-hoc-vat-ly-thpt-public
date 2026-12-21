@@ -1,0 +1,18 @@
+{
+  "number": 23,
+  "grade": 11,
+  "title": "Bài 23. Điện trở và định luật Ohm",
+  "summary": "I = U/R đối với điện trở Ohm.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Với điện trở 2 Ω, hiệu điện thế 4 V tạo dòng 2 A; độ dốc I theo U là 1/R."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị I–U là đường thẳng qua gốc và điểm U bằng 4 V, I bằng 2 A."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 96–101",
+  "printedPage": 96
+}

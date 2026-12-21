@@ -1,0 +1,18 @@
+{
+  "number": 3,
+  "grade": 11,
+  "title": "Bài 3. Vận tốc và gia tốc",
+  "summary": "a = −ω²x; tốc độ cực đại ωA.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong dao động điều hòa, a = −ω²x: xa cân bằng thì độ lớn gia tốc tăng."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Trên trục li độ, các mũi tên gia tốc ở −A và +A đều chỉ về giữa; tại 0 thì gia tốc bằng 0."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 14–16",
+  "printedPage": 14
+}

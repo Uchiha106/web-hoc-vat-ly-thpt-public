@@ -1,0 +1,18 @@
+{
+  "number": 3,
+  "grade": 10,
+  "title": "BÀI 3. THỰC HÀNH TÍNH SAI SỐ TRONG PHÉP ĐO. GHI KẾT QUẢ ĐO",
+  "summary": "Sai số tỉ đối bằng sai số tuyệt đối chia giá trị trung bình, nhân 100%.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu l̄ = 20,0 cm và Δl = 0,2 cm thì sai số tỉ đối là 1%."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Trục độ dài đánh dấu giá trị 20,0 cm và hai mốc 19,8; 20,2 cm của khoảng biểu diễn."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 17–20",
+  "printedPage": 17
+}

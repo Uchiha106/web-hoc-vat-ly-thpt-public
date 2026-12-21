@@ -1,0 +1,18 @@
+{
+  "number": 1,
+  "grade": 12,
+  "title": "Bài 1. Cấu trúc chất và chuyển thể",
+  "summary": "Bay hơi xảy ra ở mặt thoáng; sôi xảy ra cả trong lòng chất lỏng.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Khi sôi, bọt hơi hình thành cả trong lòng chất lỏng và nổi lên mặt thoáng."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai bình chất lỏng: bình bay hơi có mũi tên đi khỏi mặt thoáng, bình sôi có thêm các bọt hơi bên trong."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 6–9",
+  "printedPage": 6
+}

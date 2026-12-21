@@ -1,0 +1,18 @@
+{
+  "number": 16,
+  "grade": 11,
+  "title": "Bài 16. Lực tương tác điện tích",
+  "summary": "F = k|q₁q₂|/r² trong chân không.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai điện tích cùng dấu đẩy nhau; giữ nguyên điện tích, tăng khoảng cách gấp đôi làm lực còn 1/4."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hai điện tích dương có lực hướng ra ngoài; ở hàng dưới khoảng cách gấp đôi, vectơ lực ngắn một phần tư."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 61–64",
+  "printedPage": 61
+}

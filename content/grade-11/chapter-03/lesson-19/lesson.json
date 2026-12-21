@@ -1,0 +1,18 @@
+{
+  "number": 19,
+  "grade": 11,
+  "title": "Bài 19. Thế năng điện",
+  "summary": "Công lực điện bằng độ giảm thế năng điện.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Điện tích dương đi cùng chiều E: lực điện sinh công dương, thế năng giảm."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Điện tích dương đi từ A sang B cùng hướng E; thế năng tại A cao hơn B."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 76–78",
+  "printedPage": 76
+}

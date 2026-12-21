@@ -1,0 +1,18 @@
+{
+  "number": 9,
+  "grade": 10,
+  "title": "BÀI 9. CHUYỂN ĐỘNG THẲNG BIẾN ĐỔI ĐỀU",
+  "summary": "v = v₀ + at; d = v₀t + at²/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Vận tốc tăng đều từ 2 đến 6 m/s trong 4 s: d = 8 + 8 = 16 m."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Hình thang dưới đường v–t được chia thành hình chữ nhật 8 m và tam giác 8 m."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 40–43",
+  "printedPage": 40
+}

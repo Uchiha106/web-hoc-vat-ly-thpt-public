@@ -1,0 +1,4 @@
+#classroomTools [role="log"] { max-height: 22rem; overflow-y: auto; margin-block: .75rem; }
+#classroomTools [role="log"] article { border-bottom: 1px solid #d8e0ed; padding: .6rem; overflow-wrap: anywhere; }
+#classroomTools [role="log"] p { white-space: pre-wrap; margin: .25rem 0 0; }
+#classroomTools textarea { width: 100%; min-height: 4.5rem; resize: vertical; font: inherit; padding: .6rem; }

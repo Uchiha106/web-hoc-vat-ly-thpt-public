@@ -1,0 +1,18 @@
+{
+  "number": 1,
+  "grade": 11,
+  "title": "Bài 1. Dao động điều hòa",
+  "summary": "x = A cos(ωt + φ).",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Biên độ A là độ lệch lớn nhất so với vị trí cân bằng x = 0."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đồ thị cosin bắt đầu ở +A, đi qua vị trí cân bằng rồi đến biên −A."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 6–9",
+  "printedPage": 6
+}

@@ -1,0 +1,18 @@
+{
+  "number": 5,
+  "grade": 11,
+  "title": "Bài 5. Năng lượng dao động",
+  "summary": "Cơ năng con lắc lò xo lí tưởng W = kA²/2.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Không có ma sát, W = kA²/2; thế năng tỉ lệ với x²."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Ba cột cùng tổng năng lượng: ở x = 0 chỉ có động năng, ở A/2 có 1/4 thế năng, ở A chỉ có thế năng."
+  },
+  "source": "SGK Vật lí 11 Kết nối tri thức, trang in khoảng 20–23",
+  "printedPage": 20
+}

@@ -1,0 +1,18 @@
+{
+  "number": 27,
+  "grade": 10,
+  "title": "BÀI 27. HIỆU SUẤT",
+  "summary": "H = năng lượng có ích / năng lượng toàn phần × 100%.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu 100 J đầu vào cho 75 J có ích và 25 J hao phí thì hiệu suất bằng 75%."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Một thanh 100 J được chia theo đúng tỉ lệ 75 J có ích và 25 J hao phí."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 106–109",
+  "printedPage": 106
+}

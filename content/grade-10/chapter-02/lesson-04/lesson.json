@@ -1,0 +1,18 @@
+{
+  "number": 4,
+  "grade": 10,
+  "title": "BÀI 4. ĐỘ DỊCH CHUYỂN VÀ QUÃNG ĐƯỜNG ĐI ĐƯỢC",
+  "summary": "Quãng đường là vô hướng; độ dịch chuyển là vectơ.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đi 3 m sang phải rồi 4 m lên: quãng đường 7 m, độ lớn dịch chuyển 5 m."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Đường đi A–B–C gồm hai cạnh vuông góc 3 m và 4 m; vectơ từ A đến C dài 5 m."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 21–22",
+  "printedPage": 21
+}

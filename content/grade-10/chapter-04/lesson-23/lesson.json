@@ -1,0 +1,18 @@
+{
+  "number": 23,
+  "grade": 10,
+  "title": "BÀI 23. NĂNG LƯỢNG. CÔNG CƠ HỌC",
+  "summary": "A = Fs cos α với lực không đổi.",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực không đổi tạo góc α với hướng dịch chuyển: A = Fs cos α."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Vectơ lực nghiêng lên; hình chiếu lên phương dịch chuyển mang nhãn F cos α."
+  },
+  "source": "SGK Vật lí 10 Kết nối tri thức, trang in khoảng 91–95",
+  "printedPage": 91
+}

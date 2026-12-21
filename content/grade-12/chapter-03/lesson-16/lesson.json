@@ -1,0 +1,18 @@
+{
+  "number": 16,
+  "grade": 12,
+  "title": "Bài 16. Từ thông và cảm ứng điện từ",
+  "summary": "Φ = BS cos α; suất điện động cảm ứng e = −ΔΦ/Δt (một vòng).",
+  "status": "draft",
+  "images": [
+    "images/so-do-vat-li.svg"
+  ],
+  "imageCaptions": {
+    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ thông qua một vòng là BS cos α; biến thiên từ thông làm xuất hiện suất điện động."
+  },
+  "imageAlts": {
+    "images/so-do-vat-li.svg": "Mặt vòng dưới dạng elip, pháp tuyến n hướng lên, B nghiêng sang phải; góc α nằm giữa n và B."
+  },
+  "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 66–71",
+  "printedPage": 66
+}
