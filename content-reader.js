@@ -10,13 +10,14 @@ function drawLibrary(grade=''){
 }
 function drawLessons(ls){const root=document.querySelector('#lessonContent');root.replaceChildren();for(const l of ls){const a=document.createElement('article');a.className='lesson-item';a.innerHTML=`<h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p>`;const b=document.createElement('button');b.className='secondary-btn';b.textContent='Xem bài học →';b.onclick=()=>readContent(l);a.append(b);root.append(a)}}
 const editorialLines = new Set(['Tự biên soạn · Chưa duyệt.', 'Tự biên soạn — chưa duyệt.', 'Tài liệu tự biên soạn, chưa được giáo viên duyệt.']);
+const stripEditorialText=s=>String(s??'').replace(/Hình minh họa AI\s*\(bản nháp\)\.?\s*/gi,'').replace(/^Tài liệu đối chiếu.*$/gim,'').trim();
 let readVersion=0;
-async function readContent(l){const version=++readVersion;openPanel('lessonPanel');document.querySelector('#lessonTitle').textContent=l.title;const root=document.querySelector('#lessonContent');root.textContent='Đang tải…';try{const r=await fetch(l.path);if(!r.ok)throw Error('HTTP '+r.status);const md=await r.text();if(version!==readVersion)return;const a=document.createElement('article');a.className='lesson-detail';a.innerHTML=md.split(/\r?\n/).filter(x=>x.trim()&&!editorialLines.has(x.trim())).map(x=>{const h=x.match(/^(#{1,6})\s+(.+)$/);return h?`<h3>${esc(h[2])}</h3>`:`<p>${esc(x)}</p>`}).join('');for(const img of l.images||[]){
+async function readContent(l){const version=++readVersion;openPanel('lessonPanel');document.querySelector('#lessonTitle').textContent=l.title;const root=document.querySelector('#lessonContent');root.textContent='Đang tải…';try{const r=await fetch(l.path);if(!r.ok)throw Error('HTTP '+r.status);const md=await r.text();if(version!==readVersion)return;const a=document.createElement('article');a.className='lesson-detail';a.innerHTML=md.split(/\r?\n/).map(stripEditorialText).filter(x=>x.trim()&&!editorialLines.has(x.trim())).map(x=>{const h=x.match(/^(#{1,6})\s+(.+)$/);return h?`<h3>${esc(h[2])}</h3>`:`<p>${esc(x)}</p>`}).join('');for(const img of l.images||[]){
  const figure=document.createElement('figure'), el=document.createElement('img');
  el.src=new URL(img,new URL(l.path,location.href));
  el.alt=l.imageAlts?.[img]||l.imageCaptions?.[img]||`Sơ đồ: ${l.title}`;
  el.style.maxWidth='100%';figure.append(el);
- const cap=document.createElement('figcaption');cap.textContent=(l.imageCaptions?.[img]||el.alt).replace(/Hình minh họa AI \(bản nháp\)/g,'Hình minh họa AI');figure.append(cap);a.append(figure);
+ a.append(figure);
 }root.replaceChildren(a);if(typeof mountLessonStudy==='function')mountLessonStudy(l,a);
 }catch(e){if(version===readVersion)root.textContent='Không tải được bài học.'}}
 function norm(s){return String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d')}
