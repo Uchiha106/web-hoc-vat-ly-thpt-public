@@ -24,6 +24,3 @@ Không thay h bằng chiều dài ống nghiêng; chỉ phần chênh cao quyế
 Đáy hai bình có cùng độ sâu, cùng chất lỏng và áp suất mặt thoáng. Đáy bình rộng gấp đôi có áp suất hay lực ép gấp đôi?
 
 Giải thích: Áp suất bằng nhau. Nếu cả hai đáy nằm ngang thì lực chất lỏng ép lên đáy là pS, nên lực gấp đôi khi diện tích gấp đôi.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

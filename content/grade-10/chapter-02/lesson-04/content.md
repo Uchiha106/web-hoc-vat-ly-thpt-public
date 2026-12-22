@@ -24,6 +24,3 @@ Dịch chuyển âm chỉ chiều trên trục, không phải quãng đường �
 Quay đúng về cửa lớp thì hai đại lượng có bằng nhau không?
 
 Giải thích: Không. Vị trí đầu trùng vị trí cuối nên dịch chuyển bằng 0, còn quãng đường đã đi vẫn dương.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

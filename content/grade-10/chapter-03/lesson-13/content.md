@@ -24,6 +24,3 @@ Bước 3. Lực thứ ba cần thành phần (−6; −8) N, độ lớn 10 N; 
 Nếu hai lực cùng phương ngược chiều và có độ lớn 6 N, 8 N, hợp lực thế nào?
 
 Giải thích: Độ lớn 2 N theo chiều lực 8 N; cộng thành phần trên một trục sẽ cho kết quả đó.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

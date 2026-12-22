@@ -24,6 +24,3 @@ Thế năng có thể âm nếu chọn mốc khác; đó không phải lỗi.
 Nếu vận tốc tăng gấp đôi, động năng đổi mấy lần?
 
 Giải thích: Tăng bốn lần vì phụ thuộc bình phương vận tốc, còn khối lượng giữ nguyên.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

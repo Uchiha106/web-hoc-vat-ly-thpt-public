@@ -24,6 +24,3 @@ Không đặt N = mg trên mặt nghiêng; phương của N khác phương trọ
 Nếu khối đang trượt lên dốc thay vì xuống, gia tốc hướng nào?
 
 Giải thích: Hướng xuống dốc vì cả thành phần trọng lực dọc dốc lẫn ma sát đều hướng xuống, ngược chiều vận tốc đang lên.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

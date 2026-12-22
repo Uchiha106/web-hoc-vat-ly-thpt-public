@@ -24,6 +24,3 @@ Không gọi 350 J là công suất; đó là công. Muốn công suất cần t
 Nếu tăng thời gian nhưng giữ nguyên hai năng lượng, hiệu suất có đổi không?
 
 Giải thích: Không theo định nghĩa trên; công suất vào và ra có thể cùng giảm nếu quá trình chậm.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

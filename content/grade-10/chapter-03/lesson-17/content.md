@@ -24,6 +24,3 @@ Bước 3. T = 21,6 N. Lực kế tăng số chỉ; trọng lực không tăng.
 Thang đi lên thẳng đều thì lực kế chỉ bao nhiêu?
 
 Giải thích: 19,6 N vì gia tốc bằng 0, dù vận tốc hướng lên.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

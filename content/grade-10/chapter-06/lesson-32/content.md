@@ -24,6 +24,3 @@ Không vẽ thêm một lực hướng tâm bên cạnh ma sát trong ví dụ. 
 Giữ v cố định mà bán kính gấp đôi thì lực cần thiết đổi thế nào?
 
 Giải thích: Giảm một nửa theo mv²/r. Ngược lại, nếu giữ ω cố định thì v cũng đổi và lực tăng theo r.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

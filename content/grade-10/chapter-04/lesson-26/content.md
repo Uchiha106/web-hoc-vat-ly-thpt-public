@@ -24,6 +24,3 @@ Có ma sát mà vẫn dùng kết quả 10 m/s thì sẽ đánh giá tốc độ
 Nếu có ma sát làm mất 10 J với vật 2 kg, tốc độ chân dốc thay đổi ra sao?
 
 Giải thích: Cơ năng cuối giảm 10 J: 1/2·2v² = 100 − 10, nên v = √90 ≈ 9,49 m/s.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

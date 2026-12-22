@@ -24,6 +24,3 @@ Tờ giấy phẳng rơi chậm không bác bỏ mô hình rơi tự do; lực c
 Sau gấp đôi thời gian tính từ lúc thả, vận tốc và độ cao đã rơi tăng mấy lần?
 
 Giải thích: Vận tốc gấp đôi theo v = gt; đoạn rơi gấp bốn theo h tỉ lệ t², nếu chưa chạm đất.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

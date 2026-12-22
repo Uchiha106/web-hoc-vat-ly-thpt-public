@@ -24,6 +24,3 @@ Bước 3. Chỉ cấp nguồn lại khi giáo viên kiểm tra. Nếu dây nón
 Thấy kính vỡ dưới sàn, có nên dùng tay nhặt ngay không?
 
 Giải thích: Không. Cảnh báo người xung quanh, báo giáo viên và chỉ thu gom bằng dụng cụ phù hợp theo hướng dẫn.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

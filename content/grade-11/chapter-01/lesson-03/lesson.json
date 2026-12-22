@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong dao động điều hòa, a = −ω²x: xa cân bằng thì độ lớn gia tốc tăng."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Trên trục li độ, các mũi tên gia tốc ở −A và +A đều chỉ về giữa; tại 0 thì gia tốc bằng 0."
   },

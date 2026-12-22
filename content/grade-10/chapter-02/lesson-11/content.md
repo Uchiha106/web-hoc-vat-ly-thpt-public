@@ -24,6 +24,3 @@ Không dùng h/t làm gia tốc: đơn vị của nó chỉ là m/s; nó cho t�
 Điểm đo h theo t² không gần đường thẳng đi qua gốc: nên kiểm tra gì?
 
 Giải thích: Kiểm tra đồng bộ lúc thả với đồng hồ, mốc đo chiều cao và khả năng vật bị đẩy. Không ép đồ thị qua gốc trước khi tìm nguyên nhân.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

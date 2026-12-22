@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Từ +A đến −A mất T/2; ở hai biên v = 0, tại cân bằng trên lượt này v = −ωA."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Trục x với mũi tên đi từ +A qua 0 tới −A; ba mốc thời gian 0, T/4 và T/2."
   },

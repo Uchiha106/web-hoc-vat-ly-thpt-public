@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Không có ma sát, W = kA²/2; thế năng tỉ lệ với x²."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Ba cột cùng tổng năng lượng: ở x = 0 chỉ có động năng, ở A/2 có 1/4 thế năng, ở A chỉ có thế năng."
   },

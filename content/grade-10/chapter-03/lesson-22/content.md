@@ -24,6 +24,3 @@ Số chỉ lực thứ ba gần 5 N chưa đủ nếu hướng đo lệch rõ. P
 Nếu hai lực cùng chiều, 3 N và 4 N, lực kế thứ ba cần cho số chỉ nào?
 
 Giải thích: 7 N ngược hướng cả hai lực; khi đó hợp lực theo một trục bằng tổng độ lớn.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

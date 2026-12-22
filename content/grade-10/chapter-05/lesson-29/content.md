@@ -24,6 +24,3 @@ Không bảo toàn động lượng từng xe; chỉ tổng của hệ được 
 Nếu hai xe bật ra, có cần biết lực va chạm để tính vận tốc cuối không?
 
 Giải thích: Không nhất thiết nếu có đủ khối lượng, vận tốc đầu và thêm điều kiện va chạm; động lượng là một phương trình, thường cần thêm quan hệ khác.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

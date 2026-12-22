@@ -24,6 +24,3 @@ Không lấy μ nghỉ nhân N cho mọi tình huống; đó là cực đại, k
 Nếu giảm lực kéo còn 5 N khi hộp vẫn đang trượt, ma sát có lập tức trở về 5 N không?
 
 Giải thích: Không. Khi còn trượt, ma sát vẫn khoảng 6 N và hộp chậm lại; chỉ khi dừng mới xét ma sát nghỉ.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

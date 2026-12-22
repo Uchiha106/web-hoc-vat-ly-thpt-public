@@ -24,6 +24,3 @@ Giữ vật đứng yên có thể mỏi cơ nhưng công của lực tay lên v
 Ma sát có công âm trong ví dụ thì năng lượng biến mất không?
 
 Giải thích: Không. Một phần năng lượng cơ chuyển thành nội năng của giỏ và mặt sàn, nên vẫn phải tính khi theo dõi tổng năng lượng.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

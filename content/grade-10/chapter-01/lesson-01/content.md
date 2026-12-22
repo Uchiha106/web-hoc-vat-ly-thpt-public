@@ -24,6 +24,3 @@ Khớp một phép đo không chứng minh mô hình đúng trong mọi điều 
 Nếu vừa kê máng dốc hơn vừa đẩy bi thì có tách được ảnh hưởng độ dốc không?
 
 Giải thích: Không. Vận tốc ban đầu cũng thay đổi; cần làm lại với cùng cách thả.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

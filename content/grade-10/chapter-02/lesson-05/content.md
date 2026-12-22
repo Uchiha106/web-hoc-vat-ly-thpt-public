@@ -24,6 +24,3 @@ Không lấy trung bình cộng tốc độ các chặng có thời lượng kh�
 Người đi về đầu tàu 1 m/s so với toa; toa chạy 5 m/s về đông và đầu tàu ở phía đông. Vận tốc người so với đất?
 
 Giải thích: 6 m/s về đông, vì cộng vận tốc so với toa và vận tốc toa so với đất cùng chiều.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

@@ -24,6 +24,3 @@ Khi xe thật dừng sau khi thôi đẩy, không phải quán tính biến mấ
 Vì sao thân người có xu hướng chúi về trước khi xe phanh?
 
 Giải thích: Xe chậm trước; phần thân chưa được giữ có xu hướng tiếp tục vận tốc cũ. Dây an toàn tác dụng lực làm thân giảm tốc cùng xe.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

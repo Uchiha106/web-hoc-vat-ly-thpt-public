@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hệ tắt dần yếu có biên độ đáp ứng lớn khi tần số cưỡng bức gần tần số riêng."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Đồ thị biên độ theo tần số kích thích có đỉnh gần tần số riêng f₀; đỉnh thấp hơn khi cản lớn hơn."
   },

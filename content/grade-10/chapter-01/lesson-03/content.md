@@ -24,6 +24,3 @@ Trung bình độ lệch có dấu bằng 0 ngay cả khi số đo phân tán. H
 Thước sai điểm không 2 mm; đo 20 lần có loại được sai lệch đó không?
 
 Giải thích: Không. Cần kiểm tra hoặc hiệu chỉnh điểm không vì mọi số đọc có thể cùng lệch 2 mm.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

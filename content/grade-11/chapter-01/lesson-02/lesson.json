@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Thời gian giữa hai đỉnh liên tiếp là T; trong một giây có f = 1/T chu kì."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Hai đỉnh của đường cosin tại 0 và T; hai đường dóng đánh dấu khoảng thời gian T."
   },

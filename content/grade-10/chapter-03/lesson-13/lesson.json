@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Lực cân bằng với hai lực có độ lớn bằng hợp lực và ngược chiều hợp lực."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Hai lực vuông góc và đường chéo hợp lực; vectơ đối của đường chéo là lực cân bằng."
   },

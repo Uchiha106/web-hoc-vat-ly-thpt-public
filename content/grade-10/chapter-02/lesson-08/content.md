@@ -24,6 +24,3 @@ Gia tốc dương không đồng nghĩa nhanh dần. Phải so dấu của gia t
 Sau một vòng tròn ở tốc độ không đổi, gia tốc trung bình cả vòng có bằng gia tốc tức thời không?
 
 Giải thích: Không. Sau một vòng vectơ vận tốc trở về ban đầu nên gia tốc trung bình bằng 0; tại từng điểm vận tốc vẫn đổi hướng.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

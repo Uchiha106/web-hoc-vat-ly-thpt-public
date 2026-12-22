@@ -24,6 +24,3 @@ Tần số 2 Hz không nghĩa là 2 rad/s; một vòng quét 2π rad chứ khôn
 Điểm B cách trục 0,10 m có về vị trí ban đầu sớm hơn A không?
 
 Giải thích: Không. Cả hai cùng chu kì 0,50 s; B có quãng đường mỗi vòng bằng nửa A và tốc độ dài cũng bằng nửa.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

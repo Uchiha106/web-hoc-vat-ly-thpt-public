@@ -24,6 +24,3 @@ Hai số gần nhau không tự chứng minh dụng cụ chính xác; nếu cả
 Nếu hai xe đi ngược chiều và tổng động lượng ban đầu gần 0, có nên chia sai khác cho tổng ban đầu không?
 
 Giải thích: Không. Mẫu số rất nhỏ khiến tỉ lệ mất ý nghĩa. So sai khác tuyệt đối với mức bất định của hai tổng động lượng.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

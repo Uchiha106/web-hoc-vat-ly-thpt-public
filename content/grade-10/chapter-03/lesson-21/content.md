@@ -24,6 +24,3 @@ Cánh tay đòn không luôn bằng khoảng cách từ trục đến điểm đ
 Ấn cửa theo hướng đi qua bản lề có mở cửa hiệu quả không?
 
 Giải thích: Không theo mô hình lý tưởng: cánh tay đòn bằng 0 nên mômen quanh bản lề bằng 0.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

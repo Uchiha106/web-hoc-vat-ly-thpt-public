@@ -24,6 +24,3 @@ Công suất lớn không tự nói máy làm tổng công lớn hơn; máy có 
 Hai máy làm cùng công 600 J, máy nào 10 s và máy nào 30 s có công suất khác nhau ra sao?
 
 Giải thích: Lần lượt 60 W và 20 W; máy thứ nhất truyền cùng năng lượng nhanh hơn.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

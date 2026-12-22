@@ -24,6 +24,3 @@ Bước 3. Theo ngang x = 1,5·0,40 = 0,60 m. Không dùng độ dài cung cong 
 Thả một bi khác từ nghỉ cùng độ cao và cùng lúc bi rời bàn: bi nào tới sàn trước trong mô hình?
 
 Giải thích: Cùng lúc, vì cả hai có cùng độ cao, vận tốc đứng ban đầu bằng 0 và cùng gia tốc đứng.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

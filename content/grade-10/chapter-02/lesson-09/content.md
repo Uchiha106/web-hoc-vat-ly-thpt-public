@@ -24,6 +24,3 @@ Công thức bình phương cho độ lớn vận tốc, không tự cho chiều
 Nếu d bằng 0 trong chuyển động có gia tốc, vật có nhất thiết đứng yên trong suốt khoảng xét không?
 
 Giải thích: Không. Nó có thể đi rồi quay đúng về vị trí ban đầu; khi ấy hai dịch chuyển bù nhau.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

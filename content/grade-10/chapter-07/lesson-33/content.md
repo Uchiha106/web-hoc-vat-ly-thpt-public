@@ -24,6 +24,3 @@ Bỏ tải mà vật trở lại hình dạng cũ chỉ xác nhận tính đàn 
 Thay bằng lò xo cứng gấp đôi, treo cùng tải thì độ dãn cân bằng thế nào?
 
 Giải thích: Bằng một nửa, còn 1,0 cm, nếu cả hai còn trong miền tuyến tính: cùng lực mà Δl = F/k.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.

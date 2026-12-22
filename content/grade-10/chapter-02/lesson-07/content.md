@@ -24,6 +24,3 @@ Bước 3. Trong 2 s cuối, v = (2 − 6)/2 = −2 m/s. Vật quay về 4 m nh�
 Tốc độ trung bình cả hành trình có bằng 2/7 m/s không?
 
 Giải thích: Không. Đó là vận tốc trung bình. Tốc độ trung bình bằng (6 + 4)/7 ≈ 1,43 m/s.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

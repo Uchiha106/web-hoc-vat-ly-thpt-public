@@ -24,6 +24,3 @@ Không chia khoảng cách giữa hai cổng cho thời gian chắn một cổng
 Vì sao mỗi lần đo phải thả xe từ cùng vị trí trên máng nghiêng?
 
 Giải thích: Đổi vị trí thả có thể đổi tốc độ tại cổng. Đó là đổi điều kiện thí nghiệm, không phải chỉ là sai số đo.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

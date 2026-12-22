@@ -24,6 +24,3 @@ Hướng của hợp lực cho hướng gia tốc, không cho biết ngay hướ
 Cùng hợp lực, thay xe bằng xe nặng gấp đôi thì gia tốc đổi thế nào?
 
 Giải thích: Gia tốc giảm còn một nửa và giữ hướng vì a = ΣF/m.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

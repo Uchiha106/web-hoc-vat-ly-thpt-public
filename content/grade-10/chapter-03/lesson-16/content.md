@@ -24,6 +24,3 @@ Sách nằm trên bàn: trọng lực lên sách và lực bàn đỡ sách khô
 Phản lực tương ứng với lực bàn đỡ sách đặt ở đâu?
 
 Giải thích: Đặt trên bàn: đó là lực sách ép xuống bàn, bằng độ lớn và ngược chiều với lực bàn tác dụng lên sách.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu có phần nội dung của bài. Ví dụ và lời giải do người soạn xây dựng.

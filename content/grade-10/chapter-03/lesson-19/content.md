@@ -24,6 +24,3 @@ Mô hình đứng yên so với phòng vẫn có lực cản vì dòng khí chuy
 Một vật rơi đạt tốc độ giới hạn khi chỉ có trọng lực và lực cản đáng kể. Vì sao vẫn rơi dù hai lực bằng nhau?
 
 Giải thích: Hợp lực bằng 0 làm vận tốc không đổi, không làm vận tốc biến mất. Vật tiếp tục rơi với tốc độ đã có.
-
-## Tài liệu đối chiếu
-Tiêu đề theo content/index.json; đối chiếu mục lục ở trang PDF 5 của Docs/SGK Vật lí 10-mau.pdf. Bản mẫu không có phần nội dung của bài; mục lục chỉ dùng để xác nhận chủ đề. Ví dụ và lời giải do người soạn xây dựng.
