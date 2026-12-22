@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Điện tích dương đi cùng chiều E: lực điện sinh công dương, thế năng giảm."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Điện tích dương đi từ A sang B cùng hướng E; thế năng tại A cao hơn B."
   },

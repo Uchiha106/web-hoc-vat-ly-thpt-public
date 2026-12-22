@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Một khoảng tăng 1 °C cũng là 1 K; hai thang có điểm 0 khác nhau."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Hai trục cùng tỉ lệ: 0 °C thẳng hàng 273,15 K và 100 °C thẳng hàng 373,15 K."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 15–19",

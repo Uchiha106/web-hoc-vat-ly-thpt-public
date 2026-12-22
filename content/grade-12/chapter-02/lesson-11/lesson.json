@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ví dụ khí lí tưởng: n = 1 mol, T = 300 K, V = 0,025 m³ thì p ≈ 100 kPa."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Sơ đồ nối dữ kiện lượng khí, nhiệt độ, thể tích vào công thức p = nRT/V rồi đổi sang kilopascal."
   },

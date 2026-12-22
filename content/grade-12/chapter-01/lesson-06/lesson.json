@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở áp suất không đổi, hóa hơi hoàn toàn khối lượng m ở nhiệt độ sôi cần Q = mL."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Đồ thị nhiệt độ theo nhiệt cung cấp: giai đoạn sôi là đoạn nằm ngang từ sôi đến hóa hơi hết."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 27–29",

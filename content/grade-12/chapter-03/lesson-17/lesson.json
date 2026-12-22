@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ở mô hình lí tưởng, cuộn dây quay đều trong từ trường đều tạo suất điện động hình sin."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Đồ thị e–t: ở 0 và T/2 suất điện động bằng 0, cực đại ở T/4 và cực tiểu ở 3T/4."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 72–77",

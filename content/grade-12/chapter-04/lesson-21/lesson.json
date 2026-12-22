@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hạt nhân carbon-14 có 6 proton và 14 − 6 = 8 neutron."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Kí hiệu carbon-14 có 14 ở chỉ số trên và 6 ở chỉ số dưới; hai nhãn giải thích số khối A và số proton Z."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 91–95",

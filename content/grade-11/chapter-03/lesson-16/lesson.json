@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai điện tích cùng dấu đẩy nhau; giữ nguyên điện tích, tăng khoảng cách gấp đôi làm lực còn 1/4."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Hai điện tích dương có lực hướng ra ngoài; ở hàng dưới khoảng cách gấp đôi, vectơ lực ngắn một phần tư."
   },

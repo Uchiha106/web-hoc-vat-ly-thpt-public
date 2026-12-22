@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Mẫu ban đầu có 16 đơn vị biểu diễn: sau một T còn 8, sau hai T còn 4."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Ba nhóm chấm lần lượt có 16, 8 và 4 chấm, minh họa số hạt còn lại tại 0, T và 2T."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 119–122",

@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đường cong biểu diễn số hạt còn lại theo mô hình bán rã; không dự đoán lúc phân rã từng hạt."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Đường cong đi qua N₀, N₀/2, N₀/4 và N₀/8 tại 0, T, 2T và 3T."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 104–113",

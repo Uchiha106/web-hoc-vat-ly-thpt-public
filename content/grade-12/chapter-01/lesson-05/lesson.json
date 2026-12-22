@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đoạn nằm ngang biểu diễn nhiệt cung cấp để chuyển hết khối lượng m từ rắn sang lỏng."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Đồ thị nhiệt độ theo nhiệt cung cấp: đoạn bằng đánh dấu bắt đầu và kết thúc nóng chảy."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 24–26",

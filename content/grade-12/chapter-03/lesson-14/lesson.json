@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Bên ngoài nam châm, hướng đường sức từ đi từ cực Bắc N đến cực Nam S."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Nam châm nằm ngang với hai nhóm đường sức cong có mũi tên đi từ N bên trái sang S bên phải."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 56–60",

@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tại cùng điểm và cùng mốc, W = qV; gấp đôi q thì thế năng gấp đôi."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Tại điểm M có điện thế 3 V, điện tích +1 microcoulomb có thế năng 3 microjoule, +2 có 6."
   },

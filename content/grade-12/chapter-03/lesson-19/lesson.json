@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Tại một điểm trên đường truyền của sóng phẳng, E và B dao động cùng tần số và cùng pha."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Hai đồ thị theo thời gian tại một điểm: E và B có đỉnh và điểm qua không ở cùng thời điểm."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 82–85",

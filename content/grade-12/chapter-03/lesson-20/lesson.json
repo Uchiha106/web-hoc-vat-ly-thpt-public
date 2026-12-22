@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Cùng B, I, l: khi I song song B thì F = 0, khi vuông góc thì F = BIl."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Đồ thị F theo góc α từ 0 đến 180 độ, bằng 0 ở hai đầu và cao nhất ở 90 độ."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 86–90",

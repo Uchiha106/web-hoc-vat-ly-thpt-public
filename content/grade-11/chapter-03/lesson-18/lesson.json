@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Bỏ qua hiệu ứng mép: E có hướng từ bản dương sang bản âm, độ lớn U/d."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Hai bản đứng song song có dấu cộng và trừ; mũi tên trường ngang đều nhau giữa hai bản."
   },

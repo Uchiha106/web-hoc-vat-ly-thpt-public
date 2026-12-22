@@ -6,11 +6,7 @@
   "status": "draft",
   "images": [
     "images/so-do-vat-li.svg"
-  ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Nếu I sang phải và B đi vào mặt hình, lực từ F hướng lên; I vuông góc B nên F = BIl."
-  },
-  "imageAlts": {
+  ],  "imageAlts": {
     "images/so-do-vat-li.svg": "Dây nằm ngang, dòng điện sang phải; các dấu chéo biểu thị B đi vào hình, lực từ hướng lên."
   },
   "source": "SGK Vật lí 12 Kết nối tri thức, trang in khoảng 61–65",
