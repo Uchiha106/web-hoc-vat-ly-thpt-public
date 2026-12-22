@@ -148,4 +148,33 @@
 #formulaList .formula-quantities dt{font-family:var(--math-font);font-weight:600}
 #formulaList .formula-quantities dd{margin:0}
 #formulaRetry[hidden]{display:none}
+
+/* Calm learning-focused interaction polish */
+:root{--shadow-soft:0 10px 28px rgba(28,48,78,.10);--dashboard-surface:#fff;--dashboard-accent:#234d96}
+:root[data-theme="dark"]{--shadow-soft:0 10px 28px rgba(0,0,0,.24);--dashboard-surface:#17243a;--dashboard-accent:#c8dbff}
+#practice .section-heading,#library .section-heading,#tools .section-heading{padding-bottom:12px;border-bottom:1px solid var(--line);gap:10px;flex-wrap:wrap}
+#tools .tools-grid>button{background:var(--dashboard-surface);border:1px solid var(--line);text-align:left}
+#tools .tools-grid>button:first-child{background:color-mix(in srgb,var(--dashboard-surface) 92%,var(--blue));border-color:color-mix(in srgb,var(--line) 70%,var(--blue))}
+#tools .tools-grid>button:first-child strong{color:var(--dashboard-accent)}
+.class-card p{color:#526179}
+:root[data-theme="dark"] .class-card p{color:var(--muted)}
+@media(min-width:901px){.class-card{min-height:150px}.library-card{padding-block:20px}}
+@media(max-width:560px){#practice .filter{display:flex;flex-wrap:wrap;gap:4px}.filter button,.chapter-item{min-height:44px}}
+
+body{background:radial-gradient(circle at 92% 4%,rgba(63,120,247,.07),transparent 24rem),var(--bg)}
+button,a,.course-card,.class-card,.tools-grid>button,.test-list>button{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease,border-color .18s ease,color .18s ease}
+@media(hover:hover){.primary-btn:hover:not(:disabled),.tools-grid>button:hover,.test-list>button:hover{transform:translateY(-2px)}.chapter-item:hover{transform:translateX(4px)}}
+.primary-btn:active:not(:disabled),.tools-grid>button:active,.test-list>button:active{transform:scale(.98)}
+button:focus-visible,a:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid color-mix(in srgb,var(--blue) 35%,transparent);outline-offset:3px}
+.course-card,.class-card,.tools-grid>button,.test-list>button{box-shadow:0 1px 0 rgba(25,37,56,.03)}
+.course-card:hover,.class-card:hover,.tools-grid>button:hover,.test-list>button:hover{box-shadow:var(--shadow-soft);border-color:color-mix(in srgb,var(--blue) 35%,var(--line))}
+.class-card:hover .card-arrow,.course-card:hover .round-arrow{transform:translateX(4px);transition:transform .18s ease}
+.card-arrow,.round-arrow{transition:transform .18s ease}
+.chapter-item:hover{box-shadow:0 4px 12px rgba(63,120,247,.08)}
+.section-heading h2{letter-spacing:-.02em}
+.bar i{transition:width .8s cubic-bezier(.22,1,.36,1)}
+.panel-section.panel-open{animation:panel-in .24s ease both}
+@keyframes panel-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.toast{box-shadow:0 10px 28px rgba(25,37,56,.15)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.primary-btn,.tools-grid>button,.test-list>button,.chapter-item,.card-arrow,.round-arrow,.bar i{transform:none!important;transition:none!important}.panel-section.panel-open{animation:none}}
 .lesson-picker{border:1px solid var(--line);border-radius:10px;padding:14px;margin-top:14px}.lesson-picker legend{font-weight:700;font-size:12px;padding:0 6px}.lesson-option{display:block;padding:7px 0;font-size:12px}.lesson-option input{margin-right:8px}.question-preview{padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin:8px 0;background:#fff;font-size:13px}
