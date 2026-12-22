@@ -100,12 +100,15 @@
   border-color: #49648d;
   background: radial-gradient(ellipse at 50% 50%,#25264b,#0b152a 82%);
 }
-.incident-beam, .spectrum-rays path { fill: none; stroke-width: 4; stroke-linecap: round; }
-.incident-beam { stroke: #e8ac35; }
-.prism { stroke: #7296ca; stroke-width: 2; }
-.prism-edge { fill: none; stroke: #fff; stroke-width: 2; }
+/* Light banner: spectral waves on rose-tinted graph paper. */
+:root:not([data-theme="dark"]) .hero { background: #fff7f7; }
+:root:not([data-theme="dark"]) .hero-art { background: #faf3f6; border-color: #dfd2db; }
+:root:not([data-theme="dark"]) .hero h1 em { color: #944458; }
+:root:not([data-theme="dark"]) .hero .primary-btn { background: #944458; box-shadow: none; }
+.spectral-wave { animation: spectral-travel var(--duration) linear infinite; }
+@keyframes spectral-travel { to { transform: translateX(var(--cycle)); } }
 .scene-spark { fill: none; stroke: #5c85bf; stroke-width: 2; stroke-linecap: round; opacity: .8; }
-.spectrum-rays { animation: spectrum-pulse 4s ease-in-out infinite alternate; }
+
 .scene-spark { animation: spark-drift 3s ease-in-out infinite alternate; }
 .field-lines, .field-flow { fill: none; stroke-linecap: round; }
 .field-lines { stroke: #78aafe; stroke-width: 1.5; opacity: .62; }
@@ -117,7 +120,7 @@
   animation: magnetic-flow 3s linear infinite;
 }
 .field-scene text { fill: #fff; text-anchor: middle; dominant-baseline: central; font: 700 16px var(--display); }
-@keyframes spectrum-pulse { to { opacity: .58; } }
+
 @keyframes spark-drift { to { transform: translateY(-6px); opacity: .38; } }
 @keyframes magnetic-flow { to { stroke-dashoffset: -78; } }
 @media (max-width: 560px) {
@@ -128,7 +131,7 @@
   .hero-art { max-width: 420px; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .spectrum-rays,.scene-spark,.field-flow { animation: none; }
+  .spectral-wave,.scene-spark,.field-flow { animation: none; }
 }
 
 .formula-controls label{display:inline-flex;align-items:center;flex-wrap:wrap;gap:10px;font-weight:600}
