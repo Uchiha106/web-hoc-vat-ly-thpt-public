@@ -164,29 +164,189 @@ let toastTimer;
 function showToast(message){const toast=document.querySelector('.toast');toast.textContent=message;toast.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('show'),2200)}
 document.querySelectorAll('.filter button').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter button').forEach(item=>item.classList.remove('filter-active'));button.classList.add('filter-active');showToast(`Đã lọc theo ${button.textContent}`)}));
 
+function cleanName(value) {
+ return typeof value === 'string' && !value.includes('@') ? value.trim().replace(/\s+/g, ' ') : '';
+}
+function accountNames(profile = {}) {
+ const givenName = cleanName(profile.givenName);
+ if (givenName) return {givenName, middleFamilyName: cleanName(profile.middleFamilyName)};
+ const words = cleanName(profile.displayName).split(' ');
+ return {givenName: words.pop(), middleFamilyName: words.join(' ')};
+}
+function accountAvatarInitial(name) {
+ const letter = name.normalize('NFD').replace(/[đĐ]/g, 'D').match(/[a-zA-Z]/);
+ return letter ? letter[0].toUpperCase() : '';
+}
 let authMode = 'login';
-function openAuth(){resetAuthForm();const modal=document.querySelector('#authModal');if(modal) modal.hidden=false;}
+let accountSession = 0;
+let headerRead = 0;
+let profileRequest = 0;
+const accountField = id => document.getElementById(id);
+
+function openAuth() {
+ resetAuthForm();
+ accountField('authModal').hidden = false;
+}
 async function ensureAnonymousSession(){if(!auth)return null;if(auth.currentUser)return auth.currentUser;try{return (await auth.signInAnonymously()).user;}catch(error){authMessage('Không thể mở phiên khách: '+error.message);return null;}}
-function setAuthFieldVisibility(selector,visible){const el=document.querySelector(selector);if(el){el.hidden=!visible;el.style.display=visible?'':'none';}} function resetAuthForm(){const form=document.querySelector('#authForm');if(form) form.reset();authMode='login';document.querySelector('#authTitle').textContent='Đăng nhập';document.querySelector('#authModeButton').textContent='Tạo tài khoản';setAuthFieldVisibility('#confirmPasswordWrap',false);setAuthFieldVisibility('#registrationFields',false);document.querySelector('#authPasswordConfirm').required=false;document.querySelector('#authDisplayName').required=false;}
-function closeAuth(){const modal=document.querySelector('#authModal');if(modal) modal.hidden=true;}
-function toggleAuthMode(){authMode=authMode==='login'?'register':'login';document.querySelector('#authTitle').textContent=authMode==='login'?'Đăng nhập':'Tạo tài khoản';document.querySelector('#authModeButton').textContent=authMode==='login'?'Tạo tài khoản':'Đã có tài khoản';setAuthFieldVisibility('#confirmPasswordWrap',authMode==='register');setAuthFieldVisibility('#registrationFields',authMode==='register');document.querySelector('#authPasswordConfirm').required=authMode==='register';document.querySelector('#authDisplayName').required=authMode==='register';document.querySelector('#authMessage').textContent='';}
-function authMessage(text){const el=document.querySelector('#authMessage');if(el) el.textContent=text;}
+function setAuthMode(mode) {
+ authMode = mode;
+ const registering = mode === 'register';
+ accountField('authTitle').textContent = registering ? 'Tạo tài khoản' : 'Đăng nhập';
+ accountField('authModeButton').textContent = registering ? 'Đã có tài khoản' : 'Tạo tài khoản';
+ for (const id of ['confirmPasswordWrap','registrationFields']) {
+   const wrap = accountField(id);
+   wrap.hidden = !registering;
+   wrap.style.display = registering ? '' : 'none';
+ }
+ for (const id of ['authPasswordConfirm','authGivenName']) accountField(id).required = registering;
+ authMessage('');
+}
+function resetAuthForm() { accountField('authForm').reset(); setAuthMode('login'); }
+function closeAuth() { accountField('authModal').hidden = true; }
+function toggleAuthMode() { setAuthMode(authMode === 'login' ? 'register' : 'login'); }
+function authMessage(text) { const el = accountField('authMessage'); if (el) el.textContent = text; }
+function readNameFields(prefix) {
+ return {
+   givenName: cleanName(accountField(prefix + 'GivenName').value),
+   middleFamilyName: cleanName(accountField(prefix + 'MiddleFamilyName').value)
+ };
+}
 async function saveUserProfile(user, profile = {}) {
  if (!db || !user) return;
  const ref = db.collection('users').doc(user.uid);
  await db.runTransaction(async tx => {
    const snap = await tx.get(ref), stamp = firebase.firestore.FieldValue.serverTimestamp();
    const data = {email:user.email || '', updatedAt:stamp};
-   for (const k of ['displayName','school','birthDate','phone']) if (k in profile) data[k]=profile[k];
+   for (const k of ['school','birthDate','phone']) if (k in profile) data[k]=profile[k];
+   if (profile.givenName) {
+     const {givenName, middleFamilyName} = profile;
+     Object.assign(data, {givenName, middleFamilyName, displayName: [middleFamilyName, givenName].filter(Boolean).join(' ')});
+   }
    if (!snap.exists) Object.assign(data,{role:'student',createdAt:stamp,isActive:true});
    if (profile.role) data.requestedRole=profile.role;
    Object.assign(data,{isAnonymous:!!user.isAnonymous,authProvider:user.isAnonymous?'anonymous':'password'});
    tx.set(ref,data,{merge:true});
  });
 }
-async function openAccount(){if(!auth?.currentUser||auth.currentUser.isAnonymous){openAuth();return;}const snap=await db.collection('users').doc(auth.currentUser.uid).get();const p=snap.exists?snap.data():{};document.querySelector('#profileEmail').textContent=auth.currentUser.email||'';document.querySelector('#profileDisplayName').value=p.displayName||'';document.querySelector('#profileSchool').value=p.school||'';document.querySelector('#profileBirthDate').value=p.birthDate||'';document.querySelector('#profilePhone').value=p.phone||'';document.querySelector('#profileModal').hidden=false;}
-async function saveAccount(){const user=auth.currentUser;if(!user||user.isAnonymous)return;await saveUserProfile(user,{displayName:document.querySelector('#profileDisplayName').value.trim(),school:document.querySelector('#profileSchool').value.trim(),birthDate:document.querySelector('#profileBirthDate').value,phone:document.querySelector('#profilePhone').value.trim()});authMessage('Đã cập nhật thông tin tài khoản.');document.querySelector('#profileModal').hidden=true;}
-function closeProfile(){document.querySelector('#profileModal').hidden=true;}
-function updateAuthUI(user){const status=document.querySelector('#authStatus'),button=document.querySelector('#authButton'),name=document.querySelector('#userName');if(!status)return;if(user?.isAnonymous){status.textContent='Khách';button.textContent='Đăng ký / đăng nhập';button.onclick=openAuth;name.innerHTML='Khách <span>⌄</span>';}else if(user){status.textContent='Đã đăng nhập';button.textContent='Đăng xuất';button.onclick=()=>auth.signOut();name.innerHTML=(user.email||'Người dùng')+' <span>⌄</span>';}else{status.textContent='Chưa đăng nhập';button.textContent='Đăng nhập';button.onclick=openAuth;name.innerHTML='Khách <span>⌄</span>';}}
-if(auth){auth.onAuthStateChanged(user=>updateAuthUI(user));ensureAnonymousSession();document.querySelector('#authForm')?.addEventListener('submit',async event=>{event.preventDefault();const email=document.querySelector('#authEmail').value.trim(),password=document.querySelector('#authPassword').value,confirm=document.querySelector('#authPasswordConfirm').value,role=document.querySelector('#authRole').value,displayName=document.querySelector('#authDisplayName').value.trim();if(authMode==='register'&&password!==confirm){authMessage('Mật khẩu xác nhận không khớp.');return;}try{let result;if(authMode==='login'){result=await auth.signInWithEmailAndPassword(email,password);const profileSnap=await db.collection('users').doc(result.user.uid).get();const savedRole=profileSnap.exists?profileSnap.data().role:null;if((savedRole||'student')!==role){await auth.signOut();throw new Error(`Tài khoản này đã đăng ký với vai trò ${savedRole==='teacher'?'giáo viên':'học sinh'}. Bạn đã chọn sai vai trò.`);}}else{if(!displayName){authMessage('Vui lòng nhập họ và tên.');return;}if(auth.currentUser?.isAnonymous){const credential=firebase.auth.EmailAuthProvider.credential(email,password);result=await auth.currentUser.linkWithCredential(credential);}else{result=await auth.createUserWithEmailAndPassword(email,password);}}await saveUserProfile(result.user,authMode==='register'?{email,displayName,role}:{});if(authMode==='register'&&!result.user.emailVerified){await result.user.sendEmailVerification();authMessage(role==='teacher'?'Đã gửi email xác minh. Tài khoản dùng vai trò học sinh cho đến khi quản trị viên duyệt giáo viên.':'Đăng ký thành công. Hãy mở email để xác nhận tài khoản.');}else{authMessage(authMode==='login'?'Đăng nhập thành công.':'Đăng ký thành công.');}setTimeout(closeAuth,700);}catch(error){const messages={'auth/operation-not-allowed':'Hãy bật Email/Password trong Firebase Console → Authentication → Sign-in method.','auth/email-already-in-use':'Email này đã được đăng ký. Hãy đăng nhập hoặc dùng email khác.','auth/credential-already-in-use':'Email này đã được đăng ký. Hãy đăng nhập bằng tài khoản đó.','auth/provider-already-linked':'Phiên khách đã liên kết với một tài khoản email.','auth/invalid-credential':'Email hoặc mật khẩu không đúng.','auth/weak-password':'Mật khẩu phải có ít nhất 6 ký tự.','auth/invalid-email':'Địa chỉ email không hợp lệ.'};authMessage(messages[error.code]||error.message);}});}
+function isCurrentAccount(user, session) {
+ const current = auth?.currentUser;
+ return session === accountSession && current?.uid === user.uid && !current.isAnonymous;
+}
+async function readAccountProfile(user) {
+ const snap = await db.collection('users').doc(user.uid).get();
+ const profile = snap.exists ? snap.data() : {};
+ return {...profile, displayName: cleanName(profile.displayName) || cleanName(user.displayName)};
+}
+async function openAccount() {
+ const user = auth?.currentUser;
+ if (!user || user.isAnonymous) { openAuth(); return; }
+ const session = accountSession, request = ++profileRequest;
+ try {
+   const profile = await readAccountProfile(user);
+   if (!isCurrentAccount(user, session) || request !== profileRequest) return;
+   const names = accountNames(profile);
+   accountField('profileEmail').textContent = user.email || '';
+   accountField('profileGivenName').value = names.givenName;
+   accountField('profileMiddleFamilyName').value = names.middleFamilyName;
+   accountField('profileSchool').value = profile.school || '';
+   accountField('profileBirthDate').value = profile.birthDate || '';
+   accountField('profilePhone').value = profile.phone || '';
+   accountField('profileModal').hidden = false;
+ } catch (error) {
+   if (isCurrentAccount(user, session) && request === profileRequest) showToast('Không thể tải thông tin tài khoản.');
+ }
+}
+async function saveAccount() {
+ const user = auth?.currentUser;
+ if (!user || user.isAnonymous) return;
+ const session = accountSession, request = profileRequest;
+ const names = readNameFields('profile');
+ if (!names.givenName) { showToast('Vui lòng nhập tên hợp lệ.'); return; }
+ try {
+   await saveUserProfile(user, {...names, school:accountField('profileSchool').value.trim(), birthDate:accountField('profileBirthDate').value, phone:accountField('profilePhone').value.trim()});
+   if (!isCurrentAccount(user, session)) return;
+   ++headerRead;
+   renderAccountName(user, names);
+   if (request === profileRequest) closeProfile();
+   showToast('Đã cập nhật thông tin tài khoản.');
+ } catch (error) {
+   if (isCurrentAccount(user, session)) showToast('Không thể lưu thông tin tài khoản.');
+ }
+}
+function closeProfile() { ++profileRequest; accountField('profileModal').hidden = true; }
+function renderAccountName(user, profile) {
+ const registered = user && !user.isAnonymous;
+ const preferred = registered ? accountNames(profile).givenName : '';
+ accountField('accountLabel').textContent = preferred || (registered ? 'Người dùng' : 'Khách');
+ accountField('accountAvatar').textContent = accountAvatarInitial(preferred) || (registered ? 'N' : 'K');
+}
+async function updateAuthUI(user) {
+ const session = ++accountSession, request = ++headerRead;
+ closeProfile();
+ const status = accountField('authStatus'), button = accountField('authButton');
+ const registered = user && !user.isAnonymous;
+ status.textContent = registered ? 'Đã đăng nhập' : user ? 'Khách' : 'Chưa đăng nhập';
+ button.textContent = registered ? 'Đăng xuất' : user ? 'Đăng ký / đăng nhập' : 'Đăng nhập';
+ button.onclick = registered ? () => auth.signOut() : openAuth;
+ renderAccountName(user);
+ if (!registered) return;
+ try {
+   const profile = await readAccountProfile(user);
+   if (request === headerRead && isCurrentAccount(user, session)) renderAccountName(user, profile);
+ } catch (error) {
+   console.warn('Account profile:', error);
+ }
+}
+if (auth) {
+ auth.onAuthStateChanged(updateAuthUI);
+ ensureAnonymousSession();
+ accountField('authForm').addEventListener('submit', async event => {
+   event.preventDefault();
+   const registering = authMode === 'register';
+   const email = accountField('authEmail').value.trim(), password = accountField('authPassword').value;
+   const role = accountField('authRole').value, names = registering ? readNameFields('auth') : {};
+   if (registering && password !== accountField('authPasswordConfirm').value) { authMessage('Mật khẩu xác nhận không khớp.'); return; }
+   if (registering && !names.givenName) { authMessage('Vui lòng nhập tên hợp lệ.'); return; }
+   try {
+     let result;
+     if (!registering) {
+       result = await auth.signInWithEmailAndPassword(email, password);
+       const profileSnap = await db.collection('users').doc(result.user.uid).get();
+       const savedRole = profileSnap.exists ? profileSnap.data().role : null;
+       if (auth.currentUser?.uid !== result.user.uid) return;
+       if ((savedRole || 'student') !== role) {
+         await auth.signOut();
+         throw new Error(`Tài khoản này đã đăng ký với vai trò ${savedRole === 'teacher' ? 'giáo viên' : 'học sinh'}. Bạn đã chọn sai vai trò.`);
+       }
+     } else if (auth.currentUser?.isAnonymous) {
+       const credential = firebase.auth.EmailAuthProvider.credential(email, password);
+       result = await auth.currentUser.linkWithCredential(credential);
+     } else {
+       result = await auth.createUserWithEmailAndPassword(email, password);
+     }
+     if (auth.currentUser?.uid !== result.user.uid) return;
+     await saveUserProfile(result.user, registering ? {...names, role} : {});
+     if (auth.currentUser?.uid !== result.user.uid) return;
+     if (registering) {
+       // Linking an anonymous user can retain the UID without an auth-state event.
+       ++headerRead;
+       const status = accountField('authStatus'), button = accountField('authButton');
+       status.textContent = 'Đã đăng nhập';
+       button.textContent = 'Đăng xuất';
+       button.onclick = () => auth.signOut();
+       renderAccountName(result.user, names);
+     }
+     if (registering && !result.user.emailVerified) {
+       await result.user.sendEmailVerification();
+       authMessage(role === 'teacher' ? 'Đã gửi email xác minh. Tài khoản dùng vai trò học sinh cho đến khi quản trị viên duyệt giáo viên.' : 'Đăng ký thành công. Hãy mở email để xác nhận tài khoản.');
+     } else {
+       authMessage(registering ? 'Đăng ký thành công.' : 'Đăng nhập thành công.');
+     }
+     setTimeout(closeAuth, 700);
+   } catch (error) {
+     const messages={'auth/operation-not-allowed':'Hãy bật Email/Password trong Firebase Console → Authentication → Sign-in method.','auth/email-already-in-use':'Email này đã được đăng ký. Hãy đăng nhập hoặc dùng email khác.','auth/credential-already-in-use':'Email này đã được đăng ký. Hãy đăng nhập bằng tài khoản đó.','auth/provider-already-linked':'Phiên khách đã liên kết với một tài khoản email.','auth/invalid-credential':'Email hoặc mật khẩu không đúng.','auth/weak-password':'Mật khẩu phải có ít nhất 6 ký tự.','auth/invalid-email':'Địa chỉ email không hợp lệ.'};
+     authMessage(messages[error.code] || error.message);
+   }
+ });
+}
 async function resetPassword(){const email=document.querySelector('#authEmail')?.value.trim();if(!auth||!email){authMessage('Nhập email trước khi yêu cầu đặt lại mật khẩu.');return;}try{await auth.sendPasswordResetEmail(email);authMessage('Đã gửi email đặt lại mật khẩu.');}catch(error){authMessage(error.message);}}
