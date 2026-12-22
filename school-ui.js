@@ -1,6 +1,10 @@
 (() => {
  const body=document.getElementById('schoolBody'), status=document.getElementById('schoolStatus');
- const demoMode=true;
+ const demoMode=false;
+ const publicDemoSchool='north';
+ const demoStateKey='pr21-school-demo-state';
+ function demoState(){try{return JSON.parse(localStorage.getItem(demoStateKey)||'{}')}catch{return {}}}
+ function saveDemoState(state){try{localStorage.setItem(demoStateKey,JSON.stringify(state))}catch{}}
  const roles={student:'Học sinh',teacher:'Giáo viên',schoolAdmin:'Quản trị trường'};
  const audiences={school:'Toàn trường',teachers:'Giáo viên',admins:'Quản trị trường',class:'Một lớp',selected:'Người được chọn'};
  const limit=1024*1024; let epoch=0;
@@ -19,18 +23,18 @@
  }
  async function render(user){
    const token=++epoch; body.replaceChildren();
-   if(demoMode){
-     status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.';
-     const chooser=node('div'), select=field(chooser,'Chọn trường',{north:'Trường THPT Bình Minh'}), code=field(chooser,'Mã truy cập trường','password');
-     const result=node('div'); chooser.append(button('Mở khóa tài liệu',async()=>{
-       result.replaceChildren(); const id=select.value;
-       try { const r=await fetch(`school-files/${encodeURIComponent(id)}/manifest.json`,{cache:'no-store'}); if(!r.ok) throw Error('manifest'); const m=await r.json();
-         if(code.value.trim()!==m.demoAccessCode){result.append(node('p','Mã không đúng. Hãy liên hệ quản trị trường để nhận mã.'));return;}
-         sessionStorage.setItem(`school-demo-unlocked:${id}`,'1'); result.append(node('h3',m.schoolName),node('p','Đã mở khóa tài liệu demo.'));
-         for(const d of m.documents||[]){const row=node('article');row.append(node('strong',d.name),button('Xem tài liệu',async()=>{const a=await fetch(d.path);const text=await a.text();const pre=node('pre',text);pre.className='school-demo-document';row.append(pre);}));result.append(row);}
-       } catch(e){result.append(node('p','Không tải được danh mục tài liệu demo.'));}
-     })); body.append(chooser,result); return;
-   }
+   if(demoMode){ status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.'; return; }
+   if(!user||user.isAnonymous||!user.emailVerified){status.textContent='Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.'; return;}
+   let adminRecord=null;
+   try { const q=await db.collection('admin').where('email','==',user.email).limit(1).get(); if(!q.empty) adminRecord={ref:q.docs[0].ref,...q.docs[0].data()}; } catch(e){status.textContent='Không thể kiểm tra quyền quản trị trường.';return;}
+   const admin=adminRecord?.active===true&&adminRecord?.role==='schoolAdmin';
+   const schoolId=typeof adminRecord?.schoolId==='string'&&adminRecord.schoolId.trim()?adminRecord.schoolId.trim():publicDemoSchool;
+   const state=demoState(), currentCode=state[schoolId]||adminRecord?.demoAccessCode;
+   if(!admin){status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.';return;}
+   status.textContent='Khu vực quản trị trường · bản demo công khai.';
+   const adminForm=document.createElement('form'), input=field(adminForm,'Mã truy cập mới'); input.value=currentCode||'BINHMINH2026'; input.minLength=6;
+   adminForm.append(button('Lưu mã demo',async()=>{const code=input.value.trim();if(code.length<6)return;const next=demoState();next[schoolId]=code;saveDemoState(next);try{await adminRecord.ref.set({demoAccessCode:code},{merge:true});status.textContent='Đã lưu mã demo.';}catch{status.textContent='Đã lưu mã trên thiết bị này; Firestore không cho phép ghi.';}}));
+   body.append(node('h3',adminRecord.schoolName||schoolId),node('p','Tài liệu demo công khai được quản lý qua Firestore/localStorage; trình duyệt không thể ghi GitHub.'),adminForm); return;
    if(!user||user.isAnonymous||!user.emailVerified){status.textContent='Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.'; return;}
    const current=()=>epoch===token && auth.currentUser?.uid===user.uid && auth.currentUser.emailVerified && !auth.currentUser.isAnonymous;
    const check=()=>{if(!current()) throw Error('session');};
