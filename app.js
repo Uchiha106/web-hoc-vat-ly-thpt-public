@@ -249,6 +249,15 @@ function setAuthMode(mode) {
  const registering = mode === 'register';
  accountField('authTitle').textContent = registering ? 'Tạo tài khoản' : 'Đăng nhập';
  accountField('authModeButton').textContent = registering ? 'Đã có tài khoản' : 'Tạo tài khoản';
+ const role = accountField('authRole');
+ if (registering) role.value = 'student';
+ role.disabled = registering;
+ role.hidden = registering;
+ const roleWrap = accountField('authRoleWrap');
+ roleWrap.hidden = registering;
+ roleWrap.style.display = registering ? 'none' : '';
+ accountField('authStudentNote').hidden = !registering;
+ accountField('authPassword').autocomplete = registering ? 'new-password' : 'current-password';
  for (const id of ['confirmPasswordWrap','registrationFields']) {
    const wrap = accountField(id);
    wrap.hidden = !registering;
@@ -279,7 +288,6 @@ async function saveUserProfile(user, profile = {}) {
      Object.assign(data, {givenName, middleFamilyName, displayName: [middleFamilyName, givenName].filter(Boolean).join(' ')});
    }
    if (!snap.exists) Object.assign(data,{role:'student',createdAt:stamp,isActive:true});
-   if (profile.role) data.requestedRole=profile.role;
    Object.assign(data,{isAnonymous:!!user.isAnonymous,authProvider:user.isAnonymous?'anonymous':'password'});
    tx.set(ref,data,{merge:true});
  });
@@ -362,7 +370,7 @@ if (auth) {
    event.preventDefault();
    const registering = authMode === 'register';
    const email = accountField('authEmail').value.trim(), password = accountField('authPassword').value;
-   const role = accountField('authRole').value, names = registering ? readNameFields('auth') : {};
+   const role = registering ? 'student' : accountField('authRole').value, names = registering ? readNameFields('auth') : {};
    if (registering && password !== accountField('authPasswordConfirm').value) { authMessage('Mật khẩu xác nhận không khớp.'); return; }
    if (registering && !names.givenName) { authMessage('Vui lòng nhập tên hợp lệ.'); return; }
    try {
@@ -383,7 +391,7 @@ if (auth) {
        result = await auth.createUserWithEmailAndPassword(email, password);
      }
      if (auth.currentUser?.uid !== result.user.uid) return;
-     await saveUserProfile(result.user, registering ? {...names, role} : {});
+     await saveUserProfile(result.user, names);
      if (auth.currentUser?.uid !== result.user.uid) return;
      if (registering) {
        // Linking an anonymous user can retain the UID without an auth-state event.
@@ -396,7 +404,7 @@ if (auth) {
      }
      if (registering && !result.user.emailVerified) {
        await result.user.sendEmailVerification();
-       authMessage(role === 'teacher' ? 'Đã gửi email xác minh. Tài khoản dùng vai trò học sinh cho đến khi quản trị viên duyệt giáo viên.' : 'Đăng ký thành công. Hãy mở email để xác nhận tài khoản.');
+       authMessage('Đã gửi email xác minh. Hãy mở email để xác nhận tài khoản.');
      } else {
        authMessage(registering ? 'Đăng ký thành công.' : 'Đăng nhập thành công.');
      }

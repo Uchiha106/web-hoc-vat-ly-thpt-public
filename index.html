@@ -15,6 +15,7 @@
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-functions-compat.js"></script>
   <script src="firebase-config.js"></script>
 </head>
 <body>
@@ -26,6 +27,7 @@
         <a class="nav-item active" href="#top"><span>⌂</span> Tổng quan</a>
         <a class="nav-item" href="#courses"><span>▦</span> Khóa học</a>
         <a class="nav-item" href="#practice"><span>◈</span> Luyện tập</a>
+        <a class="nav-item" href="#schoolTools">Trường của tôi</a>
         <a class="nav-item" href="#teacherTools">Soạn đề giáo viên</a>
         <a class="nav-item" href="#classroomTools">Lớp học của tôi</a>
         <a class="nav-item" href="#mockListPanel" onclick="event.preventDefault();startMockTest()"><span>◷</span> Thi thử</a>
@@ -103,14 +105,20 @@
       <section class="section panel-section" id="mockListPanel"><div class="panel-head"><div><p class="eyebrow">ĐỀ THI CÁ NHÂN</p><h2>Thi thử</h2></div><button class="close-panel" onclick="closePanel('mockListPanel')">Đóng</button></div><button class="secondary-btn" onclick="openPanel('builderPanel')">Tạo đề mới</button><p class="panel-note" id="mockListStatus" role="status"></p><div id="mockExamList"></div></section>
       <section class="section" id="teacherTools" aria-label="Soạn đề dành cho giáo viên"></section>
       <section class="section" id="classroomTools" aria-label="Lớp học của tôi"></section>
+      <section class="section" id="schoolTools" aria-labelledby="schoolTitle">
+        <h2 id="schoolTitle">Trường của tôi</h2>
+        <p id="schoolStatus" role="status">Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.</p>
+        <div id="schoolBody"></div>
+      </section>
       <footer>© 2024 vật lý.</footer>
     </main>
   </div>
-  <div id="authModal" class="modal" hidden><div class="modal-card"><button class="close-panel" onclick="closeAuth()">Đóng</button><p class="eyebrow">TÀI KHOẢN</p><h2 id="authTitle">Đăng nhập</h2><p id="authGuestNote" class="panel-note">Bạn có thể vào học với tư cách khách. Đăng ký để lưu tiến độ và hồ sơ.</p><form id="authForm"><label>Email<input id="authEmail" type="email" required autocomplete="email"></label><div id="registrationFields" hidden><label>Tên<input id="authGivenName" type="text" minlength="1" maxlength="40" autocomplete="given-name"></label><label>Họ và tên đệm<input id="authMiddleFamilyName" type="text" maxlength="60" autocomplete="family-name"></label></div><label>Mật khẩu<input id="authPassword" type="password" required minlength="6" autocomplete="current-password"></label><label id="confirmPasswordWrap" hidden>Xác nhận mật khẩu<input id="authPasswordConfirm" type="password" minlength="6" autocomplete="new-password"></label><p class="panel-note">Quyền giáo viên cần quản trị viên duyệt. Trong khi chờ, đăng nhập với vai trò học sinh.</p><label>Vai trò<select id="authRole"><option value="student">Học sinh</option><option value="teacher">Giáo viên</option></select></label><div class="modal-actions"><button class="secondary-btn" type="button" onclick="toggleAuthMode()" id="authModeButton">Tạo tài khoản</button><button class="primary-btn" type="submit">Tiếp tục →</button></div></form><button class="text-btn" onclick="resetPassword()">Quên mật khẩu?</button><p id="authMessage" class="panel-note"></p></div></div>
+  <div id="authModal" class="modal" hidden><div class="modal-card"><button class="close-panel" onclick="closeAuth()">Đóng</button><p class="eyebrow">TÀI KHOẢN</p><h2 id="authTitle">Đăng nhập</h2><p id="authGuestNote" class="panel-note">Bạn có thể vào học với tư cách khách. Đăng ký để lưu tiến độ và hồ sơ.</p><form id="authForm"><label>Email<input id="authEmail" type="email" required autocomplete="email"></label><div id="registrationFields" hidden><label>Tên<input id="authGivenName" type="text" minlength="1" maxlength="40" autocomplete="given-name"></label><label>Họ và tên đệm<input id="authMiddleFamilyName" type="text" maxlength="60" autocomplete="family-name"></label></div><label>Mật khẩu<input id="authPassword" type="password" required minlength="6" autocomplete="current-password"></label><label id="confirmPasswordWrap" hidden>Xác nhận mật khẩu<input id="authPasswordConfirm" type="password" minlength="6" autocomplete="new-password"></label><p class="panel-note" id="authStudentNote" hidden>Tài khoản mới mặc định là học sinh.</p><label id="authRoleWrap">Vai trò đăng nhập<select id="authRole"><option value="student">Học sinh</option><option value="teacher">Giáo viên</option></select></label><div class="modal-actions"><button class="secondary-btn" type="button" onclick="toggleAuthMode()" id="authModeButton">Tạo tài khoản</button><button class="primary-btn" type="submit">Tiếp tục →</button></div></form><button class="text-btn" onclick="resetPassword()">Quên mật khẩu?</button><p id="authMessage" class="panel-note"></p></div></div>
   <div id="profileModal" class="modal" hidden><div class="modal-card"><button class="close-panel" onclick="closeProfile()">Đóng</button><p class="eyebrow">HỒ SƠ NGƯỜI DÙNG</p><h2>Thông tin tài khoản</h2><p class="panel-note">Email: <strong id="profileEmail"></strong></p><form onsubmit="event.preventDefault();saveAccount()"><label>Tên<input id="profileGivenName" type="text" maxlength="40" autocomplete="given-name" required></label><label>Họ và tên đệm<input id="profileMiddleFamilyName" type="text" maxlength="60" autocomplete="family-name"></label><label>Tên trường<input id="profileSchool" type="text"></label><label>Ngày sinh<input id="profileBirthDate" type="date"></label><label>Số điện thoại<input id="profilePhone" type="tel"></label><div class="modal-actions"><button class="primary-btn" type="submit">Lưu thông tin</button></div></form></div></div>
   <div class="toast" role="status"></div>
   <script src="mock-exams.js"></script>
   <script src="app.js"></script>
+  <script src="school-ui.js"></script>
   <script src="content-reader.js?v=lesson-clean-0700a7e"></script>
 <script src="study.js"></script>
 <script src="teacher-exams.js"></script>

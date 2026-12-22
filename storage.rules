@@ -1,0 +1,7 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // All browser Storage access is denied; callable functions use Admin SDK.
+    match /{allPaths=**} { allow read, write: if false; }
+  }
+}
