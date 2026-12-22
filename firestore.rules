@@ -1,0 +1,187 @@
+rules_version = '2';
+service cloud.firestore {
+ match /databases/{database}/documents {
+  function self(uid) { return request.auth != null && request.auth.uid == uid; }
+  function verified() { return request.auth != null && request.auth.token.email_verified == true; }
+  // School provisioning maintains the private index atomically with membership.
+  function legacyClassUser() {
+   return verified() && !exists(/databases/$(database)/documents/schoolUsers/$(request.auth.uid));
+  }
+  match /schoolUsers/{uid} { allow get: if self(uid); }
+  match /schools/{sid} {
+   allow get: if request.auth != null && exists(/databases/$(database)/documents/schools/$(sid)/members/$(request.auth.uid));
+   match /members/{uid} { allow get: if self(uid); }
+   // No recursive grant: file metadata, ACLs and school writes are server-only.
+  }
+  function roleIs(role) {
+   return legacyClassUser() && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == role;
+  }
+  function roomPath(cid) { return /databases/$(database)/documents/classrooms/$(cid); }
+  function invitePath(code) { return /databases/$(database)/documents/classInvites/$(code); }
+  function owner(cid) {
+   // Check existence explicitly so a missing room simply fails the owner branch.
+   return roleIs('teacher') && exists(roomPath(cid)) && get(roomPath(cid)).data.ownerUid == request.auth.uid;
+  }
+  function membershipMatches(m, cid) {
+   return m.classId == cid && m.uid == request.auth.uid;
+  }
+  function joined(cid, approvedOnly) {
+   let memberId = cid + '_' + request.auth.uid;
+   let memberPath = /databases/$(database)/documents/classMemberships/$(memberId);
+   let m = get(memberPath).data;
+   // The concatenated ID alone is ambiguous when either component contains '_'.
+   return legacyClassUser() && membershipMatches(m, cid) && (!approvedOnly || m.status == 'approved');
+  }
+  function exactFields(data, fields) { return data.keys().hasAll(fields) && data.keys().hasOnly(fields); }
+  function codeValid(code) { return code is string && code.matches('^[0-9a-fA-F]{32}$'); }
+  function documentId(id) { return id is string && id.matches('^[^/]+$') && id != '.' && id != '..'; }
+  function text(value) { return value is string && value.size() > 0; }
+  function validQuestion(q) {
+   return q is map && q.keys().hasOnly(['question','options'])
+     && q.question is string && q.options is list && q.options.size() == 4
+     && q.options[0] is string && q.options[1] is string
+     && q.options[2] is string && q.options[3] is string;
+  }
+  // Rules cannot iterate over lists. Bound publication and validate every slot.
+  function validQuestions(q) {
+   let n = q.size();
+   return n > 0 && n <= 10 && validQuestion(q[0])
+     && (n <= 1 || validQuestion(q[1]))
+     && (n <= 2 || validQuestion(q[2]))
+     && (n <= 3 || validQuestion(q[3]))
+     && (n <= 4 || validQuestion(q[4]))
+     && (n <= 5 || validQuestion(q[5]))
+     && (n <= 6 || validQuestion(q[6]))
+     && (n <= 7 || validQuestion(q[7]))
+     && (n <= 8 || validQuestion(q[8]))
+     && (n <= 9 || validQuestion(q[9]));
+  }
+  function validExam(data) {
+   return exactFields(data, ['title','questions','publishedAt'])
+     && text(data.title) && data.publishedAt is timestamp
+     && data.questions is list && validQuestions(data.questions);
+  }
+  match /users/{uid} {
+   allow read: if self(uid);
+   allow create: if self(uid) && request.resource.data.role == 'student';
+   allow update: if self(uid) && request.resource.data.role == resource.data.role;
+   match /{kind}/{id} {
+    allow read, write: if kind in ['teacherQuestions','teacherExams'] && self(uid) && verified()
+      && get(/databases/$(database)/documents/users/$(uid)).data.role == 'teacher';
+   }
+   match /mockExams/{examId} { allow read, write: if self(uid); }
+   match /progress/{lessonKey} {
+    allow read: if self(uid) && verified();
+    allow create, update: if self(uid) && verified()
+      && request.resource.data.keys().hasOnly(['grade','lesson','studied','correct','total','at'])
+      && request.resource.data.grade in [10,11,12]
+      && request.resource.data.lesson is int && request.resource.data.lesson > 0;
+   }
+   match /results/{attemptId} {
+    allow read: if self(uid) && verified();
+    allow create: if self(uid) && verified()
+      && request.resource.data.total is int && request.resource.data.total > 0
+      && request.resource.data.correct is int && request.resource.data.correct >= 0
+      && request.resource.data.correct <= request.resource.data.total;
+    // Retry of an acknowledged write must not change the original result.
+    allow update: if self(uid) && verified() && request.resource.data == resource.data;
+   }
+   match /classCodes/{cid} {
+    function validRecovery(d) {
+     let room = getAfter(roomPath(cid)).data;
+     let invite = getAfter(invitePath(d.code)).data;
+     return room.ownerUid == uid && invite.classId == cid && invite.name == room.name;
+    }
+    allow get, list: if self(uid) && roleIs('teacher');
+    allow create, update: if self(uid) && roleIs('teacher')
+      && exactFields(request.resource.data, ['code']) && codeValid(request.resource.data.code)
+      && validRecovery(request.resource.data);
+   }
+  }
+
+  match /classrooms/{cid} {
+   allow create: if roleIs('teacher')
+     && exactFields(request.resource.data, ['ownerUid','name'])
+     && request.resource.data.ownerUid == request.auth.uid && text(request.resource.data.name);
+   allow get: if (roleIs('teacher') && resource.data.ownerUid == request.auth.uid)
+     || (verified() && joined(cid, false));
+   allow list: if roleIs('teacher') && resource.data.ownerUid == request.auth.uid;
+   match /exams/{examId} {
+    allow read: if owner(cid) || (verified() && joined(cid, true));
+    allow create, update: if owner(cid) && validExam(request.resource.data);
+    allow delete: if owner(cid);
+   }
+  }
+
+  match /classInvites/{code} {
+   function inviteMatchesRoom(d) {
+    let room = getAfter(roomPath(d.classId)).data;
+    return room.ownerUid == request.auth.uid && room.name == d.name;
+   }
+   allow get: if legacyClassUser() && codeValid(code);
+   allow create: if roleIs('teacher') && codeValid(code)
+     && exactFields(request.resource.data, ['classId','name'])
+     && documentId(request.resource.data.classId) && text(request.resource.data.name)
+     && inviteMatchesRoom(request.resource.data);
+  }
+
+  match /classMemberships/{membershipId} {
+   function validMembership(d) {
+    return exactFields(d, ['classId','uid','className','displayName','status','inviteCode'])
+      && documentId(d.classId) && d.uid == request.auth.uid
+      && membershipId == d.classId + '_' + d.uid && text(d.displayName)
+      && text(d.className) && d.status == 'pending' && codeValid(d.inviteCode);
+   }
+   function inviteMatches(d) {
+    let invite = get(invitePath(d.inviteCode)).data;
+    return invite.classId == d.classId && invite.name == d.className;
+   }
+   allow create: if roleIs('student') && validMembership(request.resource.data)
+     && inviteMatches(request.resource.data);
+   allow get, list: if legacyClassUser() && (resource.data.uid == request.auth.uid || owner(resource.data.classId));
+   allow update: if owner(resource.data.classId)
+     && resource.data.status == 'pending' && request.resource.data.status in ['approved','rejected']
+     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
+   allow delete: if owner(resource.data.classId) && resource.data.status == 'approved';
+  }
+
+  // School provisioning state is server-only except for a user's own index lookup.
+  // Server-only provisioning records.
+  match /schoolSecrets/{schoolId} { allow read, write: if false; }
+  match /schoolInvites/{inviteId} { allow read, write: if false; }
+  match /schoolAttempts/{uid} { allow read, write: if false; }
+  // School access-code demo flow. Authentication is required, but email verification is not.
+  match /admin/{adminId} {
+   allow get, list: if request.auth != null && resource.data.email == request.auth.token.email;
+   allow update: if request.auth != null && resource.data.email == request.auth.token.email
+     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['demoAccessCode']);
+  }
+  match /schoolAccess/{schoolId} {
+   allow read: if request.auth != null;
+   allow create, update: if request.auth != null && request.resource.data.code is string
+     && request.resource.data.code.matches('^[0-9]{6}$') && request.resource.data.expiresAt is timestamp;
+   match /visitors/{visitorId} {
+    allow read: if request.auth != null;
+    allow create, update: if request.auth != null
+      && request.resource.data.email is string
+      && request.resource.data.permission in ['view','upload','view_upload'];
+   }
+  }
+
+  match /appData/comunication/{classId}/{messageId} {
+   function chatMember() { return verified() && (owner(classId) || joined(classId, true)); }
+   allow read: if chatMember();
+   allow create: if chatMember()
+     && exactFields(request.resource.data, ['senderUid','senderName','text','createdAt'])
+     && request.resource.data.senderUid == request.auth.uid
+     && get(/databases/$(database)/documents/users/$(request.auth.uid)).data.displayName == request.resource.data.senderName
+     && request.resource.data.senderName is string
+     && request.resource.data.text is string
+     // RE2's ASCII whitespace class does not cover Unicode separators or BOM.
+     && !request.resource.data.text.matches('[\\s\\p{Z}\\x0b\\x{85}\\x{feff}]*')
+     && request.resource.data.text.size() <= 2000
+     && request.resource.data.createdAt == request.time;
+   allow update, delete: if false;
+  }
+ }
+}

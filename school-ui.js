@@ -24,7 +24,7 @@
  async function render(user){
    const token=++epoch; body.replaceChildren();
    if(demoMode){ status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.'; return; }
-   if(!user||user.isAnonymous||!user.emailVerified){status.textContent='Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.'; return;}
+   if(!user||user.isAnonymous){status.textContent='Đăng nhập để kiểm tra quyền trường (không yêu cầu xác minh email).'; return;}
    let adminRecord=null;
    try { const q=await db.collection('admin').where('email','==',user.email).limit(1).get(); if(!q.empty) adminRecord={ref:q.docs[0].ref,...q.docs[0].data()}; } catch(e){status.textContent='Không thể kiểm tra quyền quản trị trường.';return;}
    const admin=adminRecord?.active===true&&adminRecord?.role==='schoolAdmin';
@@ -46,7 +46,7 @@
    const adminForm=document.createElement('form'), input=field(adminForm,'Mã truy cập mới'); input.value=currentCode||'BINHMINH2026'; input.minLength=6;
    adminForm.append(button('Lưu mã demo',async()=>{const code=input.value.trim();if(code.length<6)return;const next=demoState();next[schoolId]=code;saveDemoState(next);try{await adminRecord.ref.set({demoAccessCode:code},{merge:true});status.textContent='Đã lưu mã demo.';}catch{status.textContent='Đã lưu mã trên thiết bị này; Firestore không cho phép ghi.';}}));
    body.append(node('h3',adminRecord.schoolName||schoolId),node('p','Tài liệu demo công khai được quản lý qua Firestore/localStorage; trình duyệt không thể ghi GitHub.'),adminForm); return;
-   if(!user||user.isAnonymous||!user.emailVerified){status.textContent='Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.'; return;}
+   if(!user||user.isAnonymous){status.textContent='Đăng nhập để kiểm tra quyền trường (không yêu cầu xác minh email).'; return;}
    const current=()=>epoch===token && auth.currentUser?.uid===user.uid && auth.currentUser.emailVerified && !auth.currentUser.isAnonymous;
    const check=()=>{if(!current()) throw Error('session');};
    const refresh=()=>{if(current()) render(user);};
