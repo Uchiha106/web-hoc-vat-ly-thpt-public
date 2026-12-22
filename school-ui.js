@@ -1,5 +1,6 @@
 (() => {
  const body=document.getElementById('schoolBody'), status=document.getElementById('schoolStatus');
+ const demoMode=true;
  const roles={student:'Học sinh',teacher:'Giáo viên',schoolAdmin:'Quản trị trường'};
  const audiences={school:'Toàn trường',teachers:'Giáo viên',admins:'Quản trị trường',class:'Một lớp',selected:'Người được chọn'};
  const limit=1024*1024; let epoch=0;
@@ -18,6 +19,18 @@
  }
  async function render(user){
    const token=++epoch; body.replaceChildren();
+   if(demoMode){
+     status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.';
+     const chooser=node('div'), select=field(chooser,'Chọn trường',{north:'Trường THPT Bình Minh'}), code=field(chooser,'Mã truy cập trường','password');
+     const result=node('div'); chooser.append(button('Mở khóa tài liệu',async()=>{
+       result.replaceChildren(); const id=select.value;
+       try { const r=await fetch(`school-files/${encodeURIComponent(id)}/manifest.json`,{cache:'no-store'}); if(!r.ok) throw Error('manifest'); const m=await r.json();
+         if(code.value.trim()!==m.demoAccessCode){result.append(node('p','Mã không đúng. Hãy liên hệ quản trị trường để nhận mã.'));return;}
+         sessionStorage.setItem(`school-demo-unlocked:${id}`,'1'); result.append(node('h3',m.schoolName),node('p','Đã mở khóa tài liệu demo.'));
+         for(const d of m.documents||[]){const row=node('article');row.append(node('strong',d.name),button('Xem tài liệu',async()=>{const a=await fetch(d.path);const text=await a.text();const pre=node('pre',text);pre.className='school-demo-document';row.append(pre);}));result.append(row);}
+       } catch(e){result.append(node('p','Không tải được danh mục tài liệu demo.'));}
+     })); body.append(chooser,result); return;
+   }
    if(!user||user.isAnonymous||!user.emailVerified){status.textContent='Đăng nhập bằng tài khoản đã xác minh email để sử dụng khu vực trường.'; return;}
    const current=()=>epoch===token && auth.currentUser?.uid===user.uid && auth.currentUser.emailVerified && !auth.currentUser.isAnonymous;
    const check=()=>{if(!current()) throw Error('session');};

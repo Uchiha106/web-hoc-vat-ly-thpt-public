@@ -1,0 +1,9 @@
+{
+  "schoolId": "north",
+  "schoolName": "Trường THPT Bình Minh",
+  "demoAccessCode": "BINHMINH2026",
+  "documents": [
+    {"id":"lich-hoc-hk1","name":"Lịch học học kỳ I.pdf","path":"school-files/north/lich-hoc-hk1.txt","type":"text/plain","size":256},
+    {"id":"noi-quy","name":"Nội quy học sinh.txt","path":"school-files/north/noi-quy.txt","type":"text/plain","size":180}
+  ]
+}
