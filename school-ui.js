@@ -30,7 +30,18 @@
    const admin=adminRecord?.active===true&&adminRecord?.role==='schoolAdmin';
    const schoolId=typeof adminRecord?.schoolId==='string'&&adminRecord.schoolId.trim()?adminRecord.schoolId.trim():publicDemoSchool;
    const state=demoState(), currentCode=state[schoolId]||adminRecord?.demoAccessCode;
-   if(!admin){status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.';return;}
+   if(!admin){
+     status.textContent='Bản demo: nhập mã do quản trị trường cấp để xem tài liệu.';
+     const formBox=document.createElement('form'), code=field(formBox,'Mã truy cập trường','password');
+     const result=node('div'); formBox.append(button('Mở khóa tài liệu',async()=>{
+       result.replaceChildren();
+       try{const r=await fetch(`school-files/${encodeURIComponent(publicDemoSchool)}/manifest.json`,{cache:'no-store'});const m=await r.json();
+         if(code.value.trim()!==(state[publicDemoSchool]||m.demoAccessCode)){result.append(node('p','Mã không đúng.'));return;}
+         result.append(node('h3',m.schoolName),node('p','Đã mở khóa tài liệu.'));
+         for(const d of m.documents||[]){const row=node('article');row.append(node('strong',d.name),button('Xem tài liệu',async()=>{const a=await fetch(d.path);row.append(node('pre',await a.text()));}));result.append(row);}
+       }catch{result.append(node('p','Không tải được tài liệu demo.'));}
+     })); body.append(formBox,result); return;
+   }
    status.textContent='Khu vực quản trị trường · bản demo công khai.';
    const adminForm=document.createElement('form'), input=field(adminForm,'Mã truy cập mới'); input.value=currentCode||'BINHMINH2026'; input.minLength=6;
    adminForm.append(button('Lưu mã demo',async()=>{const code=input.value.trim();if(code.length<6)return;const next=demoState();next[schoolId]=code;saveDemoState(next);try{await adminRecord.ref.set({demoAccessCode:code},{merge:true});status.textContent='Đã lưu mã demo.';}catch{status.textContent='Đã lưu mã trên thiết bị này; Firestore không cho phép ghi.';}}));
