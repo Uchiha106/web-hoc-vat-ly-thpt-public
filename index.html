@@ -34,13 +34,66 @@
         <div class="progress-icon">✦</div>
         <div><strong>Tiếp tục tiến bộ</strong><p>7 ngày học liên tiếp</p></div>
       </div>
-      <div class="sidebar-bottom"><a class="nav-item" href="#"><span>⚙</span> Cài đặt</a><a class="nav-item" href="#"><span>?</span> Trợ giúp</a></div>
+      <div class="sidebar-bottom"><button class="nav-item settings-shortcut" id="openSettings" type="button"><span>⚙</span> Cài đặt</button><a class="nav-item" href="#"><span>?</span> Trợ giúp</a></div>
     </aside>
 
     <main class="main" id="top">
-      <header class="topbar"><div class="mobile-brand">∿ vật lý<span class="brand-dot">.</span></div><div class="search"><span>⌕</span><input aria-label="Tìm kiếm" placeholder="Tìm bài học, công thức, chủ đề..." /></div><div class="top-actions"><button class="icon-btn" aria-label="Thông báo">♧<i></i></button><div id="authStatus" class="auth-status">Chưa đăng nhập</div><button id="authButton" class="secondary-btn" onclick="openAuth()">Đăng nhập</button><div id="accountAvatar" class="avatar" aria-hidden="true">K</div><button id="userName" class="user-name user-menu-button" type="button" onclick="openAccount()"><span id="accountLabel">Khách</span> <span aria-hidden="true">⌄</span></button></div></header>
+      <header class="topbar"><div class="mobile-brand">∿ vật lý<span class="brand-dot">.</span></div><div class="search"><span>⌕</span><input aria-label="Tìm kiếm" placeholder="Tìm bài học, công thức, chủ đề..." /></div><div class="top-actions"><button class="icon-btn" aria-label="Thông báo">♧<i></i></button><div id="authStatus" class="auth-status">Chưa đăng nhập</div><button id="authButton" class="secondary-btn" onclick="openAuth()">Đăng nhập</button><div id="accountAvatar" class="avatar" aria-hidden="true">K</div><details class="account-settings" id="accountSettings">
+          <summary id="userName" class="user-name"><span id="accountLabel">Khách</span><span class="account-chevron" aria-hidden="true">⌄</span></summary>
+          <div class="account-settings-panel">
+            <label for="themeChoice">Giao diện</label>
+            <select id="themeChoice" aria-describedby="themeDescription">
+              <option value="light">Chế độ sáng</option>
+              <option value="dark">Chế độ tối</option>
+            </select>
+            <p id="themeDescription"><span class="light-description">Tán sắc ánh sáng – màu sắc cầu vồng, nền sáng</span><span class="dark-description">Từ trường – đường sức từ phát sáng, nền tối</span></p>
+            <button id="editProfile" class="secondary-btn" type="button">Tài khoản</button>
+          </div>
+        </details></div></header>
 
-      <section class="hero"><div class="hero-copy"><p class="eyebrow">THỨ HAI, 24 THÁNG 6, 2024</p><h1>Chào An, sẵn sàng<br /><em>chinh phục Vật Lý?</em></h1><p class="hero-sub">Mỗi ngày một bài học nhỏ. Tiến bộ lớn qua từng chương.</p><button class="primary-btn" onclick="scrollToId('courses')">Tiếp tục học <span>→</span></button></div><div class="hero-art"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="atom"><span></span><b>+</b></div><div class="formula">F = ma</div><div class="formula formula-two">E = mc²</div></div></section>
+      <section class="hero">
+        <div class="hero-copy">
+          <time class="eyebrow" id="heroDate"></time>
+          <h1>Chào <span id="heroName">bạn</span>, sẵn sàng<br /><em>chinh phục Vật Lý?</em></h1>
+          <button class="primary-btn" onclick="scrollToId('courses')">Tiếp tục học <span>→</span></button>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg class="physics-scene spectrum-scene" viewBox="0 0 420 240" focusable="false">
+            <defs>
+              <linearGradient id="prism-glass" x2="0.8" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#fff" stop-opacity=".95"/><stop offset="1" stop-color="#9ebdfa" stop-opacity=".45"/></linearGradient>
+            </defs>
+            <path class="incident-beam" d="M-10 163L142 119L176 115"/>
+            <g class="spectrum-rays">
+              <path d="M177 104L409 23" stroke="#e32e65"/>
+              <path d="M177 108L417 55" stroke="#ec682c"/>
+              <path d="M177 112L422 87" stroke="#dca313"/>
+              <path d="M177 116L422 119" stroke="#25a569"/>
+              <path d="M177 120L419 151" stroke="#168dce"/>
+              <path d="M177 124L412 183" stroke="#5551dc"/>
+              <path d="M177 128L400 215" stroke="#a44ecb"/>
+            </g>
+            <path class="prism" d="M149 47L214 167H84Z" fill="url(#prism-glass)"/>
+            <path class="prism-edge" d="M149 47L174 151L214 167M84 167L174 151"/>
+            <path class="scene-spark" d="M72 67v18m-9 -9h18M263 177v12m-6 -6h12M314 39v10m-5 -5h10"/>
+          </svg>
+          <svg class="physics-scene field-scene" viewBox="0 0 420 240" focusable="false">
+            <defs>
+              <g id="field-paths">
+                <path d="M254 115C414 -22 6 -22 166 115"/>
+                <path d="M256 116C406 10 14 10 164 116"/>
+                <path d="M257 117C390 46 30 46 163 117"/>
+                <path d="M258 118C368 78 52 78 162 118"/>
+              </g>
+            </defs>
+            <g class="field-lines"><use href="#field-paths"/><use href="#field-paths" transform="translate(0 240) scale(1 -1)"/></g>
+            <g class="field-flow"><use href="#field-paths"/><use href="#field-paths" transform="translate(0 240) scale(1 -1)"/></g>
+            <path d="M142 106h68v28h-68a8 8 0 0 1-8-8v-12a8 8 0 0 1 8-8" fill="#347aca"/>
+            <path d="M210 106h68a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8h-68z" fill="#bc466d"/>
+            <text x="173" y="120">S</text><text x="247" y="120">N</text>
+            <path class="scene-spark" d="M79 49v12m-6 -6h12M347 166v14m-7 -7h14M334 39v8m-4 -4h8"/>
+          </svg>
+        </div>
+      </section>
 
       <section class="stats"><div><span class="stat-icon green">◒</span><div><strong>7</strong><small>Ngày học liên tiếp</small></div></div><div><span class="stat-icon orange">↗</span><div><strong>68%</strong><small>Tiến độ tổng</small></div></div><div><span class="stat-icon purple">✦</span><div><strong>12</strong><small>Bài đã hoàn thành</small></div></div><div><span class="stat-icon blue">♨</span><div><strong>1,240</strong><small>Điểm tích lũy</small></div></div></section>
 
@@ -48,8 +101,8 @@
 
       <section class="section" id="practice"><div class="section-heading"><div><p class="eyebrow">KHÁM PHÁ KIẾN THỨC</p><h2>Các lớp học</h2></div><div class="filter"><button class="filter-active">Tất cả lớp</button><button>Lớp 10</button><button>Lớp 11</button><button>Lớp 12</button></div></div><div class="class-grid"><article class="class-card coral"><div class="class-number">10</div><div><span class="class-chip">LỚP 10</span><h3>Nền tảng Vật Lý</h3><p>7 chương · 34 bài học</p></div><span class="card-arrow">↗</span></article><article class="class-card violet"><div class="class-number">11</div><div><span class="class-chip">LỚP 11</span><h3>Điện &amp; Từ học</h3><p>4 chương · 26 bài học</p></div><span class="card-arrow">↗</span></article><article class="class-card mint"><div class="class-number">12</div><div><span class="class-chip">LỚP 12</span><h3>Vật Lý hiện đại</h3><p>4 chương · 25 bài học</p></div><span class="card-arrow">↗</span></article></div></section>
 
-      <section class="section lower-grid" id="mock-test"><div class="mock-panel"><div class="section-heading"><div><p class="eyebrow">THỬ SỨC NGAY</p><h2>Đề thi thử</h2></div><a href="#mock-test">Tất cả đề <span>→</span></a></div><div class="test-list"><button onclick="showToast('Đã chọn đề thi 15 phút')"><span class="test-icon peach">15</span><span><strong>Kiểm tra nhanh: Động học</strong><small>15 câu · 15 phút</small></span><b>→</b></button><button onclick="showToast('Đã chọn đề thi 45 phút')"><span class="test-icon lavender">45</span><span><strong>Đề giữa kỳ I — Lớp 10</strong><small>30 câu · 45 phút</small></span><b>→</b></button></div></div><div class="tip-card"><span class="tip-spark">✦</span><p class="eyebrow">MẸO HỌC HÔM NAY</p><h3>Hãy thử giải thích lại công thức bằng lời của bạn.</h3><p>Việc diễn đạt kiến thức giúp bạn nhớ lâu hơn 2 lần.</p><button onclick="showToast('Đã lưu mẹo học vào nhật ký!')">Đã hiểu, cảm ơn! <span>→</span></button></div></section>
-      <section class="section library-section" id="library"><div class="section-heading"><div><p class="eyebrow">NỘI DUNG SÁCH GIÁO KHOA</p><h2>Cây kiến thức 10 · 11 · 12</h2></div><span class="source-note">Nguồn: PDF trong thư mục Docs</span></div><div class="library-grid" id="libraryGrid"></div></section>
+      <section class="section lower-grid" id="mock-test"><div class="mock-panel"><div class="section-heading"><div><p class="eyebrow">THỬ SỨC NGAY</p><h2>Đề thi thử</h2></div><a href="#mock-test">Tất cả đề <span>→</span></a></div><div class="test-list"><button onclick="showToast('Đã chọn đề thi 15 phút')"><span class="test-icon peach">15</span><span><strong>Kiểm tra nhanh: Động học</strong><small>15 câu · 15 phút</small></span><b>→</b></button><button onclick="showToast('Đã chọn đề thi 45 phút')"><span class="test-icon lavender">45</span><span><strong>Đề giữa kỳ I — Lớp 10</strong><small>30 câu · 45 phút</small></span><b>→</b></button></div></div><div class="tip-card"><span class="tip-spark">✦</span><p class="eyebrow">MẸO HỌC HÔM NAY</p><h3>Hãy thử giải thích lại công thức bằng lời của bạn.</h3><button onclick="showToast('Đã lưu mẹo học vào nhật ký!')">Đã hiểu, cảm ơn! <span>→</span></button></div></section>
+      <section class="section library-section" id="library"><div class="section-heading"><div><p class="eyebrow">NỘI DUNG SÁCH GIÁO KHOA</p><h2>Cây kiến thức 10 · 11 · 12</h2></div></div><div class="library-grid" id="libraryGrid"></div></section>
       <section class="section tools-section" id="tools"><div class="section-heading"><div><p class="eyebrow">CÔNG CỤ HỌC TẬP</p><h2>Học theo mục tiêu</h2></div></div><div class="tools-grid"><button onclick="openPanel('formulaPanel')"><b>∑</b><span><strong>Kho công thức</strong><small>Tra cứu công thức theo lớp</small></span>→</button><button onclick="openPanel('builderPanel')"><b>✎</b><span><strong>Tạo đề thi</strong><small>15 · 45 · 60 phút, chọn phạm vi kiến thức</small></span>→</button><button onclick="startMockTest()"><b>◷</b><span><strong>Thi thử</strong><small>Đề đã lưu và lịch sử làm bài</small></span>→</button></div></section>
       <section class="section panel-section" id="formulaPanel"><div class="panel-head"><div><p class="eyebrow">TRA CỨU NHANH</p><h2>Kho công thức</h2></div><button class="close-panel" onclick="closePanel('formulaPanel')">Đóng</button></div><p class="draft-label">Công thức trọng tâm chọn lọc theo bài · cần giáo viên rà soát.</p><div class="formula-controls"><label for="formulaGrade">Lọc theo lớp<select id="formulaGrade"><option value="all">Tất cả lớp</option><option value="10">Lớp 10</option><option value="11">Lớp 11</option><option value="12">Lớp 12</option></select></label></div><p class="panel-note" id="formulaStatus" role="status" aria-live="polite">Chọn kho công thức để tải dữ liệu.</p><button class="secondary-btn" id="formulaRetry" type="button" hidden>Thử lại</button><div class="formula-list" id="formulaList"></div></section>
       <section class="section panel-section" id="builderPanel"><div class="panel-head"><div><p class="eyebrow">TẠO ĐỀ CÁ NHÂN</p><h2>Thiết lập đề thi</h2></div><button class="close-panel" onclick="closePanel('builderPanel')">Đóng</button></div><div class="builder-grid"><label>Khối lớp<select id="builderGrade"><option value="10">10</option><option value="11">11</option><option value="12">12</option></select></label><label>Chương<select id="builderChapter"><option value="">Tất cả chương</option></select></label><label>Thời lượng<select id="builderDuration"><option value="15">15 phút</option><option value="45">45 phút</option><option value="60">60 phút</option></select></label><label>Số câu<input id="builderCount" type="number" min="1" max="60" value="15"></label><button class="primary-btn" onclick="buildTest()">Tạo đề <span>→</span></button></div><fieldset class="lesson-picker"><legend>Bài học (có thể chọn nhiều)</legend><div id="builderLessons"><span class="panel-note">Đang tải ngân hàng câu hỏi…</span></div></fieldset><p class="panel-note" id="builderStatus">Chọn phạm vi kiến thức để xem số câu.</p><form id="examNameForm" hidden><label>Tên đề thi <input id="examName" required maxlength="100" autocomplete="off"></label> <button class="primary-btn">Lưu đề</button></form></section>
@@ -57,7 +110,7 @@
       <section class="section panel-section" id="mockListPanel"><div class="panel-head"><div><p class="eyebrow">ĐỀ THI CÁ NHÂN</p><h2>Thi thử</h2></div><button class="close-panel" onclick="closePanel('mockListPanel')">Đóng</button></div><button class="secondary-btn" onclick="openPanel('builderPanel')">Tạo đề mới</button><p class="panel-note" id="mockListStatus" role="status"></p><div id="mockExamList"></div></section>
       <section class="section" id="teacherTools" aria-label="Soạn đề dành cho giáo viên"></section>
       <section class="section" id="classroomTools" aria-label="Lớp học của tôi"></section>
-      <footer>© 2024 vật lý. Học theo cách của bạn. · Nội dung cần được giáo viên kiểm duyệt trước khi công khai.</footer>
+      <footer>© 2024 vật lý. Nội dung cần được giáo viên kiểm duyệt trước khi công khai.</footer>
     </main>
   </div>
   <div id="authModal" class="modal" hidden><div class="modal-card"><button class="close-panel" onclick="closeAuth()">Đóng</button><p class="eyebrow">TÀI KHOẢN</p><h2 id="authTitle">Đăng nhập</h2><p id="authGuestNote" class="panel-note">Bạn có thể vào học với tư cách khách. Đăng ký để lưu tiến độ và hồ sơ.</p><form id="authForm"><label>Email<input id="authEmail" type="email" required autocomplete="email"></label><div id="registrationFields" hidden><label>Tên<input id="authGivenName" type="text" minlength="1" maxlength="40" autocomplete="given-name"></label><label>Họ và tên đệm<input id="authMiddleFamilyName" type="text" maxlength="60" autocomplete="family-name"></label></div><label>Mật khẩu<input id="authPassword" type="password" required minlength="6" autocomplete="current-password"></label><label id="confirmPasswordWrap" hidden>Xác nhận mật khẩu<input id="authPasswordConfirm" type="password" minlength="6" autocomplete="new-password"></label><p class="panel-note">Quyền giáo viên cần quản trị viên duyệt. Trong khi chờ, đăng nhập với vai trò học sinh.</p><label>Vai trò<select id="authRole"><option value="student">Học sinh</option><option value="teacher">Giáo viên</option></select></label><div class="modal-actions"><button class="secondary-btn" type="button" onclick="toggleAuthMode()" id="authModeButton">Tạo tài khoản</button><button class="primary-btn" type="submit">Tiếp tục →</button></div></form><button class="text-btn" onclick="resetPassword()">Quên mật khẩu?</button><p id="authMessage" class="panel-note"></p></div></div>

@@ -183,6 +183,62 @@ let headerRead = 0;
 let profileRequest = 0;
 const accountField = id => document.getElementById(id);
 
+function startDashboardDate(time) {
+ const formatter = new Intl.DateTimeFormat('vi-VN', {dateStyle:'full'});
+ function refresh() {
+   const now = new Date();
+   time.textContent = formatter.format(now);
+   time.dateTime = [now.getFullYear(), now.getMonth() + 1, now.getDate()]
+     .map(value => String(value).padStart(2, '0')).join('-');
+   const tomorrow = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);
+   setTimeout(refresh, tomorrow - now);
+ }
+ refresh();
+}
+
+function initTheme(choice) {
+ const key = 'physics-dashboard-theme';
+ const apply = mode => {
+   const theme = mode === 'dark' ? 'dark' : 'light';
+   if (document.documentElement) document.documentElement.dataset.theme = theme;
+   choice.value = theme;
+ };
+ let saved;
+ try { saved = window.localStorage.getItem(key); } catch { /* Storage is optional. */ }
+ apply(saved);
+ choice.addEventListener('change', () => {
+   apply(choice.value);
+   try { window.localStorage.setItem(key, choice.value); } catch { /* Keep the current theme. */ }
+ });
+}
+
+const heroDate = accountField('heroDate');
+if (heroDate) startDashboardDate(heroDate);
+const themeChoice = accountField('themeChoice');
+if (themeChoice) initTheme(themeChoice);
+
+const accountSettings = accountField('accountSettings');
+const accountTrigger = accountField('userName');
+if (accountSettings && themeChoice?.addEventListener && document.addEventListener) {
+ const closeSettings = () => { accountSettings.open = false; };
+ document.addEventListener('click', event => {
+   if (!accountSettings.contains(event.target) && !accountField('openSettings').contains(event.target)) closeSettings();
+ });
+ accountSettings.addEventListener('keydown', event => {
+   if (event.key !== 'Escape' || !accountSettings.open) return;
+   closeSettings();
+   accountTrigger.focus();
+ });
+ accountField('editProfile').addEventListener('click', () => {
+   closeSettings();
+   openAccount();
+ });
+ accountField('openSettings').addEventListener('click', () => {
+   accountSettings.open = true;
+   themeChoice.focus();
+ });
+}
+
 function openAuth() {
  resetAuthForm();
  accountField('authModal').hidden = false;
@@ -276,7 +332,9 @@ async function saveAccount() {
 function closeProfile() { ++profileRequest; accountField('profileModal').hidden = true; }
 function renderAccountName(user, profile) {
  const registered = user && !user.isAnonymous;
- const preferred = registered ? accountNames(profile).givenName : '';
+ const preferred = registered ? accountNames(profile).givenName || accountNames({displayName:user.displayName}).givenName : '';
+ const heroName = accountField('heroName');
+ if (heroName) heroName.textContent = preferred || 'bạn';
  accountField('accountLabel').textContent = preferred || (registered ? 'Người dùng' : 'Khách');
  accountField('accountAvatar').textContent = accountAvatarInitial(preferred) || (registered ? 'N' : 'K');
 }
