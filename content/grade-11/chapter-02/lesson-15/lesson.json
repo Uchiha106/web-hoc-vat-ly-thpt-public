@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Đặt hai micrô thẳng hàng với nguồn; v = s/(t₂ − t₁)."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Xung âm phát từ trái lần lượt tới hai micrô cách s, tại t₁ rồi t₂."
   },

@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Hai nút liền kề cách λ/2; một bụng ở chính giữa hai nút."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Hai đường bao đối nhau cắt tại bốn nút; ba bụng nằm giữa các cặp nút."
   },

@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Trong cùng chất lỏng đứng yên, A và B cùng độ sâu có cùng áp suất; C sâu hơn thì áp suất lớn hơn."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Bể chứa có hai điểm A và B trên cùng đường ngang; C thấp hơn A một đoạn h."
   },

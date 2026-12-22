@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Sóng có λ = 0,8 m và f = 5 Hz thì v = 4 m/s."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "Trong một giây, sóng truyền thêm năm bước sóng, mỗi bước 0,8 mét."
   },

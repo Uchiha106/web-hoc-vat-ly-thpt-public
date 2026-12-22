@@ -7,9 +7,6 @@
   "images": [
     "images/so-do-vat-li.svg"
   ],
-  "imageCaptions": {
-    "images/so-do-vat-li.svg": "Hình minh họa AI (bản nháp). Ví dụ tại x = A/2: Wt/W = 1/4, nên Wđ/W = 3/4."
-  },
   "imageAlts": {
     "images/so-do-vat-li.svg": "So với tổng năng lượng, thế năng chiếm một phần tư và động năng chiếm ba phần tư tại A/2."
   },
