@@ -1,0 +1,13 @@
+{
+  "schoolId": "THPT_NguyenVanA",
+  "schoolName": "Trường THPT Nguyễn Văn A",
+  "documents": [
+    {
+      "id": "gioi-thieu",
+      "name": "Giới thiệu (tài liệu mẫu).txt",
+      "path": "school-files/THPT_NguyenVanA/gioi-thieu.txt",
+      "type": "text/plain",
+      "size": 128
+    }
+  ]
+}
