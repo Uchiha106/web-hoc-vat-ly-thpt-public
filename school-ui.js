@@ -9,10 +9,23 @@
   const permissions = { view: 'Xem', upload: 'Tải lên', view_upload: 'Xem và tải lên' };
   const schools = [
     { id: 'THPT_NguyenVanA', name: 'Trường THPT Nguyễn Văn A', aliases: ['THPT Nguyễn Văn A', 'Nguyễn Văn A'] },
+    { id: 'THCS_NguyenVanB', name: 'Trường THCS Nguyễn Văn B', aliases: ['THCS Nguyễn Văn B', 'Nguyễn Văn B'] },
     { id: 'north', name: 'Trường THPT Bình Minh', aliases: ['THPT Bình Minh', 'Bình Minh'] }
   ];
   const key = text => text.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().replace(/đ/g, 'd').replace(/[\s_-]+/g, '');
-  const schoolFor = text => schools.find(s => [s.id, s.name, ...s.aliases].some(a => key(a) === key(text)));
+  function schoolFor(text) {
+    const known = schools.find(s => [s.id, s.name, ...s.aliases].some(a => key(a) === key(text)));
+    if (known) return known;
+    // Preserve the case of an exact Firestore ID. For a school name, use the conventional Level_Name ID.
+    let id = text;
+    if (!/^[A-Za-z0-9][A-Za-z0-9_-]{0,119}$/.test(id)) {
+      const words = text.normalize('NFD').replace(/\p{M}/gu, '').replace(/đ/g,'d').replace(/Đ/g,'D').trim().match(/^(?:truong\s+)?(THCS|THPT|TH|MN)\s+([a-z0-9]+(?:\s+[a-z0-9]+)*)$/i);
+      if (!words) return null;
+      id = words[1].toUpperCase() + '_' + words[2].split(/\s+/).map(w => w[0].toUpperCase()+w.slice(1).toLowerCase()).join('');
+      if (id.length > 120) return null;
+    }
+    return {id, name: text};
+  }
   const account = u => Boolean(u?.uid && !u.isAnonymous);
   const date = ms => Number.isFinite(ms) ? new Date(ms).toLocaleString('vi-VN') : '—';
   let user = null, generation = 0, unsubscribe;

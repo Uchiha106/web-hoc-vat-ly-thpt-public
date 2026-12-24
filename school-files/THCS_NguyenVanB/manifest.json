@@ -1,0 +1,13 @@
+{
+  "schoolId": "THCS_NguyenVanB",
+  "schoolName": "Trường THCS Nguyễn Văn B",
+  "documents": [
+    {
+      "id": "gioi-thieu",
+      "name": "Giới thiệu (tài liệu mẫu).txt",
+      "path": "school-files/THCS_NguyenVanB/gioi-thieu.txt",
+      "type": "text/plain",
+      "size": 56
+    }
+  ]
+}
