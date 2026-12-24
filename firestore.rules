@@ -150,22 +150,21 @@ service cloud.firestore {
   match /schoolSecrets/{schoolId} { allow read, write: if false; }
   match /schoolInvites/{inviteId} { allow read, write: if false; }
   match /schoolAttempts/{uid} { allow read, write: if false; }
-  // School access-code demo flow. Authentication is required, but email verification is not.
-  match /admin/{adminId} {
-   allow get, list: if request.auth != null && resource.data.email == request.auth.token.email;
-   allow update: if request.auth != null && resource.data.email == request.auth.token.email
-     && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['demoAccessCode']);
-  }
-  match /schoolAccess/{schoolId} {
-   allow read: if request.auth != null;
-   allow create, update: if request.auth != null && request.resource.data.code is string
-     && request.resource.data.code.matches('^[0-9]{6}$') && request.resource.data.expiresAt is timestamp;
-   match /visitors/{visitorId} {
-    allow read: if request.auth != null;
-    allow create, update: if request.auth != null
-      && request.resource.data.email is string
-      && request.resource.data.permission in ['view','upload','view_upload'];
+  function schoolAccount() { return request.auth != null && request.auth.token.firebase.sign_in_provider != 'anonymous' && text(request.auth.token.email); }
+  function schoolAdmin(sid) { let path = /databases/$(database)/documents/admin/$(sid); return schoolAccount() && exists(path) && get(path).data.active == true && get(path).data.role == 'schoolAdmin' && get(path).data.schoolId == sid && get(path).data.email == request.auth.token.email; }
+  match /admin/{sid} { allow get: if schoolAdmin(sid); }
+  match /sharedSchools/{sid} {
+   function memberPermission(permissions) { return schoolAccount() && get(/databases/$(database)/documents/sharedSchools/$(sid)/visitors/$(request.auth.uid)).data.permission in permissions; }
+   match /access/current { allow get: if schoolAdmin(sid); allow create, update: if schoolAdmin(sid) && exactFields(request.resource.data, ['code','issuedAt']) && request.resource.data.code.matches('^[0-9]{6}$') && request.resource.data.issuedAt == request.time; }
+   match /visitors/{uid} {
+    function admission() { let d = request.resource.data; let ticket = get(/databases/$(database)/documents/sharedSchools/$(sid)/access/current).data; return schoolAccount() && self(uid) && exactFields(d,['code','email','time','permission']) && d.email == request.auth.token.email && d.time == request.time && d.code == ticket.code && request.time < ticket.issuedAt + duration.value(24,'h'); }
+    allow get: if (schoolAccount() && self(uid)) || schoolAdmin(sid); allow list: if schoolAdmin(sid);
+    allow create: if admission() && request.resource.data.permission == 'view';
+    allow update: if (admission() && request.resource.data.permission == resource.data.permission) || (schoolAdmin(sid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['permission']) && request.resource.data.permission in ['view','upload','view_upload']);
    }
+   match /files/{fid} { allow read: if schoolAdmin(sid) || memberPermission(['view','view_upload']); allow create: if (schoolAdmin(sid) || memberPermission(['upload','view_upload']))
+      && exactFields(request.resource.data,['name','body']) && text(request.resource.data.name)
+      && request.resource.data.name.size() <= 200 && request.resource.data.body is bytes && request.resource.data.body.size() <= 245760; }
   }
 
   match /appData/comunication/{classId}/{messageId} {
