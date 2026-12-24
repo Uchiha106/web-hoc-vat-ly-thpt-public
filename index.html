@@ -117,7 +117,7 @@
   <div id="profileModal" class="modal" hidden><div class="modal-card"><button class="close-panel" onclick="closeProfile()">Đóng</button><p class="eyebrow">HỒ SƠ NGƯỜI DÙNG</p><h2>Thông tin tài khoản</h2><p class="panel-note">Email: <strong id="profileEmail"></strong></p><form onsubmit="event.preventDefault();saveAccount()"><label>Tên<input id="profileGivenName" type="text" maxlength="40" autocomplete="given-name" required></label><label>Họ và tên đệm<input id="profileMiddleFamilyName" type="text" maxlength="60" autocomplete="family-name"></label><label>Tên trường<input id="profileSchool" type="text"></label><label>Ngày sinh<input id="profileBirthDate" type="date"></label><label>Số điện thoại<input id="profilePhone" type="tel"></label><div class="modal-actions"><button class="primary-btn" type="submit">Lưu thông tin</button></div></form></div></div>
   <div class="toast" role="status"></div>
   <script src="mock-exams.js"></script>
-  <script src="app.js"></script>
+  <script src="app.js?v=auth-local-persistence"></script>
   <script src="school-store.js?v=school-access-3"></script>
   <script src="school-ui.js?v=nguyen-van-b-1"></script>
   <script src="content-reader.js?v=single-lesson-title"></script>

@@ -364,8 +364,25 @@ async function updateAuthUI(user) {
  }
 }
 if (auth) {
- auth.onAuthStateChanged(updateAuthUI);
- ensureAnonymousSession();
+ const startAuth = async () => {
+  try {
+   if (typeof auth.setPersistence === 'function' && firebase.auth.Auth?.Persistence?.LOCAL) {
+    await auth.setPersistence(firebase.auth.Auth.Persistence.LOCAL);
+   }
+  } catch (error) { console.warn('Auth persistence:', error); }
+  await new Promise(resolve => {
+   let initializing = true;
+   auth.onAuthStateChanged(user => {
+    void updateAuthUI(user);
+    if (!initializing) return;
+    initializing = false;
+    // The first callback runs after Firebase restores the saved account.
+    if (user) resolve();
+    else void ensureAnonymousSession().finally(resolve);
+   });
+  });
+ };
+ const authReady = startAuth();
  accountField('authForm').addEventListener('submit', async event => {
    event.preventDefault();
    const registering = authMode === 'register';
@@ -374,6 +391,7 @@ if (auth) {
    if (registering && password !== accountField('authPasswordConfirm').value) { authMessage('Mật khẩu xác nhận không khớp.'); return; }
    if (registering && !names.givenName) { authMessage('Vui lòng nhập tên hợp lệ.'); return; }
    try {
+     await authReady;
      let result;
      if (!registering) {
        result = await auth.signInWithEmailAndPassword(email, password);

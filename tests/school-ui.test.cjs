@@ -174,5 +174,5 @@ test('delayed admin check and downloads cannot leak across account changes', asy
 
 test('index loads store after app and before school UI', () => {
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
-  assert.match(html, /src="app\.js"[\s\S]*src="school-store\.js\?v=[^"]+"[\s\S]*src="school-ui\.js\?v=[^"]+"/);
+  assert.match(html, /src="app\.js(?:\?v=[^"]+)?"[\s\S]*src="school-store\.js\?v=[^"]+"[\s\S]*src="school-ui\.js\?v=[^"]+"/);
 });
