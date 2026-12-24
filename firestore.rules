@@ -151,7 +151,7 @@ service cloud.firestore {
   match /schoolInvites/{inviteId} { allow read, write: if false; }
   match /schoolAttempts/{uid} { allow read, write: if false; }
   function schoolAccount() { return request.auth != null && request.auth.token.firebase.sign_in_provider != 'anonymous' && text(request.auth.token.email); }
-  function schoolAdmin(sid) { let path = /databases/$(database)/documents/admin/$(sid); return schoolAccount() && exists(path) && get(path).data.active == true && get(path).data.role == 'schoolAdmin' && get(path).data.schoolId == sid && get(path).data.email == request.auth.token.email; }
+  function schoolAdmin(sid) { let path = /databases/$(database)/documents/admin/$(sid); return schoolAccount() && exists(path) && get(path).data.active == true && get(path).data.role == 'schoolAdmin' && get(path).data.schoolId.trim() == sid && get(path).data.email == request.auth.token.email; }
   match /admin/{sid} { allow get: if schoolAdmin(sid); }
   match /sharedSchools/{sid} {
    function memberPermission(permissions) { return schoolAccount() && get(/databases/$(database)/documents/sharedSchools/$(sid)/visitors/$(request.auth.uid)).data.permission in permissions; }
